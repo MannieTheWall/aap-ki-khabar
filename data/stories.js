@@ -220,6 +220,186 @@ window.AKK_DATA = {
               answer: 1
             }
           ]
+        },
+        {
+          id: "2026-12-11-a",
+          unlock: "2026-12-11",
+          category: { en: "National", hi: "देश" },
+          icon: "🏛️",
+          title: {
+            en: "Congress and BJP clash over delimitation bills and allies",
+            hi: "परिसीमन विधेयकों और सहयोगी दलों पर कांग्रेस और भाजपा में टकराव"
+          },
+          body: {
+            en: "The Congress Working Committee, the party's top decision-making body, met in Delhi on Thursday, 10 December. It met a week after Parliament passed the bills that link women's reservation with delimitation (the redrawing of constituencies).\n\nIn a resolution, the Congress accused Prime Minister Narendra Modi and Home Minister Amit Shah of 'rigging' the two-thirds majority needed to pass the bills. Rahul Gandhi said the real fight is between the ideas of the BJP-RSS and those of the Congress. Party leaders were unhappy that most MPs of allies NCP (SP) and RJD voted for the bills, but said no decision has been taken on dropping any ally. Party president Mallikarjun Kharge asked members to prepare candidates for all 850 seats for the 2029 election.\n\nThe BJP rejected the charges. Its spokesperson Sudhanshu Trivedi called them baseless and uncivilised. He said the Congress had lost the trust of the people, of its allies and of women.",
+            hi: "कांग्रेस की सबसे बड़ी निर्णय लेने वाली संस्था, कांग्रेस कार्य समिति, की बैठक गुरुवार, 10 दिसंबर को दिल्ली में हुई। यह बैठक संसद में उन विधेयकों के पारित होने के एक हफ़्ते बाद हुई, जो महिला आरक्षण को परिसीमन (निर्वाचन क्षेत्रों के दोबारा निर्धारण) से जोड़ते हैं।\n\nएक प्रस्ताव में कांग्रेस ने प्रधानमंत्री नरेंद्र मोदी और गृह मंत्री अमित शाह पर आरोप लगाया कि विधेयक पास कराने के लिए ज़रूरी दो-तिहाई बहुमत में 'धांधली' की गई। राहुल गांधी ने कहा कि असली लड़ाई भाजपा-आरएसएस और कांग्रेस की विचारधारा के बीच है। पार्टी नेता इस बात से नाराज़ थे कि सहयोगी दलों एनसीपी (एसपी) और राजद के ज़्यादातर सांसदों ने विधेयकों के पक्ष में वोट दिया, लेकिन उन्होंने कहा कि किसी सहयोगी को छोड़ने पर अभी कोई फ़ैसला नहीं हुआ है। पार्टी अध्यक्ष मल्लिकार्जुन खड़गे ने 2029 के चुनाव के लिए सभी 850 सीटों पर उम्मीदवार तैयार करने को कहा।\n\nभाजपा ने इन आरोपों को खारिज कर दिया। पार्टी प्रवक्ता सुधांशु त्रिवेदी ने इन्हें बेबुनियाद और असभ्य बताया। उन्होंने कहा कि कांग्रेस ने जनता, अपने सहयोगियों और महिलाओं, तीनों का भरोसा खो दिया है।"
+          },
+          keyPoints: {
+            en: ["Congress top committee met on 10 December", "Congress says the two-thirds majority was 'rigged'", "Kharge: prepare candidates for all 850 seats", "BJP calls the charges baseless"],
+            hi: ["कांग्रेस कार्य समिति की बैठक 10 दिसंबर को", "कांग्रेस का आरोप: दो-तिहाई बहुमत में 'धांधली'", "खड़गे: सभी 850 सीटों के लिए उम्मीदवार तैयार करें", "भाजपा ने आरोपों को बेबुनियाद बताया"]
+          },
+          source: { name: "Punjab Kesari (IANS)", url: "https://english.punjabkesari.com/india/congress-going-through-its-worst-phase-has-lost-faith-of-people-allies-bjp-slams-cwc-resolution" },
+          questions: [
+            {
+              q: { en: "Which Congress body met on 10 December?", hi: "10 दिसंबर को कांग्रेस की कौन-सी संस्था की बैठक हुई?" },
+              options: { en: ["Congress Working Committee", "Election Commission", "Rajya Sabha"], hi: ["कांग्रेस कार्य समिति", "चुनाव आयोग", "राज्यसभा"] },
+              answer: 0
+            },
+            {
+              q: { en: "For how many Lok Sabha seats did Kharge ask the party to prepare candidates?", hi: "खड़गे ने पार्टी से कितनी लोकसभा सीटों के लिए उम्मीदवार तैयार करने को कहा?" },
+              options: { en: ["543", "850", "1,000"], hi: ["543", "850", "1,000"] },
+              answer: 1
+            },
+            {
+              q: { en: "Who replied for the BJP?", hi: "भाजपा की ओर से किसने जवाब दिया?" },
+              options: { en: ["Kiren Rijiju", "Amit Shah", "Sudhanshu Trivedi"], hi: ["किरेन रिजिजू", "अमित शाह", "सुधांशु त्रिवेदी"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-11-b",
+          unlock: "2026-12-11",
+          category: { en: "Health", hi: "स्वास्थ्य" },
+          icon: "🦠",
+          title: {
+            en: "Nipah virus toll rises to five in Telangana",
+            hi: "तेलंगाना में निपाह वायरस से मरने वालों की संख्या पांच हुई"
+          },
+          body: {
+            en: "Five people have now died of the Nipah virus in Telangana, after one more death late on Wednesday night. It is the state's first Nipah outbreak. Before this, human cases in India had been found only in Kerala and West Bengal.\n\nOfficials think the outbreak began last month at a gathering in Jagtial district, where people drank palm toddy that was probably contaminated. Of 64 people tested, six had the virus: five have died and one is being treated. Nearly 400 people are in home quarantine and about 300 more are isolated in hospitals.\n\nThe central government has sent an expert team and a mobile laboratory to Hyderabad to speed up testing. Neighbouring Karnataka and Andhra Pradesh have stepped up checks, although they have found no cases so far.\n\nNipah passes from animals, mainly fruit bats, to people, and can cause serious illness of the brain. There is no vaccine, so the Telangana government has advised people not to drink raw palm toddy.",
+            hi: "तेलंगाना में बुधवार देर रात एक और मौत के बाद निपाह वायरस से मरने वालों की संख्या पांच हो गई है। राज्य में निपाह का यह पहला प्रकोप है। इससे पहले भारत में इंसानों में इसके मामले सिर्फ़ केरल और पश्चिम बंगाल में मिले थे।\n\nअधिकारियों का मानना है कि यह प्रकोप पिछले महीने जगतियाल ज़िले के एक समारोह से शुरू हुआ, जहां लोगों ने ताड़ी पी थी, जो शायद दूषित थी। जिन 64 लोगों की जांच हुई, उनमें से छह में वायरस मिला: पांच की मौत हो चुकी है और एक का इलाज चल रहा है। लगभग 400 लोग घर पर क्वारंटीन में हैं और करीब 300 लोग अस्पतालों में अलग रखे गए हैं।\n\nकेंद्र सरकार ने जांच तेज़ करने के लिए हैदराबाद में विशेषज्ञों की टीम और एक चलती-फिरती प्रयोगशाला भेजी है। पड़ोसी राज्यों कर्नाटक और आंध्र प्रदेश ने भी निगरानी बढ़ा दी है, हालांकि वहां अब तक कोई मामला नहीं मिला है।\n\nनिपाह जानवरों से, खासकर फल खाने वाले चमगादड़ों से, इंसानों में फैलता है और दिमाग की गंभीर बीमारी कर सकता है। इसका कोई टीका नहीं है, इसलिए तेलंगाना सरकार ने लोगों को कच्ची ताड़ी न पीने की सलाह दी है।"
+          },
+          keyPoints: {
+            en: ["5 deaths, all in Telangana", "Linked to palm toddy at a gathering in Jagtial", "Nearly 700 people quarantined or isolated", "Karnataka and Andhra Pradesh step up checks"],
+            hi: ["5 मौतें, सभी तेलंगाना में", "जगतियाल के एक समारोह में पी गई ताड़ी से जुड़ा", "लगभग 700 लोग क्वारंटीन या अलग रखे गए", "कर्नाटक और आंध्र प्रदेश ने निगरानी बढ़ाई"]
+          },
+          source: { name: "Reuters (via Yahoo News)", url: "https://www.yahoo.com/news/articles/nipah-virus-death-toll-southern-035450140.html" },
+          questions: [
+            {
+              q: { en: "In which state have the Nipah deaths happened?", hi: "निपाह से मौतें किस राज्य में हुई हैं?" },
+              options: { en: ["Kerala", "Telangana", "West Bengal"], hi: ["केरल", "तेलंगाना", "पश्चिम बंगाल"] },
+              answer: 1
+            },
+            {
+              q: { en: "Which drink is thought to have spread the infection?", hi: "माना जा रहा है कि संक्रमण किस पेय से फैला?" },
+              options: { en: ["Palm toddy", "Milk", "Sugarcane juice"], hi: ["ताड़ी", "दूध", "गन्ने का रस"] },
+              answer: 0
+            },
+            {
+              q: { en: "How many people have died so far?", hi: "अब तक कितने लोगों की मौत हुई है?" },
+              options: { en: ["Two", "Ten", "Five"], hi: ["दो", "दस", "पांच"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-11-c",
+          unlock: "2026-12-11",
+          category: { en: "Economy", hi: "अर्थव्यवस्था" },
+          icon: "📉",
+          title: {
+            en: "Sensex falls 673 points after US raises interest rates",
+            hi: "अमेरिका में ब्याज दर बढ़ने के बाद सेंसेक्स 673 अंक गिरा"
+          },
+          body: {
+            en: "Indian share markets fell sharply on Thursday, 10 December. The Sensex lost 673 points, or 0.8%, to close at 83,840. The Nifty fell 244 points to 25,719. This ended four days of small gains.\n\nThe fall came after the US Federal Reserve, America's central bank, raised its interest rate by a quarter of a percentage point, to between 4% and 4.25%. Markets had expected this, but the Fed also said rates may rise by at least half a percentage point more in 2027, because prices in the US are still rising too fast. Higher US rates can pull foreign money away from markets like India.\n\nAll sectors ended lower. IT, metal and media shares fell more than 1%. Reliance Industries dropped about 3.5%, and JSW Steel and HCL Technologies also fell. A few shares rose, including Bharat Electronics and Mahindra & Mahindra. The rupee also weakened against the dollar.",
+            hi: "गुरुवार, 10 दिसंबर को भारतीय शेयर बाज़ार में तेज़ गिरावट आई। सेंसेक्स 673 अंक, यानी 0.8%, गिरकर 83,840 पर बंद हुआ। निफ्टी 244 अंक गिरकर 25,719 पर आ गया। इससे चार दिन से चल रही हल्की बढ़त का सिलसिला टूट गया।\n\nयह गिरावट अमेरिका के केंद्रीय बैंक, फेडरल रिज़र्व, के फ़ैसले के बाद आई, जिसने अपनी ब्याज दर चौथाई प्रतिशत अंक बढ़ाकर 4% से 4.25% के बीच कर दी। बाज़ार को इसकी उम्मीद थी, लेकिन फेड ने यह भी कहा कि 2027 में दरें कम से कम आधा प्रतिशत अंक और बढ़ सकती हैं, क्योंकि अमेरिका में महंगाई अब भी बहुत तेज़ी से बढ़ रही है। अमेरिका में ऊंची ब्याज दरें विदेशी पैसे को भारत जैसे बाज़ारों से दूर खींच सकती हैं।\n\nसभी सेक्टर नीचे बंद हुए। आईटी, धातु और मीडिया शेयर 1% से ज़्यादा गिरे। रिलायंस इंडस्ट्रीज़ करीब 3.5% गिरा, और जेएसडब्ल्यू स्टील व एचसीएल टेक्नोलॉजीज़ में भी गिरावट रही। कुछ शेयर बढ़े भी, जैसे भारत इलेक्ट्रॉनिक्स और महिंद्रा एंड महिंद्रा। डॉलर के मुकाबले रुपया भी कमज़ोर हुआ।"
+          },
+          keyPoints: {
+            en: ["Sensex down 673 points to 83,840", "Nifty down 244 points to 25,719", "US Fed raised its rate by 0.25 points", "IT, metal and media shares fell most"],
+            hi: ["सेंसेक्स 673 अंक गिरकर 83,840 पर", "निफ्टी 244 अंक गिरकर 25,719 पर", "अमेरिकी फेड ने दर 0.25 अंक बढ़ाई", "आईटी, धातु और मीडिया शेयर सबसे ज़्यादा गिरे"]
+          },
+          source: { name: "HDFC Sky", url: "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets" },
+          questions: [
+            {
+              q: { en: "How many points did the Sensex fall?", hi: "सेंसेक्स कितने अंक गिरा?" },
+              options: { en: ["244", "673", "1,000"], hi: ["244", "673", "1,000"] },
+              answer: 1
+            },
+            {
+              q: { en: "Which country's central bank raised its interest rate?", hi: "किस देश के केंद्रीय बैंक ने ब्याज दर बढ़ाई?" },
+              options: { en: ["Japan", "India", "USA"], hi: ["जापान", "भारत", "अमेरिका"] },
+              answer: 2
+            },
+            {
+              q: { en: "Which company's shares fell about 3.5%?", hi: "किस कंपनी के शेयर करीब 3.5% गिरे?" },
+              options: { en: ["Reliance Industries", "Titan", "Maruti Suzuki"], hi: ["रिलायंस इंडस्ट्रीज़", "टाइटन", "मारुति सुज़ुकी"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-11-d",
+          unlock: "2026-12-11",
+          category: { en: "Ambala", hi: "अंबाला" },
+          icon: "🚆",
+          title: {
+            en: "Ambala–Ludhiana passenger trains cancelled for two months",
+            hi: "अंबाला-लुधियाना पैसेंजर ट्रेनें दो महीने के लिए रद्द"
+          },
+          body: {
+            en: "The passenger trains between Ambala Cantt and Ludhiana will not run for about two months, from 14 December 2026 to 12 February 2027. Northern Railway announced this on Thursday.\n\nTrain 64523 from Ambala Cantt to Ludhiana Junction, and train 64522 on the return journey, are both cancelled, a total of 61 trips. The reason is the rebuilding of Ludhiana Junction station, where new foot overbridges, a roof over the tracks and an upper concourse are being built. Its platforms will be closed in turns, for 13 to 22 days each.\n\nSeveral other trains that run through Ludhiana are also cancelled for the same period, and some will stop short at nearby stations such as Phillaur.\n\nRailway officials have asked passengers to check the latest status of their train on the NTES app, or by calling the helpline 139, before they travel.",
+            hi: "अंबाला कैंट और लुधियाना के बीच चलने वाली पैसेंजर ट्रेनें करीब दो महीने, 14 दिसंबर 2026 से 12 फ़रवरी 2027 तक, नहीं चलेंगी। उत्तर रेलवे ने गुरुवार को यह जानकारी दी।\n\nअंबाला कैंट से लुधियाना जंक्शन जाने वाली ट्रेन 64523 और वापसी की ट्रेन 64522, दोनों रद्द रहेंगी, यानी कुल 61 फेरे। इसकी वजह लुधियाना जंक्शन स्टेशन का पुनर्विकास है, जहां नए फुट ओवरब्रिज, पटरियों के ऊपर छत और ऊपर एक बड़ा हॉल (कॉनकोर्स) बनाया जा रहा है। वहां के प्लेटफ़ॉर्म बारी-बारी से 13 से 22 दिन तक बंद रहेंगे।\n\nलुधियाना से होकर जाने वाली कई और ट्रेनें भी इसी दौरान रद्द रहेंगी, और कुछ ट्रेनें पास के स्टेशनों, जैसे फिल्लौर, पर ही रुक जाएंगी।\n\nरेलवे अधिकारियों ने यात्रियों से कहा है कि यात्रा से पहले NTES ऐप पर या हेल्पलाइन 139 पर फ़ोन करके अपनी ट्रेन की ताज़ा स्थिति ज़रूर देख लें।"
+          },
+          keyPoints: {
+            en: ["No Ambala Cantt–Ludhiana trains from 14 Dec to 12 Feb", "Trains 64523 and 64522: 61 trips cancelled", "Reason: rebuilding of Ludhiana Junction", "Check NTES or call 139 before travelling"],
+            hi: ["14 दिसंबर से 12 फ़रवरी तक अंबाला कैंट-लुधियाना ट्रेनें बंद", "ट्रेन 64523 और 64522: 61 फेरे रद्द", "वजह: लुधियाना जंक्शन का पुनर्विकास", "यात्रा से पहले NTES देखें या 139 पर फ़ोन करें"]
+          },
+          source: { name: "Amar Ujala", url: "https://amarujala.com/haryana/ambala/trains-between-ambala-and-ludhiana-will-remain-cancelled-for-two-months-ambala-news-c-36-1-amb1001-173932-2026-12-11" },
+          questions: [
+            {
+              q: { en: "From which date will these trains stop running?", hi: "ये ट्रेनें किस तारीख से बंद होंगी?" },
+              options: { en: ["1 December", "14 December", "25 December"], hi: ["1 दिसंबर", "14 दिसंबर", "25 दिसंबर"] },
+              answer: 1
+            },
+            {
+              q: { en: "Why have the trains been cancelled?", hi: "ट्रेनें क्यों रद्द की गई हैं?" },
+              options: { en: ["Fog", "A strike", "Rebuilding of Ludhiana station"], hi: ["कोहरा", "हड़ताल", "लुधियाना स्टेशन का पुनर्विकास"] },
+              answer: 2
+            },
+            {
+              q: { en: "Which helpline number can passengers call?", hi: "यात्री किस हेल्पलाइन नंबर पर फ़ोन कर सकते हैं?" },
+              options: { en: ["139", "100", "108"], hi: ["139", "100", "108"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-11-e",
+          unlock: "2026-12-11",
+          category: { en: "Sport", hi: "खेल" },
+          icon: "♟️",
+          title: {
+            en: "Sindarov beats Gukesh to become world chess champion",
+            hi: "सिंदारोव ने गुकेश को हराकर विश्व शतरंज खिताब जीता"
+          },
+          body: {
+            en: "India's D Gukesh has lost his world chess title. Javokhir Sindarov of Uzbekistan won the World Championship match in Geneva, Switzerland, on Thursday, 10 December, with one game still left to play. The final score was 7.5 to 5.5.\n\nSindarov needed only a draw in game 13, and he got it after a long, tense game. Gukesh, playing with the black pieces, pushed hard for a win and had a chance late in the game, but missed it, and Sindarov held on.\n\nOver the match, Sindarov won games 5, 6 and 12, and Gukesh won game 11. The other nine games were draws. Sindarov, who turned 21 during the match, becomes the 19th undisputed world champion. It was the youngest title match in history.\n\nGukesh, who won the title in 2024, congratulated Sindarov. He said he has always fought till the very end in his career.",
+            hi: "भारत के डी गुकेश ने अपना विश्व शतरंज खिताब गंवा दिया है। उज़्बेकिस्तान के जावोखिर सिंदारोव ने गुरुवार, 10 दिसंबर को स्विट्ज़रलैंड के जिनेवा में विश्व चैंपियनशिप मुकाबला एक गेम बाकी रहते ही जीत लिया। अंतिम स्कोर 7.5 और 5.5 रहा।\n\nसिंदारोव को 13वें गेम में सिर्फ़ ड्रॉ चाहिए था, और लंबे, तनाव भरे खेल के बाद उन्हें ड्रॉ मिल गया। काले मोहरों से खेल रहे गुकेश ने जीत के लिए पूरा ज़ोर लगाया और खेल के आखिर में उन्हें एक मौका भी मिला, लेकिन वे उसे चूक गए और सिंदारोव टिके रहे।\n\nपूरे मुकाबले में सिंदारोव ने गेम 5, 6 और 12 जीते, जबकि गुकेश ने गेम 11 जीता। बाकी नौ गेम ड्रॉ रहे। मुकाबले के दौरान 21 साल के हुए सिंदारोव अब 19वें निर्विवाद विश्व चैंपियन हैं। यह इतिहास का सबसे कम उम्र वाला खिताबी मुकाबला था।\n\n2024 में खिताब जीतने वाले गुकेश ने सिंदारोव को बधाई दी। उन्होंने कहा कि अपने करियर में वे हमेशा आखिर तक लड़ते आए हैं।"
+          },
+          keyPoints: {
+            en: ["Sindarov (Uzbekistan) won 7.5–5.5", "Title decided by a draw in game 13", "Sindarov won three games, Gukesh one", "Sindarov is the 19th world champion"],
+            hi: ["सिंदारोव (उज़्बेकिस्तान) 7.5–5.5 से जीते", "13वें गेम के ड्रॉ से खिताब तय", "सिंदारोव ने तीन गेम जीते, गुकेश ने एक", "सिंदारोव 19वें विश्व चैंपियन"]
+          },
+          source: { name: "Asianet Newsable (ANI)", url: "https://newsable.asianetnews.com/sports/javokhir-sindarov-crowned-world-chess-champion-after-defeating-gukesh-articleshow-p078ffm" },
+          questions: [
+            {
+              q: { en: "What was the final score of the match?", hi: "मुकाबले का अंतिम स्कोर क्या रहा?" },
+              options: { en: ["6.5–6.5", "8–6", "7.5–5.5"], hi: ["6.5–6.5", "8–6", "7.5–5.5"] },
+              answer: 2
+            },
+            {
+              q: { en: "Which country is the new world champion from?", hi: "नए विश्व चैंपियन किस देश के हैं?" },
+              options: { en: ["Uzbekistan", "Norway", "China"], hi: ["उज़्बेकिस्तान", "नॉर्वे", "चीन"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which game did Gukesh win?", hi: "गुकेश ने कौन-सा गेम जीता?" },
+              options: { en: ["Game 5", "Game 11", "Game 13"], hi: ["गेम 5", "गेम 11", "गेम 13"] },
+              answer: 1
+            }
+          ]
         }
   ],
 
