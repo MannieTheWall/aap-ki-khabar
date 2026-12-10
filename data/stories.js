@@ -223,7 +223,7 @@ window.AKK_DATA = {
         }
   ],
 
-  // Bonus general-knowledge quiz (doesn't change week to week)
+  // Bonus general-knowledge quiz about India (doesn't change)
   gk: [
     { q: { en: "In which year was the Indian National Congress founded?", hi: "भारतीय राष्ट्रीय कांग्रेस की स्थापना किस वर्ष हुई?" }, options: { en: ["1857", "1885", "1905"], hi: ["1857", "1885", "1905"] }, answer: 1 },
     { q: { en: "Who was India's first Prime Minister?", hi: "भारत के पहले प्रधानमंत्री कौन थे?" }, options: { en: ["Sardar Patel", "Jawaharlal Nehru", "Lal Bahadur Shastri"], hi: ["सरदार पटेल", "जवाहरलाल नेहरू", "लाल बहादुर शास्त्री"] }, answer: 1 },
@@ -232,8 +232,8 @@ window.AKK_DATA = {
     { q: { en: "Who was India's first woman Prime Minister?", hi: "भारत की पहली महिला प्रधानमंत्री कौन थीं?" }, options: { en: ["Pratibha Patil", "Indira Gandhi", "Sushma Swaraj"], hi: ["प्रतिभा पाटिल", "इंदिरा गांधी", "सुषमा स्वराज"] }, answer: 1 },
     { q: { en: "Who was Prime Minister when the 1991 economic reforms began?", hi: "1991 के आर्थिक सुधारों के समय प्रधानमंत्री कौन थे?" }, options: { en: ["Rajiv Gandhi", "P. V. Narasimha Rao", "Chandra Shekhar"], hi: ["राजीव गांधी", "पी. वी. नरसिम्हा राव", "चंद्रशेखर"] }, answer: 1 },
     { q: { en: "Who was Prime Minister during the 1998 Pokhran nuclear tests?", hi: "1998 के पोखरण परमाणु परीक्षणों के समय प्रधानमंत्री कौन थे?" }, options: { en: ["H. D. Deve Gowda", "Atal Bihari Vajpayee", "I. K. Gujral"], hi: ["एच. डी. देवेगौड़ा", "अटल बिहारी वाजपेयी", "आई. के. गुजराल"] }, answer: 1 },
-    { q: { en: "When was Haryana formed as a state?", hi: "हरियाणा राज्य का गठन कब हुआ?" }, options: { en: ["26 January 1950", "1 November 1966", "15 August 1972"], hi: ["26 जनवरी 1950", "1 नवंबर 1966", "15 अगस्त 1972"] }, answer: 1 },
-    { q: { en: "Who was the first Chief Minister of Haryana?", hi: "हरियाणा के पहले मुख्यमंत्री कौन थे?" }, options: { en: ["Bansi Lal", "Bhagwat Dayal Sharma", "Devi Lal"], hi: ["बंसी लाल", "भगवत दयाल शर्मा", "देवी लाल"] }, answer: 1 },
+    { q: { en: "Who was India's first President?", hi: "भारत के पहले राष्ट्रपति कौन थे?" }, options: { en: ["Sarvepalli Radhakrishnan", "Rajendra Prasad", "Zakir Husain"], hi: ["सर्वपल्ली राधाकृष्णन", "राजेंद्र प्रसाद", "ज़ाकिर हुसैन"] }, answer: 1 },
+    { q: { en: "Who chaired the Drafting Committee of India's Constitution?", hi: "भारतीय संविधान की प्रारूप समिति के अध्यक्ष कौन थे?" }, options: { en: ["Jawaharlal Nehru", "B. R. Ambedkar", "Rajendra Prasad"], hi: ["जवाहरलाल नेहरू", "बी. आर. आंबेडकर", "राजेंद्र प्रसाद"] }, answer: 1 },
     { q: { en: "How many elected seats does the Lok Sabha have today?", hi: "आज लोकसभा में कितनी निर्वाचित सीटें हैं?" }, options: { en: ["500", "543", "552"], hi: ["500", "543", "552"] }, answer: 1 },
     { q: { en: "Who chairs the Rajya Sabha?", hi: "राज्यसभा के सभापति कौन होते हैं?" }, options: { en: ["The Prime Minister", "The Vice-President", "The Speaker"], hi: ["प्रधानमंत्री", "उपराष्ट्रपति", "लोकसभा अध्यक्ष"] }, answer: 1 },
     { q: { en: "Who is known as the 'Iron Man of India'?", hi: "'भारत का लौह पुरुष' किसे कहा जाता है?" }, options: { en: ["Subhas Chandra Bose", "Sardar Vallabhbhai Patel", "Bal Gangadhar Tilak"], hi: ["सुभाष चंद्र बोस", "सरदार वल्लभभाई पटेल", "बाल गंगाधर तिलक"] }, answer: 1 }

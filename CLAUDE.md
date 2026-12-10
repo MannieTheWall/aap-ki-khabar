@@ -16,8 +16,8 @@ A scheduled run each morning (before 9am Australia/Adelaide) adds **5 top storie
 
 - The day's most important Indian news, chosen like a newspaper front page
 - National politics and government, covering all parties fairly: present what the government and the opposition each say, in neutral wording, with no side taken
-- Across the five, aim for a mix of: national, economy (prices, RBI, markets), Haryana or Ambala, cricket or other sport, and one lighter story (culture, science, festivals)
-- Haryana/Ambala: include one most days when there is real news
+- Across the five, aim for a mix of: national, economy (prices, RBI, markets), a regional story, cricket or other sport, and one lighter story (culture, science, festivals)
+- Regional story: use the region named in the update task's own instructions; include one most days when there is real news
 
 ### Writing rules
 
