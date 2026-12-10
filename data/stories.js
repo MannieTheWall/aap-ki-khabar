@@ -1,15 +1,14 @@
-// Aap ki Khabar — weekly news batches.
-// Add a new week at the TOP of `weeks` each Sunday. Keep story ids unique (e.g. 2026-12-10-a).
-// Each question: q (en/hi), options (en/hi, same order), answer = index of correct option.
+// Aap ki Khabar news data.
+// Stories unlock on their `unlock` date (YYYY-MM-DD, Adelaide time), 2 per day.
+// Sunday batch: Sun–Wed (8 stories). Wednesday batch: Thu–Sat (6 stories). Append new stories to the END of `stories`.
+// Story ids: <unlock date>-<a|b>, e.g. 2026-12-14-a. Each question: q (en/hi), options (en/hi, same order),
+// answer = index of the correct option (the app shuffles options).
 
 window.AKK_DATA = {
-  weeks: [
-    {
-      id: "2026-12-10",
-      label: { en: "Week of 10 December 2026", hi: "10 दिसंबर 2026 का सप्ताह" },
-      stories: [
+  stories: [
         {
           id: "2026-12-10-a",
+          unlock: "2026-12-10",
           category: { en: "National", hi: "देश" },
           icon: "🏛️",
           title: {
@@ -45,6 +44,7 @@ window.AKK_DATA = {
         },
         {
           id: "2026-12-10-b",
+          unlock: "2026-12-10",
           category: { en: "Economy", hi: "अर्थव्यवस्था" },
           icon: "🏦",
           title: {
@@ -79,7 +79,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-10-c",
+          id: "2026-12-12-b",
+          unlock: "2026-12-12",
           category: { en: "Ambala", hi: "अंबाला" },
           icon: "🚌",
           title: {
@@ -114,7 +115,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-10-d",
+          id: "2026-12-11-b",
+          unlock: "2026-12-11",
           category: { en: "Haryana", hi: "हरियाणा" },
           icon: "🪔",
           title: {
@@ -149,7 +151,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-10-e",
+          id: "2026-12-12-a",
+          unlock: "2026-12-12",
           category: { en: "Cricket", hi: "क्रिकेट" },
           icon: "🏏",
           title: {
@@ -184,7 +187,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-10-f",
+          id: "2026-12-11-a",
+          unlock: "2026-12-11",
           category: { en: "Sport", hi: "खेल" },
           icon: "♟️",
           title: {
@@ -218,8 +222,6 @@ window.AKK_DATA = {
             }
           ]
         }
-      ]
-    }
   ],
 
   // Bonus general-knowledge quiz (doesn't change week to week)

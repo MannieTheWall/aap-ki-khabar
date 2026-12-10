@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  const DATA = window.AKK_DATA || { weeks: [], gk: [] };
+  const DATA = window.AKK_DATA || { stories: [], gk: [] };
   const KEY = "akk-v1";
 
   // ---------- Text ----------
@@ -13,8 +13,9 @@
       tRecall: "Yaad Karo: Recall", dRecall: "Questions on stories you read",
       tDiary: "Aaj ka Din: Diary", dDiary: "Write 3 lines, recall them tomorrow",
       tGk: "GK Quiz", dGk: "India and Haryana general knowledge",
-      newStories: "new",
-      readTitle: "This week's news", readSub: "Read a story, then answer questions on it tomorrow and again a few days later.",
+      newStories: "new", newToday: "new stories today", today: "Today", yesterday: "Yesterday",
+      comingTomorrow: "More stories tomorrow morning 🌅", olderNote: "Showing the last 3 weeks.",
+      readTitle: "News", readSub: "Two new stories every day. Read one, then answer questions on it tomorrow and again a few days later.",
       keyPoints: "Key points", source: "Source", markRead: "I've read this ✓", alreadyRead: "Read ✓",
       readToast: "Well done! Questions on this story come tomorrow.",
       recallTitle: "Yaad Karo", recallSub: "Answer from memory. No peeking!",
@@ -47,8 +48,9 @@
       tRecall: "याद करो", dRecall: "पढ़ी हुई खबरों पर सवाल",
       tDiary: "आज का दिन", dDiary: "3 बातें लिखें, कल याद करें",
       tGk: "सामान्य ज्ञान", dGk: "भारत और हरियाणा का सामान्य ज्ञान",
-      newStories: "नई",
-      readTitle: "इस सप्ताह की खबरें", readSub: "खबर पढ़ें, फिर कल और कुछ दिन बाद उस पर सवालों के जवाब दें।",
+      newStories: "नई", newToday: "नई खबरें आज", today: "आज", yesterday: "कल",
+      comingTomorrow: "कल सुबह और खबरें आएँगी 🌅", olderNote: "पिछले 3 सप्ताह की खबरें।",
+      readTitle: "खबरें", readSub: "हर दिन दो नई खबरें। खबर पढ़ें, फिर कल और कुछ दिन बाद उस पर सवालों के जवाब दें।",
       keyPoints: "मुख्य बातें", source: "स्रोत", markRead: "मैंने पढ़ ली ✓", alreadyRead: "पढ़ ली ✓",
       readToast: "बहुत बढ़िया! इस खबर के सवाल कल आएँगे।",
       recallTitle: "याद करो", recallSub: "याद से जवाब दें। खबर देखे बिना!",
@@ -123,7 +125,9 @@
   }
 
   // ---------- Stories ----------
-  const allStories = () => DATA.weeks.flatMap((w) => w.stories);
+  const allStories = () => DATA.stories || [];
+  // Only stories whose unlock date has arrived are shown (2 new each day).
+  const visibleStories = () => allStories().filter((s) => !s.unlock || s.unlock <= today());
   const storyById = (id) => allStories().find((s) => s.id === id);
 
   // Spaced recall: round 1 the day after reading, round 2 four days after reading.
@@ -194,7 +198,8 @@
   function home() {
     const h = new Date().getHours();
     const greet = h < 12 ? t("greetMorning") : h < 17 ? t("greetDay") : t("greetEvening");
-    const unread = allStories().filter((s) => !S.read[s.id]).length;
+    const unread = visibleStories().filter((s) => !S.read[s.id]).length;
+    const newToday = visibleStories().filter((s) => s.unlock === today()).length;
     const due = dueList();
     const dueQ = due.reduce((a, d) => a + (storyById(d.id).questions || []).length, 0);
     const y = addDays(today(), -1);
@@ -207,7 +212,7 @@
         <div class="stat"><b>✓ ${weekCorrect()}</b><span>${t("weekScore")}</span></div>
         <div class="stat"><b>📖 ${Object.keys(S.read).length}</b><span>${t("read")}</span></div>
       </div>
-      ${tile("read", "📰", t("tRead"), t("dRead"), unread ? unread : "")}
+      ${tile("read", "📰", t("tRead"), newToday ? `${newToday} ${t("newToday")}` : t("dRead"), unread ? unread : "")}
       ${tile("recall", "🧠", t("tRecall"), t("dRecall"), dueQ ? dueQ : "")}
       ${tile("diary", "📝", t("tDiary"), t("dDiary"), diaryBadge)}
       ${tile("gk", "🇮🇳", t("tGk"), t("dGk"), "")}
@@ -225,11 +230,16 @@
   }
 
   function readList() {
-    if (!DATA.weeks.length) { app.innerHTML = `<p>${t("empty")}</p>`; return; }
+    const from = addDays(today(), -21);
+    const list = visibleStories().filter((s) => !s.unlock || s.unlock >= from);
+    if (!list.length) { app.innerHTML = `<h1>${t("readTitle")}</h1><p>${t("empty")}</p>`; return; }
+    const groups = {};
+    list.forEach((s) => { const k = s.unlock || "0000-00-00"; (groups[k] = groups[k] || []).push(s); });
     let html = `<h1>${t("readTitle")}</h1><p class="sub">${t("readSub")}</p>`;
-    DATA.weeks.forEach((w) => {
-      html += `<h2>${esc(L(w.label))}</h2>`;
-      w.stories.forEach((s) => {
+    Object.keys(groups).sort().reverse().forEach((d) => {
+      const label = d === today() ? t("today") : d === addDays(today(), -1) ? t("yesterday") : prettyDate(d);
+      html += `<h2>${esc(label)}</h2>`;
+      groups[d].forEach((s) => {
         html += `<button class="tile story-row" data-id="${s.id}">
           <span class="ic">${s.icon || "📰"}</span>
           <span><span class="cat">${esc(L(s.category))}</span><span class="t">${esc(L(s.title))}</span></span>
@@ -237,6 +247,7 @@
         </button>`;
       });
     });
+    if (allStories().some((s) => s.unlock && s.unlock > today())) html += `<p class="sub center" style="margin-top:20px">${t("comingTomorrow")}</p>`;
     app.innerHTML = html;
     app.querySelectorAll("[data-id]").forEach((b) => b.addEventListener("click", () => go({ name: "story", id: b.dataset.id })));
   }
