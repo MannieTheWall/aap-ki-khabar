@@ -14,8 +14,8 @@
       tDiary: "Aaj ka Din: Diary", dDiary: "Write 3 lines, recall them tomorrow",
       tGk: "GK Quiz", dGk: "India and Haryana general knowledge",
       newStories: "new", newToday: "new stories today", today: "Today", yesterday: "Yesterday",
-      comingTomorrow: "More stories tomorrow morning 🌅", olderNote: "Showing the last 3 weeks.",
-      readTitle: "News", readSub: "Two new stories every day. Read one, then answer questions on it tomorrow and again a few days later.",
+      comingTomorrow: "New stories every morning at 9 🌅", olderNote: "Showing the last 7 days.",
+      readTitle: "News", readSub: "Today's top stories, fresh every morning. Each story you read comes back as a question tomorrow and again a few days later.",
       keyPoints: "Key points", source: "Source", markRead: "I've read this ✓", alreadyRead: "Read ✓",
       readToast: "Well done! Questions on this story come tomorrow.",
       recallTitle: "Yaad Karo", recallSub: "Answer from memory. No peeking!",
@@ -49,8 +49,8 @@
       tDiary: "आज का दिन", dDiary: "3 बातें लिखें, कल याद करें",
       tGk: "सामान्य ज्ञान", dGk: "भारत और हरियाणा का सामान्य ज्ञान",
       newStories: "नई", newToday: "नई खबरें आज", today: "आज", yesterday: "कल",
-      comingTomorrow: "कल सुबह और खबरें आएँगी 🌅", olderNote: "पिछले 3 सप्ताह की खबरें।",
-      readTitle: "खबरें", readSub: "हर दिन दो नई खबरें। खबर पढ़ें, फिर कल और कुछ दिन बाद उस पर सवालों के जवाब दें।",
+      comingTomorrow: "हर सुबह 9 बजे नई खबरें 🌅", olderNote: "पिछले 7 दिन की खबरें।",
+      readTitle: "खबरें", readSub: "आज की मुख्य खबरें, हर सुबह नई। जो खबर आप पढ़ेंगे, उस पर कल और कुछ दिन बाद एक सवाल आएगा।",
       keyPoints: "मुख्य बातें", source: "स्रोत", markRead: "मैंने पढ़ ली ✓", alreadyRead: "पढ़ ली ✓",
       readToast: "बहुत बढ़िया! इस खबर के सवाल कल आएँगे।",
       recallTitle: "याद करो", recallSub: "याद से जवाब दें। खबर देखे बिना!",
@@ -201,7 +201,7 @@
     const unread = visibleStories().filter((s) => !S.read[s.id]).length;
     const newToday = visibleStories().filter((s) => s.unlock === today()).length;
     const due = dueList();
-    const dueQ = due.reduce((a, d) => a + (storyById(d.id).questions || []).length, 0);
+    const dueQ = Math.min(due.length, 10);
     const y = addDays(today(), -1);
     const diaryBadge = (S.diary[y] && !S.diaryRecall[y]) ? "1" : (!S.diary[today()] ? "✎" : "");
     app.innerHTML = `
@@ -230,7 +230,7 @@
   }
 
   function readList() {
-    const from = addDays(today(), -21);
+    const from = addDays(today(), -6);
     const list = visibleStories().filter((s) => !s.unlock || s.unlock >= from);
     if (!list.length) { app.innerHTML = `<h1>${t("readTitle")}</h1><p>${t("empty")}</p>`; return; }
     const groups = {};
@@ -247,7 +247,7 @@
         </button>`;
       });
     });
-    if (allStories().some((s) => s.unlock && s.unlock > today())) html += `<p class="sub center" style="margin-top:20px">${t("comingTomorrow")}</p>`;
+    html += `<p class="sub center" style="margin-top:20px">${t("comingTomorrow")}</p>`;
     app.innerHTML = html;
     app.querySelectorAll("[data-id]").forEach((b) => b.addEventListener("click", () => go({ name: "story", id: b.dataset.id })));
   }
@@ -343,13 +343,23 @@
       return;
     }
     const items = [];
-    due.forEach((d) => storyById(d.id).questions.forEach((q) => items.push(Object.assign({ storyId: d.id, round: d.round }, q))));
+    // One question per story per round (a different one in round 2), at most 10 a day; the rest wait until tomorrow.
+    const todays = due.slice(0, 10);
+    todays.forEach((d) => {
+      const qs = storyById(d.id).questions || [];
+      if (!qs.length) return;
+      const used = (S.reviews[d.id] || {}).q1;
+      const pool = qs.map((_, k) => k).filter((k) => k !== used);
+      const k = pool[Math.floor(Math.random() * pool.length)];
+      items.push(Object.assign({ storyId: d.id, round: d.round, qIndex: k }, qs[k]));
+    });
     route.started = true;
     runQuiz(t("recallTitle"), t("recallSub"), items, (c, n) => {
       const d = today();
-      due.forEach((x) => {
-        S.reviews[x.id] = S.reviews[x.id] || {};
-        S.reviews[x.id]["r" + x.round] = d;
+      items.forEach((x) => {
+        S.reviews[x.storyId] = S.reviews[x.storyId] || {};
+        S.reviews[x.storyId]["r" + x.round] = d;
+        if (x.round === 1) S.reviews[x.storyId].q1 = x.qIndex;
       });
       addScore(c, n); markActive(); save();
       route.started = false;

@@ -1,8 +1,7 @@
 // Aap ki Khabar news data.
-// Stories unlock on their `unlock` date (YYYY-MM-DD, Adelaide time), 2 per day.
-// Sunday batch: Sun–Wed (8 stories). Wednesday batch: Thu–Sat (6 stories). Append new stories to the END of `stories`.
-// Story ids: <unlock date>-<a|b>, e.g. 2026-12-14-a. Each question: q (en/hi), options (en/hi, same order),
-// answer = index of the correct option (the app shuffles options).
+// A daily run adds 5 top stories with today's `unlock` date (YYYY-MM-DD, Adelaide time) and ids <date>-a..e.
+// Append new stories to the END of `stories`; drop stories older than 30 days.
+// Each question: q (en/hi), options (en/hi, same order), answer = index of the correct option (the app shuffles options).
 
 window.AKK_DATA = {
   stories: [
@@ -79,8 +78,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-12-b",
-          unlock: "2026-12-12",
+          id: "2026-12-10-c",
+          unlock: "2026-12-10",
           category: { en: "Ambala", hi: "अंबाला" },
           icon: "🚌",
           title: {
@@ -115,8 +114,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-11-b",
-          unlock: "2026-12-11",
+          id: "2026-12-10-d",
+          unlock: "2026-12-10",
           category: { en: "Haryana", hi: "हरियाणा" },
           icon: "🪔",
           title: {
@@ -151,8 +150,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-12-a",
-          unlock: "2026-12-12",
+          id: "2026-12-10-e",
+          unlock: "2026-12-10",
           category: { en: "Cricket", hi: "क्रिकेट" },
           icon: "🏏",
           title: {
@@ -187,8 +186,8 @@ window.AKK_DATA = {
           ]
         },
         {
-          id: "2026-12-11-a",
-          unlock: "2026-12-11",
+          id: "2026-12-10-f",
+          unlock: "2026-12-10",
           category: { en: "Sport", hi: "खेल" },
           icon: "♟️",
           title: {

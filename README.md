@@ -4,8 +4,8 @@ A bilingual (English / हिंदी) news-and-memory app for older readers, b
 
 **How it works**
 
-1. **Padho (Read)**: two short, balanced Indian news stories unlock each day, including regional news, each with key points and a link to the source.
-2. **Yaad Karo (Recall)**: questions on each story arrive the day after it is read, then again four days after reading. Answering from memory, with a gap, strengthens recall.
+1. **Padho (Read)**: five short, balanced top Indian news stories every morning, including regional news, each with key points and a link to the source.
+2. **Yaad Karo (Recall)**: a question on each story read arrives the next day, and a different one four days after reading (up to 10 a day). Answering from memory, with a gap, strengthens recall.
 3. **Aaj ka Din (Diary)**: write three short lines in the evening and try to recall them the next morning.
 4. **GK Quiz**: a bonus general-knowledge round on Indian civics and history.
 
@@ -23,4 +23,4 @@ data/stories.js     weekly news batches and GK questions
 
 ## News updates
 
-New stories are added twice a week (Sunday and Wednesday) to `data/stories.js`, each with an `unlock` date so that two appear per day. See `CLAUDE.md` for the full content rules.
+A scheduled run adds five stories to `data/stories.js` every morning before 9am (Adelaide). See `CLAUDE.md` for the full content rules.
