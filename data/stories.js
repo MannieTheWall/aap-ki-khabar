@@ -400,6 +400,186 @@ window.AKK_DATA = {
               answer: 1
             }
           ]
+        },
+        {
+          id: "2026-12-12-a",
+          unlock: "2026-12-12",
+          category: { en: "National", hi: "देश" },
+          icon: "🇨🇦",
+          title: {
+            en: "Modi in Canada; trade deal expected after talks with Carney",
+            hi: "मोदी कनाडा में; कार्नी से बातचीत के बाद व्यापार समझौते की उम्मीद"
+          },
+          body: {
+            en: "Prime Minister Narendra Modi reached Toronto on Friday, 11 December, for a two-day visit to Canada. It is his first bilateral visit to the country since 2015. Tens of thousands of people of Indian origin were expected at his rally that evening at the Rogers Centre stadium.\n\nModi meets Canadian Prime Minister Mark Carney in Ottawa on Saturday. The two are expected to announce that talks on a free trade agreement are complete. The countries want trade between them to grow from about 30 billion Canadian dollars in 2025 to 70 billion by 2030.\n\nRelations had broken down in 2023, after Canada linked Indian agents to the killing of Sikh separatist Hardeep Singh Nijjar near Vancouver. India has always denied this, and in 2024 both countries expelled six of each other's diplomats.\n\nCarney chose not to attend the Toronto rally, calling it more of a personal event for Modi. Sikh groups protested outside the stadium. After Canada, Modi goes to the G20 summit in Florida.",
+            hi: "प्रधानमंत्री नरेंद्र मोदी शुक्रवार, 11 दिसंबर को दो दिन की कनाडा यात्रा पर टोरंटो पहुंचे। 2015 के बाद यह उनकी पहली द्विपक्षीय कनाडा यात्रा है। उसी शाम रॉजर्स सेंटर स्टेडियम में उनकी सभा में भारतीय मूल के हज़ारों लोगों के आने की उम्मीद थी।\n\nशनिवार को मोदी ओटावा में कनाडा के प्रधानमंत्री मार्क कार्नी से मिलेंगे। उम्मीद है कि दोनों नेता मुक्त व्यापार समझौते की बातचीत पूरी होने की घोषणा करेंगे। दोनों देश चाहते हैं कि आपसी व्यापार 2025 के लगभग 30 अरब कनाडाई डॉलर से बढ़कर 2030 तक 70 अरब हो जाए।\n\n2023 में रिश्ते तब बिगड़ गए थे, जब कनाडा ने वैंकूवर के पास सिख अलगाववादी हरदीप सिंह निज्जर की हत्या से भारतीय एजेंटों को जोड़ा था। भारत ने इससे हमेशा इनकार किया है। 2024 में दोनों देशों ने एक-दूसरे के छह-छह राजनयिकों को निकाल दिया था।\n\nकार्नी टोरंटो की सभा में नहीं गए। उन्होंने इसे मोदी का अपना कार्यक्रम बताया। स्टेडियम के बाहर सिख संगठनों ने विरोध प्रदर्शन किया। कनाडा के बाद मोदी फ्लोरिडा में होने वाले जी20 शिखर सम्मेलन में जाएंगे।"
+          },
+          keyPoints: {
+            en: ["First bilateral visit to Canada since 2015", "Meeting with PM Mark Carney in Ottawa on Saturday", "Trade target: 70 billion Canadian dollars by 2030", "Next stop: G20 summit in Florida"],
+            hi: ["2015 के बाद पहली द्विपक्षीय कनाडा यात्रा", "शनिवार को ओटावा में प्रधानमंत्री मार्क कार्नी से मुलाक़ात", "व्यापार लक्ष्य: 2030 तक 70 अरब कनाडाई डॉलर", "अगला पड़ाव: फ्लोरिडा में जी20 सम्मेलन"]
+          },
+          source: { name: "ABC News (AP)", url: "https://abcnews.com/Business/wireStory/indias-modi-visits-canada-free-trade-deal-sight-138838418" },
+          questions: [
+            {
+              q: { en: "In which city did Modi hold a rally in Canada?", hi: "मोदी ने कनाडा के किस शहर में सभा की?" },
+              options: { en: ["Vancouver", "Toronto", "Montreal"], hi: ["वैंकूवर", "टोरंटो", "मॉन्ट्रियल"] },
+              answer: 1
+            },
+            {
+              q: { en: "What is Canada's Prime Minister called?", hi: "कनाडा के प्रधानमंत्री का नाम क्या है?" },
+              options: { en: ["Mark Carney", "Justin Trudeau", "Pierre Poilievre"], hi: ["मार्क कार्नी", "जस्टिन ट्रूडो", "पियरे पॉलिएव"] },
+              answer: 0
+            },
+            {
+              q: { en: "Where does Modi go after Canada?", hi: "कनाडा के बाद मोदी कहां जाएंगे?" },
+              options: { en: ["London", "Tokyo", "G20 summit in Florida"], hi: ["लंदन", "टोक्यो", "फ्लोरिडा में जी20 सम्मेलन"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-12-b",
+          unlock: "2026-12-12",
+          category: { en: "Economy", hi: "अर्थव्यवस्था" },
+          icon: "📈",
+          title: {
+            en: "Sensex bounces back, gaining over 750 points",
+            hi: "सेंसेक्स में ज़ोरदार वापसी, 750 से ज़्यादा अंक चढ़ा"
+          },
+          body: {
+            en: "Share prices recovered strongly on Friday, 11 December, a day after a sharp fall caused by higher US interest rates.\n\nThe markets opened lower in the morning. But buying picked up during the day, including by foreign investors. The BSE Sensex closed at 84,605, up more than 750 points, or about 0.9%. The NSE Nifty closed at 25,922, up more than 200 points.\n\nCar makers and banks led the rise. Tata Motors Passenger Vehicles, Axis Bank, IndiGo's parent InterGlobe Aviation, Bajaj Auto and Mahindra & Mahindra were among the biggest gainers. Shares of IT companies and metal companies fell. Infosys, Dr. Reddy's Laboratories and HCL Technologies were among the losers.\n\nA fall in world crude oil prices also helped. Brent crude was about 86 dollars a barrel in the afternoon. Cheaper oil is good news for India, which imports most of its oil.",
+            hi: "शुक्रवार, 11 दिसंबर को शेयर बाज़ार ने ज़ोरदार वापसी की। एक दिन पहले अमेरिका में ब्याज दरें बढ़ने से बाज़ार तेज़ी से गिरा था।\n\nसुबह बाज़ार गिरावट के साथ खुला, लेकिन दिन में खरीदारी बढ़ी, जिसमें विदेशी निवेशक भी शामिल थे। बीएसई सेंसेक्स 750 से ज़्यादा अंक, यानी लगभग 0.9%, चढ़कर 84,605 पर बंद हुआ। एनएसई निफ्टी 200 से ज़्यादा अंक बढ़कर 25,922 पर बंद हुआ।\n\nकार कंपनियों और बैंकों के शेयर सबसे आगे रहे। टाटा मोटर्स पैसेंजर व्हीकल्स, एक्सिस बैंक, इंडिगो की मूल कंपनी इंटरग्लोब एविएशन, बजाज ऑटो और महिंद्रा एंड महिंद्रा सबसे ज़्यादा बढ़ने वालों में थे। आईटी और धातु कंपनियों के शेयर गिरे। इंफोसिस, डॉ. रेड्डीज़ लैबोरेटरीज़ और एचसीएल टेक्नोलॉजीज़ गिरने वालों में रहे।\n\nदुनिया में कच्चे तेल के दाम घटने से भी मदद मिली। दोपहर में ब्रेंट कच्चा तेल लगभग 86 डॉलर प्रति बैरल था। सस्ता तेल भारत के लिए अच्छी खबर है, क्योंकि भारत अपना ज़्यादातर तेल बाहर से खरीदता है।"
+          },
+          keyPoints: {
+            en: ["Sensex closed at 84,605, up over 750 points", "Nifty closed at 25,922", "Car makers and banks led the gains", "Cheaper crude oil helped"],
+            hi: ["सेंसेक्स 750 से ज़्यादा अंक चढ़कर 84,605 पर बंद", "निफ्टी 25,922 पर बंद", "कार कंपनियां और बैंक सबसे आगे", "सस्ते कच्चे तेल से मदद"]
+          },
+          source: { name: "Kotak Neo", url: "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/" },
+          questions: [
+            {
+              q: { en: "Roughly how many points did the Sensex gain on 11 December?", hi: "11 दिसंबर को सेंसेक्स लगभग कितने अंक चढ़ा?" },
+              options: { en: ["About 150", "About 400", "Over 750"], hi: ["लगभग 150", "लगभग 400", "750 से ज़्यादा"] },
+              answer: 2
+            },
+            {
+              q: { en: "Which shares led the rise?", hi: "किन शेयरों ने बढ़त की अगुवाई की?" },
+              options: { en: ["Car makers and banks", "IT companies", "Metal companies"], hi: ["कार कंपनियां और बैंक", "आईटी कंपनियां", "धातु कंपनियां"] },
+              answer: 0
+            },
+            {
+              q: { en: "What else helped the market?", hi: "बाज़ार को और किस बात से मदद मिली?" },
+              options: { en: ["A rise in gold prices", "A fall in crude oil prices", "A cut in GST"], hi: ["सोने के दाम बढ़ना", "कच्चे तेल के दाम घटना", "जीएसटी में कटौती"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-12-c",
+          unlock: "2026-12-12",
+          category: { en: "Haryana", hi: "हरियाणा" },
+          icon: "🥔",
+          title: {
+            en: "Potato buying begins at Mulana mandi in Ambala",
+            hi: "अंबाला की मुलाना मंडी में आलू की खरीद शुरू"
+          },
+          body: {
+            en: "Potato buying has started at the Mulana grain market (mandi) in Ambala district. The first day of buying was Friday, 11 December.\n\nUntil now, potato farmers of the area had to take their crop to markets in Babain, Pipli or Shahabad. Selling close to home will save them time and transport costs.\n\nBidding started at 800 rupees a quintal and went up to 1,050 rupees a quintal on the first day. Farmers said this was about 2 rupees a kilo more than the going market rate.\n\nFormer MLA Santosh Sarwan and market committee chairman Jasmer Rana started the buying. The first lot came from Darshan Singh, a farmer from Sardehdi village. He was honoured with a shawl and a reward of 1,100 rupees.\n\nFarmers and commission agents had asked Haryana's Agriculture Minister Shyam Singh Rana for this when he visited the mandi on 24 November. They thanked Chief Minister Nayab Singh Saini and the minister.",
+            hi: "अंबाला ज़िले की मुलाना अनाज मंडी में आलू की खरीद शुरू हो गई है। खरीद का पहला दिन शुक्रवार, 11 दिसंबर था।\n\nअब तक इलाके के आलू किसानों को अपनी फ़सल बबैन, पिपली या शाहाबाद की मंडियों में ले जानी पड़ती थी। घर के पास बिक्री होने से उनका समय और ढुलाई का खर्च बचेगा।\n\nपहले दिन बोली 800 रुपये प्रति क्विंटल से शुरू हुई और 1,050 रुपये प्रति क्विंटल तक पहुंची। किसानों ने बताया कि यह बाज़ार भाव से लगभग 2 रुपये प्रति किलो ज़्यादा है।\n\nपूर्व विधायक संतोष सारवान और मार्केट कमेटी के चेयरमैन जसमेर राणा ने खरीद शुरू कराई। पहली ढेरी सरदेहड़ी गांव के किसान दर्शन सिंह की थी। उन्हें शॉल और 1,100 रुपये का इनाम देकर सम्मानित किया गया।\n\nकिसानों और आढ़तियों ने 24 नवंबर को मंडी आए हरियाणा के कृषि मंत्री श्याम सिंह राणा से यह मांग की थी। उन्होंने मुख्यमंत्री नायब सिंह सैनी और कृषि मंत्री का धन्यवाद किया।"
+          },
+          keyPoints: {
+            en: ["Potato buying began at Mulana mandi on 11 December", "Price went up to 1,050 rupees a quintal", "Farmers no longer need to go to Babain, Pipli or Shahabad", "Demand was made to the Agriculture Minister on 24 November"],
+            hi: ["11 दिसंबर को मुलाना मंडी में आलू की खरीद शुरू", "भाव 1,050 रुपये प्रति क्विंटल तक पहुंचा", "किसानों को अब बबैन, पिपली या शाहाबाद नहीं जाना पड़ेगा", "24 नवंबर को कृषि मंत्री से की गई थी मांग"]
+          },
+          source: { name: "Amar Ujala", url: "https://www.amarujala.com/haryana/ambala/potato-procurement-begins-at-mulana-mandi-prices-reach-up-to-rs-1050-per-quintal-on-the-first-day-ambala-news-c-36-1-amb1002-173954-2026-12-12" },
+          questions: [
+            {
+              q: { en: "Which crop is now being bought at Mulana mandi?", hi: "मुलाना मंडी में अब किस फ़सल की खरीद हो रही है?" },
+              options: { en: ["Wheat", "Potato", "Sugarcane"], hi: ["गेहूं", "आलू", "गन्ना"] },
+              answer: 1
+            },
+            {
+              q: { en: "What was the highest price on the first day?", hi: "पहले दिन सबसे ऊंचा भाव क्या रहा?" },
+              options: { en: ["800 rupees a quintal", "1,050 rupees a quintal", "1,500 rupees a quintal"], hi: ["800 रुपये प्रति क्विंटल", "1,050 रुपये प्रति क्विंटल", "1,500 रुपये प्रति क्विंटल"] },
+              answer: 1
+            },
+            {
+              q: { en: "How was the farmer with the first lot rewarded?", hi: "पहली ढेरी वाले किसान को क्या इनाम मिला?" },
+              options: { en: ["A shawl and 1,100 rupees", "A tractor", "A gold medal"], hi: ["शॉल और 1,100 रुपये", "एक ट्रैक्टर", "एक स्वर्ण पदक"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-12-d",
+          unlock: "2026-12-12",
+          category: { en: "Sport", hi: "खेल" },
+          icon: "🏸",
+          title: {
+            en: "Lakshya Sen beats world champion to reach World Tour Finals semis",
+            hi: "लक्ष्य सेन विश्व चैंपियन को हराकर वर्ल्ड टूर फ़ाइनल्स के सेमीफ़ाइनल में"
+          },
+          body: {
+            en: "India's badminton star Lakshya Sen has reached the semi-finals of the BWF World Tour Finals in Hangzhou, China. This season-ending event brings together only the year's top eight players in each event.\n\nOn Friday, 11 December, Lakshya beat world champion Alex Lanier of France 21-12, 21-13. The match lasted 45 minutes. Lanier led 5-1 early in the first game, but Lakshya came back strongly and did not lose a game after that.\n\nIt was Lakshya's third win in three group matches. Earlier he beat Kunlavut Vitidsarn of Thailand and Anders Antonsen of Denmark, so he finished top of his group.\n\nThis is his first semi-final at the World Tour Finals since 2021, when he lost to Viktor Axelsen. The semi-finals are on Saturday, 12 December, and the final on Sunday.\n\nIn the women's event, PV Sindhu could not reach the semi-finals.",
+            hi: "भारत के बैडमिंटन स्टार लक्ष्य सेन चीन के हांगझोउ में चल रहे बीडब्ल्यूएफ़ वर्ल्ड टूर फ़ाइनल्स के सेमीफ़ाइनल में पहुंच गए हैं। साल के अंत में होने वाले इस टूर्नामेंट में हर वर्ग के सिर्फ़ शीर्ष आठ खिलाड़ी खेलते हैं।\n\nशुक्रवार, 11 दिसंबर को लक्ष्य ने फ्रांस के विश्व चैंपियन एलेक्स लानियर को 21-12, 21-13 से हराया। मैच 45 मिनट चला। पहले गेम में लानियर 5-1 से आगे थे, लेकिन लक्ष्य ने ज़ोरदार वापसी की और इसके बाद कोई गेम नहीं हारे।\n\nग्रुप के तीनों मैचों में यह लक्ष्य की तीसरी जीत थी। इससे पहले उन्होंने थाईलैंड के कुनलावुत वितिदसर्न और डेनमार्क के एंडर्स एंटोनसेन को हराया था, इसलिए वे अपने ग्रुप में पहले स्थान पर रहे।\n\n2021 के बाद यह इस टूर्नामेंट में उनका पहला सेमीफ़ाइनल है। तब वे विक्टर एक्सेलसेन से हारे थे। सेमीफ़ाइनल शनिवार, 12 दिसंबर को और फ़ाइनल रविवार को है।\n\nमहिला वर्ग में पीवी सिंधु सेमीफ़ाइनल में नहीं पहुंच सकीं।"
+          },
+          keyPoints: {
+            en: ["Beat world champion Alex Lanier 21-12, 21-13", "Won all three group matches", "First semi-final at this event since 2021", "Event held in Hangzhou, China"],
+            hi: ["विश्व चैंपियन एलेक्स लानियर को 21-12, 21-13 से हराया", "ग्रुप के तीनों मैच जीते", "2021 के बाद इस टूर्नामेंट का पहला सेमीफ़ाइनल", "टूर्नामेंट चीन के हांगझोउ में"]
+          },
+          source: { name: "IANS", url: "https://ianslive.in/lakshya-sen-beats-world-champion-alex-lanier-reaches-semis-at-bwf-world-tour-finals--20261211181137" },
+          questions: [
+            {
+              q: { en: "Which sport does Lakshya Sen play?", hi: "लक्ष्य सेन कौन-सा खेल खेलते हैं?" },
+              options: { en: ["Tennis", "Table tennis", "Badminton"], hi: ["टेनिस", "टेबल टेनिस", "बैडमिंटन"] },
+              answer: 2
+            },
+            {
+              q: { en: "Whom did Lakshya beat on 11 December?", hi: "11 दिसंबर को लक्ष्य ने किसे हराया?" },
+              options: { en: ["World champion Alex Lanier", "Viktor Axelsen", "PV Sindhu"], hi: ["विश्व चैंपियन एलेक्स लानियर", "विक्टर एक्सेलसेन", "पीवी सिंधु"] },
+              answer: 0
+            },
+            {
+              q: { en: "In which country is the tournament being held?", hi: "यह टूर्नामेंट किस देश में हो रहा है?" },
+              options: { en: ["Japan", "China", "Indonesia"], hi: ["जापान", "चीन", "इंडोनेशिया"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-12-e",
+          unlock: "2026-12-12",
+          category: { en: "Health & culture", hi: "स्वास्थ्य और संस्कृति" },
+          icon: "🌿",
+          title: {
+            en: "World Ayurveda Congress under way in Bhubaneswar",
+            hi: "भुवनेश्वर में विश्व आयुर्वेद कांग्रेस शुरू"
+          },
+          body: {
+            en: "The 11th World Ayurveda Congress is being held in Bhubaneswar, the capital of Odisha, from 10 to 13 December. It is taking place at the Janata Maidan ground.\n\nAbout 10,000 delegates from 45 countries are expected. They include doctors, researchers, medicine makers, government officials and representatives of the World Health Organization. The theme is 'Integrated Ayurveda for Global Health'.\n\nThe meeting is organised by the World Ayurveda Foundation, with the Union Ministry of Ayush and the Odisha government. Around 1,400 research papers will be discussed. Experts will talk about how Ayurveda can work alongside modern medicine, and even how new technology such as AI can help.\n\nAlongside it, the National Arogya Expo has more than 200 stalls of herbal products, Ayurveda hospitals and wellness groups. It is open to the public from 10 am to 8 pm, and visitors can get free health check-ups from Ayush doctors. Over 1.5 lakh visitors are expected over the four days.",
+            hi: "11वीं विश्व आयुर्वेद कांग्रेस ओडिशा की राजधानी भुवनेश्वर में 10 से 13 दिसंबर तक हो रही है। इसका आयोजन जनता मैदान में किया गया है।\n\nइसमें 45 देशों से लगभग 10,000 प्रतिनिधियों के आने की उम्मीद है। इनमें डॉक्टर, शोधकर्ता, दवा निर्माता, सरकारी अधिकारी और विश्व स्वास्थ्य संगठन के प्रतिनिधि शामिल हैं। इसका विषय है 'वैश्विक स्वास्थ्य के लिए एकीकृत आयुर्वेद'।\n\nयह सम्मेलन विश्व आयुर्वेद फ़ाउंडेशन, केंद्रीय आयुष मंत्रालय और ओडिशा सरकार मिलकर करा रहे हैं। लगभग 1,400 शोध-पत्रों पर चर्चा होगी। विशेषज्ञ इस पर बात करेंगे कि आयुर्वेद आधुनिक चिकित्सा के साथ कैसे काम कर सकता है, और एआई जैसी नई तकनीक इसमें कैसे मदद कर सकती है।\n\nइसके साथ राष्ट्रीय आरोग्य एक्सपो भी लगा है, जिसमें जड़ी-बूटी उत्पादों, आयुर्वेद अस्पतालों और वेलनेस संस्थाओं के 200 से ज़्यादा स्टॉल हैं। यह आम लोगों के लिए सुबह 10 से रात 8 बजे तक खुला है, और यहां आयुष डॉक्टरों से मुफ़्त स्वास्थ्य जांच कराई जा सकती है। चार दिनों में डेढ़ लाख से ज़्यादा लोगों के आने की उम्मीद है।"
+          },
+          keyPoints: {
+            en: ["11th World Ayurveda Congress, 10–13 December", "About 10,000 delegates from 45 countries", "Theme: Integrated Ayurveda for Global Health", "Free health check-ups at the Arogya Expo"],
+            hi: ["11वीं विश्व आयुर्वेद कांग्रेस, 10–13 दिसंबर", "45 देशों से लगभग 10,000 प्रतिनिधि", "विषय: वैश्विक स्वास्थ्य के लिए एकीकृत आयुर्वेद", "आरोग्य एक्सपो में मुफ़्त स्वास्थ्य जांच"]
+          },
+          source: { name: "OdishaBytes", url: "https://odishabytes.com/world-ayurveda-congress-in-bhubaneswar-from-december-10/" },
+          questions: [
+            {
+              q: { en: "In which city is the World Ayurveda Congress being held?", hi: "विश्व आयुर्वेद कांग्रेस किस शहर में हो रही है?" },
+              options: { en: ["Bhubaneswar", "Kochi", "Varanasi"], hi: ["भुवनेश्वर", "कोच्चि", "वाराणसी"] },
+              answer: 0
+            },
+            {
+              q: { en: "About how many countries are sending delegates?", hi: "लगभग कितने देशों से प्रतिनिधि आ रहे हैं?" },
+              options: { en: ["15", "45", "100"], hi: ["15", "45", "100"] },
+              answer: 1
+            },
+            {
+              q: { en: "What can visitors get free at the Arogya Expo?", hi: "आरोग्य एक्सपो में लोगों को मुफ़्त में क्या मिल सकता है?" },
+              options: { en: ["Train tickets", "Cooking classes", "Health check-ups"], hi: ["रेल टिकट", "खाना बनाने की कक्षा", "स्वास्थ्य जांच"] },
+              answer: 2
+            }
+          ]
         }
   ],
 
