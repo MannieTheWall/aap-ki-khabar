@@ -580,6 +580,186 @@ window.AKK_DATA = {
               answer: 2
             }
           ]
+        },
+        {
+          id: "2026-12-13-a",
+          unlock: "2026-12-13",
+          category: { en: "National", hi: "राष्ट्रीय" },
+          icon: "🤝",
+          title: {
+            en: "India and Canada finish talks on a trade deal",
+            hi: "भारत और कनाडा ने व्यापार समझौते पर बातचीत पूरी की"
+          },
+          body: {
+            en: "India and Canada have finished negotiating a big trade agreement, called the Comprehensive Economic Partnership Agreement, or CEPA. It was announced in Ottawa, Canada's capital, on Saturday, 12 December, during Prime Minister Narendra Modi's visit.\n\nModi and Canadian Prime Minister Mark Carney watched as Commerce Minister Piyush Goyal and his Canadian counterpart, Maninder Sidhu, exchanged a joint statement. Carney said the deal will cut or remove tariffs on more than 95% of the trade between the two countries.\n\nThe agreement covers goods, services, investment and the movement of professionals. The two sides want trade to reach 50 billion US dollars a year by 2030, up from about 21 billion dollars in 2025.\n\nThe talks were restarted only in November 2025, after relations had been badly strained for two years. Modi said the deal had been finalised within just a year. He named energy, critical minerals, artificial intelligence and farming as areas for more work together.\n\nThe final text still has to be signed and approved, and no date for that has been given.",
+            hi: "भारत और कनाडा ने एक बड़े व्यापार समझौते पर बातचीत पूरी कर ली है। इसे व्यापक आर्थिक साझेदारी समझौता, यानी सेपा (CEPA) कहा जाता है। प्रधानमंत्री नरेंद्र मोदी की यात्रा के दौरान शनिवार, 12 दिसंबर को कनाडा की राजधानी ओटावा में इसकी घोषणा हुई।\n\nमोदी और कनाडा के प्रधानमंत्री मार्क कार्नी की मौजूदगी में वाणिज्य मंत्री पीयूष गोयल और कनाडा के मंत्री मनिंदर सिद्धू ने एक संयुक्त बयान का आदान-प्रदान किया। कार्नी ने कहा कि इस समझौते से दोनों देशों के बीच 95% से ज़्यादा व्यापार पर शुल्क घटेगा या पूरी तरह खत्म होगा।\n\nसमझौते में सामान, सेवाएं, निवेश और पेशेवर लोगों का आना-जाना शामिल है। दोनों देश चाहते हैं कि 2030 तक आपसी व्यापार सालाना 50 अरब अमेरिकी डॉलर तक पहुंचे। 2025 में यह लगभग 21 अरब डॉलर था।\n\nदो साल तक रिश्ते काफ़ी बिगड़े रहने के बाद यह बातचीत नवंबर 2025 में ही दोबारा शुरू हुई थी। मोदी ने कहा कि सिर्फ़ एक साल में यह समझौता तय हो गया। उन्होंने ऊर्जा, अहम खनिज, आर्टिफ़िशियल इंटेलिजेंस और खेती को आगे मिलकर काम करने के क्षेत्र बताया।\n\nसमझौते के अंतिम दस्तावेज़ पर अभी हस्ताक्षर और मंज़ूरी बाकी है, और इसकी कोई तारीख नहीं बताई गई है।"
+          },
+          keyPoints: {
+            en: ["Trade talks concluded in Ottawa on 12 December", "Tariffs to be cut or removed on over 95% of trade, says Carney", "Target: 50 billion dollars of trade a year by 2030", "Final signing date not yet set"],
+            hi: ["12 दिसंबर को ओटावा में व्यापार वार्ता पूरी", "कार्नी के अनुसार 95% से ज़्यादा व्यापार पर शुल्क घटेगा या खत्म होगा", "लक्ष्य: 2030 तक सालाना 50 अरब डॉलर का व्यापार", "अंतिम हस्ताक्षर की तारीख अभी तय नहीं"]
+          },
+          source: { name: "The Tribune", url: "https://www.tribuneindia.com/news/usa-news/india-canada-announce-conclusion-of-cepa-negotiations-as-pm-modi-carney-witness-exchange-of-declaration" },
+          questions: [
+            {
+              q: { en: "In which city was the end of the trade talks announced?", hi: "व्यापार वार्ता पूरी होने की घोषणा किस शहर में हुई?" },
+              options: { en: ["Toronto", "Ottawa", "New Delhi"], hi: ["टोरंटो", "ओटावा", "नई दिल्ली"] },
+              answer: 1
+            },
+            {
+              q: { en: "What yearly trade target have the two countries set for 2030?", hi: "दोनों देशों ने 2030 के लिए सालाना व्यापार का क्या लक्ष्य रखा है?" },
+              options: { en: ["50 billion dollars", "10 billion dollars", "200 billion dollars"], hi: ["50 अरब डॉलर", "10 अरब डॉलर", "200 अरब डॉलर"] },
+              answer: 0
+            },
+            {
+              q: { en: "When were the trade talks restarted?", hi: "व्यापार वार्ता दोबारा कब शुरू हुई थी?" },
+              options: { en: ["January 2020", "March 2024", "November 2025"], hi: ["जनवरी 2020", "मार्च 2024", "नवंबर 2025"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-13-b",
+          unlock: "2026-12-13",
+          category: { en: "Politics", hi: "राजनीति" },
+          icon: "🗳️",
+          title: {
+            en: "Congress starts UP campaign in Mathura; row over a speaker's remark",
+            hi: "कांग्रेस ने मथुरा से यूपी चुनाव अभियान शुरू किया; एक वक्ता की टिप्पणी पर विवाद"
+          },
+          body: {
+            en: "The Congress began its campaign for the 2027 Uttar Pradesh assembly election with a rally in Mathura on Friday, 11 December. Rahul Gandhi, Leader of the Opposition in the Lok Sabha, led the rally, called 'Haq Ki Ladai' (fight for rights). The party says the campaign will focus on jobs, the rights of young people and problems in government recruitment.\n\nBefore Gandhi spoke, the party's state in-charge, Rajendra Pal Gautam, paid tribute to several national leaders and included Mohammad Ali Jinnah, Pakistan's founder, in the list.\n\nThe BJP strongly criticised this. Its spokespersons, including Gaurav Bhatia and Sambit Patra, said it showed the Congress's thinking and asked why Gandhi did not correct the speaker.\n\nGautam later said it was a slip of the tongue and apologised. Other Congress leaders said the BJP was worried by the size of the crowd and was trying to draw attention away from issues like unemployment.\n\nThe Uttar Pradesh election is due in early 2027.",
+            hi: "कांग्रेस ने 2027 के उत्तर प्रदेश विधानसभा चुनाव के लिए अपना अभियान शुक्रवार, 11 दिसंबर को मथुरा में एक रैली से शुरू किया। लोकसभा में विपक्ष के नेता राहुल गांधी ने 'हक़ की लड़ाई' नाम की इस रैली की अगुवाई की। पार्टी का कहना है कि अभियान का ज़ोर रोज़गार, युवाओं के अधिकार और सरकारी भर्तियों में गड़बड़ियों पर रहेगा।\n\nराहुल गांधी के बोलने से पहले पार्टी के प्रदेश प्रभारी राजेंद्र पाल गौतम ने कई राष्ट्रीय नेताओं को श्रद्धांजलि दी, और इस सूची में पाकिस्तान के संस्थापक मोहम्मद अली जिन्ना का नाम भी ले लिया।\n\nभाजपा ने इसकी कड़ी आलोचना की। गौरव भाटिया और संबित पात्रा समेत उसके प्रवक्ताओं ने कहा कि इससे कांग्रेस की सोच दिखती है, और पूछा कि राहुल गांधी ने वक्ता को टोका क्यों नहीं।\n\nगौतम ने बाद में कहा कि यह ज़ुबान फिसलना था और माफ़ी मांगी। कांग्रेस के दूसरे नेताओं ने कहा कि रैली में आई भीड़ से भाजपा परेशान है और बेरोज़गारी जैसे मुद्दों से ध्यान हटाना चाहती है।\n\nउत्तर प्रदेश का चुनाव 2027 की शुरुआत में होना है।"
+          },
+          keyPoints: {
+            en: ["Congress rally in Mathura on 11 December starts UP campaign", "Party says focus is jobs and youth rights", "BJP criticised a speaker naming Jinnah in a tribute", "The speaker apologised, calling it a slip of the tongue"],
+            hi: ["11 दिसंबर को मथुरा रैली से कांग्रेस का यूपी अभियान शुरू", "पार्टी के अनुसार ज़ोर रोज़गार और युवाओं के अधिकार पर", "श्रद्धांजलि में जिन्ना का नाम लेने पर भाजपा ने आलोचना की", "वक्ता ने इसे ज़ुबान फिसलना बताकर माफ़ी मांगी"]
+          },
+          source: { name: "Outlook India", url: "https://www.outlookindia.com/elections/up-elections-2027-jinnah-remark-rahul-gandhi-mathura-rally-bjp-congress-modern-day-muslim-league" },
+          questions: [
+            {
+              q: { en: "In which city did the Congress start its UP campaign?", hi: "कांग्रेस ने यूपी अभियान किस शहर से शुरू किया?" },
+              options: { en: ["Lucknow", "Varanasi", "Mathura"], hi: ["लखनऊ", "वाराणसी", "मथुरा"] },
+              answer: 2
+            },
+            {
+              q: { en: "What is the campaign called?", hi: "इस अभियान का नाम क्या है?" },
+              options: { en: ["Haq Ki Ladai", "Bharat Jodo", "Jan Aashirwad"], hi: ["हक़ की लड़ाई", "भारत जोड़ो", "जन आशीर्वाद"] },
+              answer: 0
+            },
+            {
+              q: { en: "What did the speaker say about his remark later?", hi: "वक्ता ने बाद में अपनी टिप्पणी के बारे में क्या कहा?" },
+              options: { en: ["He stood by it", "It was a slip of the tongue", "He was misquoted by the media"], hi: ["वे उस पर कायम हैं", "यह ज़ुबान फिसलना था", "मीडिया ने गलत छापा"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-13-c",
+          unlock: "2026-12-13",
+          category: { en: "Ambala", hi: "अंबाला" },
+          icon: "🏛️",
+          title: {
+            en: "2,000 tickets booked in two days for Ambala's 1857 memorial",
+            hi: "अंबाला के 1857 शहीद स्मारक के दो दिन में 2,000 टिकट बुक"
+          },
+          body: {
+            en: "People are keen to visit Ambala's new Shaheed Smarak, the memorial to India's First War of Independence of 1857. More than 2,000 tickets were booked within two days of the ticket prices being announced.\n\nThe memorial covers about 22 acres. It has 23 galleries that tell the story of the 1857 uprising using old documents, digital screens and multimedia shows. There are also light and sound shows and virtual reality experiences.\n\nThe Haryana government will start charging for entry from 18 December, with separate tickets for the museum, the shows and parking. Visitors can book a time slot online or buy tickets at the memorial.\n\nAbout 100 schools and colleges across Haryana have written in, wanting to bring students on study trips. Five schools have already confirmed their dates, and others are waiting for their exams to finish.\n\nThe memorial's director, Dr Kuldeep Saini, said bookings are coming in fast. He hopes the memorial will connect young people with history and become a major place for tourists to visit.",
+            hi: "अंबाला के नए शहीद स्मारक को देखने के लिए लोगों में उत्साह है। यह 1857 के प्रथम स्वतंत्रता संग्राम की याद में बना है। टिकट की दरें घोषित होने के दो दिन के भीतर ही 2,000 से ज़्यादा टिकट बुक हो गए।\n\nस्मारक लगभग 22 एकड़ में फैला है। इसमें 23 गैलरी हैं, जो पुराने दस्तावेज़ों, डिजिटल स्क्रीन और मल्टीमीडिया के ज़रिए 1857 की क्रांति की कहानी बताती हैं। यहां लाइट एंड साउंड शो और वर्चुअल रियलिटी का अनुभव भी है।\n\nहरियाणा सरकार 18 दिसंबर से प्रवेश शुल्क लेना शुरू करेगी। संग्रहालय, शो और पार्किंग के लिए अलग-अलग टिकट होंगे। लोग ऑनलाइन समय तय करके बुकिंग कर सकते हैं या स्मारक पर टिकट खरीद सकते हैं।\n\nहरियाणा भर के लगभग 100 स्कूल-कॉलेजों ने विद्यार्थियों को शैक्षिक यात्रा पर लाने के लिए संपर्क किया है। पांच स्कूलों ने अपनी तारीख पक्की कर ली है, और बाकी अपनी परीक्षाएं खत्म होने का इंतज़ार कर रहे हैं।\n\nस्मारक के निदेशक डॉ. कुलदीप सैनी ने कहा कि बुकिंग तेज़ी से आ रही है। उन्हें उम्मीद है कि यह स्मारक युवाओं को इतिहास से जोड़ेगा और पर्यटकों के घूमने की बड़ी जगह बनेगा।"
+          },
+          keyPoints: {
+            en: ["Over 2,000 tickets booked in two days", "23 galleries on the 1857 uprising, over about 22 acres", "Paid entry starts 18 December", "About 100 schools and colleges want study trips"],
+            hi: ["दो दिन में 2,000 से ज़्यादा टिकट बुक", "करीब 22 एकड़ में 1857 की क्रांति पर 23 गैलरी", "18 दिसंबर से प्रवेश शुल्क शुरू", "लगभग 100 स्कूल-कॉलेज शैक्षिक यात्रा के इच्छुक"]
+          },
+          source: { name: "Amar Ujala", url: "https://www.amarujala.com/haryana/ambala/excitement-to-see-the-martyrs-memorial-two-thousand-tickets-booked-in-two-days-ambala-news-c-36-1-amb1002-174012-2026-12-13" },
+          questions: [
+            {
+              q: { en: "How many tickets were booked in the first two days?", hi: "पहले दो दिनों में कितने टिकट बुक हुए?" },
+              options: { en: ["200", "More than 2,000", "About 20,000"], hi: ["200", "2,000 से ज़्यादा", "लगभग 20,000"] },
+              answer: 1
+            },
+            {
+              q: { en: "From which date will paid entry start?", hi: "प्रवेश शुल्क किस तारीख से शुरू होगा?" },
+              options: { en: ["18 December", "1 January", "26 January"], hi: ["18 दिसंबर", "1 जनवरी", "26 जनवरी"] },
+              answer: 0
+            },
+            {
+              q: { en: "How many galleries does the memorial have?", hi: "स्मारक में कितनी गैलरी हैं?" },
+              options: { en: ["5", "10", "23"], hi: ["5", "10", "23"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-13-d",
+          unlock: "2026-12-13",
+          category: { en: "Cricket", hi: "क्रिकेट" },
+          icon: "🏏",
+          title: {
+            en: "India can make history in first ODI against Sri Lanka today",
+            hi: "श्रीलंका के ख़िलाफ़ आज पहले वनडे में भारत रच सकता है इतिहास"
+          },
+          body: {
+            en: "India play Sri Lanka in the first of three one-day internationals today, Sunday 13 December, in Visakhapatnam. The match starts at 2 pm Indian time.\n\nIndia have beaten Sri Lanka 99 times in 171 ODIs. One more win would make India the first team in the world to win 100 ODIs against a single opponent. Sri Lanka have won 59 matches against India.\n\nShubman Gill captains India, with KL Rahul as vice-captain. Rohit Sharma and Virat Kohli are in the squad, and Ravindra Jadeja and Jasprit Bumrah have been recalled. Reports say Ishan Kishan may bat at number four in place of Shreyas Iyer.\n\nSri Lanka are led by Kusal Mendis. Their opening batter Pathum Nissanka is back after a hamstring injury.\n\nIndia have a strong home record, winning 40 of 55 home ODIs against Sri Lanka. The second ODI is in Bengaluru on 16 December and the third in Ahmedabad on 19 December, followed by three T20 matches.",
+            hi: "भारत आज, रविवार 13 दिसंबर को विशाखापत्तनम में श्रीलंका के ख़िलाफ़ तीन वनडे मैचों की सीरीज़ का पहला मैच खेलेगा। मैच भारतीय समय के अनुसार दोपहर 2 बजे शुरू होगा।\n\nभारत ने 171 वनडे मैचों में श्रीलंका को 99 बार हराया है। एक और जीत के साथ भारत दुनिया की पहली टीम बन जाएगा, जिसने किसी एक टीम के ख़िलाफ़ 100 वनडे जीते हों। श्रीलंका ने भारत के ख़िलाफ़ 59 मैच जीते हैं।\n\nभारत की कप्तानी शुभमन गिल कर रहे हैं और केएल राहुल उप-कप्तान हैं। टीम में रोहित शर्मा और विराट कोहली हैं, और रवींद्र जडेजा व जसप्रीत बुमराह की वापसी हुई है। ख़बरों के मुताबिक श्रेयस अय्यर की जगह ईशान किशन चौथे नंबर पर बल्लेबाज़ी कर सकते हैं।\n\nश्रीलंका की कप्तानी कुसल मेंडिस के हाथ में है। उनके सलामी बल्लेबाज़ पथुम निसंका हैमस्ट्रिंग चोट से उबरकर लौटे हैं।\n\nघरेलू मैदान पर भारत का रिकॉर्ड मज़बूत है। उसने श्रीलंका के ख़िलाफ़ घर में खेले 55 में से 40 वनडे जीते हैं। दूसरा वनडे 16 दिसंबर को बेंगलुरु में और तीसरा 19 दिसंबर को अहमदाबाद में होगा। इसके बाद तीन टी20 मैच होंगे।"
+          },
+          keyPoints: {
+            en: ["First ODI today in Visakhapatnam, 2 pm IST", "A win would be India's 100th ODI win over Sri Lanka, a world record", "Shubman Gill captains India; Kusal Mendis leads Sri Lanka", "Next ODIs: Bengaluru (16 Dec) and Ahmedabad (19 Dec)"],
+            hi: ["पहला वनडे आज विशाखापत्तनम में, दोपहर 2 बजे", "जीत हुई तो श्रीलंका पर भारत की 100वीं वनडे जीत, विश्व रिकॉर्ड", "भारत के कप्तान शुभमन गिल; श्रीलंका के कुसल मेंडिस", "अगले वनडे: बेंगलुरु (16 दिसंबर) और अहमदाबाद (19 दिसंबर)"]
+          },
+          source: { name: "WION", url: "https://www.wionews.com/sports/india-on-brink-of-100-odi-wins-record-against-sri-lanka-squad-schedule-vizag-1796540255888" },
+          questions: [
+            {
+              q: { en: "Where is the first ODI being played?", hi: "पहला वनडे कहां खेला जा रहा है?" },
+              options: { en: ["Chennai", "Visakhapatnam", "Kolkata"], hi: ["चेन्नई", "विशाखापत्तनम", "कोलकाता"] },
+              answer: 1
+            },
+            {
+              q: { en: "How many ODIs has India won against Sri Lanka so far?", hi: "भारत अब तक श्रीलंका के ख़िलाफ़ कितने वनडे जीत चुका है?" },
+              options: { en: ["59", "75", "99"], hi: ["59", "75", "99"] },
+              answer: 2
+            },
+            {
+              q: { en: "Who captains Sri Lanka?", hi: "श्रीलंका के कप्तान कौन हैं?" },
+              options: { en: ["Kusal Mendis", "Pathum Nissanka", "Wanindu Hasaranga"], hi: ["कुसल मेंडिस", "पथुम निसंका", "वानिंदु हसरंगा"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-13-e",
+          unlock: "2026-12-13",
+          category: { en: "Culture & travel", hi: "संस्कृति और पर्यटन" },
+          icon: "🏺",
+          title: {
+            en: "Dholavira named a Best Tourism Village by UN Tourism",
+            hi: "यूएन टूरिज़्म ने धोलावीरा को सर्वश्रेष्ठ पर्यटन गांव चुना"
+          },
+          body: {
+            en: "Dholavira, a village in Gujarat's Kutch district, has been named one of the Best Tourism Villages of 2026 by UN Tourism, the United Nations' tourism agency. The award was announced on 10 December at a ceremony in Buenos Aires, Argentina.\n\nDholavira is famous for the ruins of a city of the Indus Valley, or Harappan, civilisation, more than 4,500 years old. It sits on Khadir Bet island. The old city had a clever water system of reservoirs and channels, strong walls and well-planned streets. It became a UNESCO World Heritage Site in 2021.\n\nPrime Minister Narendra Modi called the award 'a matter of immense pride and joy' and said it was a tribute to the people and culture of Kutch. He noted that Dhordo, another Kutch village, won the same honour in 2023.\n\nAhobilam in Andhra Pradesh was also chosen for UN Tourism's programme to help villages improve. A tourism ministry official said rural tourism creates local jobs and helps people earn a living without moving away.",
+            hi: "गुजरात के कच्छ ज़िले के गांव धोलावीरा को संयुक्त राष्ट्र की पर्यटन संस्था यूएन टूरिज़्म ने 2026 के सर्वश्रेष्ठ पर्यटन गांवों में चुना है। इसकी घोषणा 10 दिसंबर को अर्जेंटीना के ब्यूनस आयर्स में एक समारोह में हुई।\n\nधोलावीरा सिंधु घाटी, यानी हड़प्पा सभ्यता के 4,500 साल से भी पुराने एक शहर के खंडहरों के लिए मशहूर है। यह खदिर बेट द्वीप पर है। इस प्राचीन शहर में जलाशयों और नालियों वाली पानी की बेहतरीन व्यवस्था, मज़बूत दीवारें और योजना से बनी गलियां थीं। 2021 में इसे यूनेस्को विश्व धरोहर स्थल का दर्जा मिला।\n\nप्रधानमंत्री नरेंद्र मोदी ने इसे 'बेहद गर्व और खुशी की बात' बताया और कहा कि यह कच्छ के लोगों और संस्कृति का सम्मान है। उन्होंने याद दिलाया कि कच्छ के ही एक और गांव धोरडो को 2023 में यही सम्मान मिला था।\n\nआंध्र प्रदेश के अहोबिलम को भी यूएन टूरिज़्म के उस कार्यक्रम के लिए चुना गया है, जो गांवों को बेहतर बनने में मदद करता है। पर्यटन मंत्रालय के एक अधिकारी ने कहा कि ग्रामीण पर्यटन से स्थानीय रोज़गार बनता है और लोगों को कमाई के लिए गांव छोड़ना नहीं पड़ता।"
+          },
+          keyPoints: {
+            en: ["Dholavira in Kutch, Gujarat, named a Best Tourism Village 2026", "Announced on 10 December in Buenos Aires", "Harappan city over 4,500 years old; UNESCO site since 2021", "Dhordo in Kutch won the same honour in 2023"],
+            hi: ["कच्छ, गुजरात का धोलावीरा 2026 का सर्वश्रेष्ठ पर्यटन गांव", "10 दिसंबर को ब्यूनस आयर्स में घोषणा", "4,500 साल से पुराना हड़प्पाकालीन शहर; 2021 से यूनेस्को धरोहर", "कच्छ के धोरडो को 2023 में यही सम्मान मिला था"]
+          },
+          source: { name: "DeshGujarat", url: "https://deshgujarat.com/2026/12/11/dholavira-in-gujarat-recognised-as-best-tourism-village-2026-by-un-tourism/" },
+          questions: [
+            {
+              q: { en: "In which state is Dholavira?", hi: "धोलावीरा किस राज्य में है?" },
+              options: { en: ["Rajasthan", "Gujarat", "Maharashtra"], hi: ["राजस्थान", "गुजरात", "महाराष्ट्र"] },
+              answer: 1
+            },
+            {
+              q: { en: "Which ancient civilisation's city is found at Dholavira?", hi: "धोलावीरा में किस प्राचीन सभ्यता का शहर मिलता है?" },
+              options: { en: ["Mughal", "Maurya", "Harappan (Indus Valley)"], hi: ["मुग़ल", "मौर्य", "हड़प्पा (सिंधु घाटी)"] },
+              answer: 2
+            },
+            {
+              q: { en: "Which other Kutch village won this honour in 2023?", hi: "कच्छ के किस दूसरे गांव को 2023 में यह सम्मान मिला था?" },
+              options: { en: ["Dhordo", "Bhuj", "Mandvi"], hi: ["धोरडो", "भुज", "मांडवी"] },
+              answer: 0
+            }
+          ]
         }
   ],
 
