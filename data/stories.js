@@ -760,6 +760,186 @@ window.AKK_DATA = {
               answer: 0
             }
           ]
+        },
+        {
+          id: "2026-12-14-a",
+          unlock: "2026-12-14",
+          category: { en: "National", hi: "देश" },
+          icon: "🤝",
+          title: {
+            en: "Modi at G20 summit in Miami; Trump confirms trade talks",
+            hi: "मियामी में जी20 शिखर सम्मेलन में मोदी; ट्रंप ने व्यापार वार्ता की पुष्टि की"
+          },
+          body: {
+            en: "Prime Minister Narendra Modi is in Miami, in the United States, for the G20 summit of the world's leading economies. The summit runs on 14 and 15 December. Modi is due to speak in three sessions, on growth, energy and new technology.\n\nUS President Donald Trump has confirmed that he will hold a separate meeting with Modi during the summit. Asked about it, Trump said the trade deal with India 'is going fine'.\n\nThe two countries have been working on a trade agreement for months. The US ambassador to India, Sergio Gor, said a deal is as close as it has ever been, but nothing has been signed yet. India and the US have a shared aim of reaching 500 billion dollars of trade a year by 2030.\n\nModi came to Miami from Canada, where he and Prime Minister Mark Carney agreed a new partnership. From the US he will travel to Brussels in Belgium on 16 and 17 December for talks with European Union leaders.",
+            hi: "प्रधानमंत्री नरेंद्र मोदी दुनिया की बड़ी अर्थव्यवस्थाओं के जी20 शिखर सम्मेलन के लिए अमेरिका के मियामी शहर में हैं। सम्मेलन 14 और 15 दिसंबर को होगा। मोदी तीन सत्रों में बोलेंगे, जो विकास, ऊर्जा और नई तकनीक पर हैं।\n\nअमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने पुष्टि की है कि सम्मेलन के दौरान वे मोदी से अलग से मुलाकात करेंगे। इस बारे में पूछे जाने पर ट्रंप ने कहा कि भारत के साथ व्यापार समझौता 'ठीक चल रहा है'।\n\nदोनों देश कई महीनों से एक व्यापार समझौते पर काम कर रहे हैं। भारत में अमेरिकी राजदूत सर्जियो गोर ने कहा कि समझौता इतना करीब पहले कभी नहीं था, लेकिन अभी तक कोई दस्तखत नहीं हुआ है। भारत और अमेरिका का साझा लक्ष्य 2030 तक आपसी व्यापार को सालाना 500 अरब डॉलर तक पहुंचाना है।\n\nमोदी कनाडा से मियामी पहुंचे हैं, जहां उन्होंने और प्रधानमंत्री मार्क कार्नी ने एक नई साझेदारी पर सहमति जताई। अमेरिका के बाद वे 16 और 17 दिसंबर को बेल्जियम के ब्रसेल्स जाएंगे, जहां यूरोपीय संघ के नेताओं से बातचीत होगी।"
+          },
+          keyPoints: {
+            en: ["G20 summit in Miami, USA, on 14–15 December", "Trump to meet Modi; says trade deal 'going fine'", "India–US trade deal not signed yet", "Next stop: Brussels, 16–17 December"],
+            hi: ["जी20 सम्मेलन मियामी, अमेरिका में, 14–15 दिसंबर", "ट्रंप मोदी से मिलेंगे; कहा व्यापार समझौता 'ठीक चल रहा है'", "भारत–अमेरिका व्यापार समझौता अभी हस्ताक्षरित नहीं", "अगला पड़ाव: ब्रसेल्स, 16–17 दिसंबर"]
+          },
+          source: { name: "India TV", url: "https://www.indiatvnews.com/news/world/trade-deal-is-going-fine-trump-confirms-bilateral-meeting-with-pm-modi-at-g20-summit-in-miami-2026-12-13-1061709" },
+          questions: [
+            {
+              q: { en: "In which city is this year's G20 summit?", hi: "इस साल का जी20 सम्मेलन किस शहर में है?" },
+              options: { en: ["Miami", "New York", "Ottawa"], hi: ["मियामी", "न्यूयॉर्क", "ओटावा"] },
+              answer: 0
+            },
+            {
+              q: { en: "What did Trump say about the trade deal with India?", hi: "भारत के साथ व्यापार समझौते पर ट्रंप ने क्या कहा?" },
+              options: { en: ["It has been cancelled", "It was signed last week", "It is going fine"], hi: ["यह रद्द हो गया है", "पिछले हफ्ते इस पर दस्तखत हुए", "यह ठीक चल रहा है"] },
+              answer: 2
+            },
+            {
+              q: { en: "Where will Modi go after the US?", hi: "अमेरिका के बाद मोदी कहां जाएंगे?" },
+              options: { en: ["Tokyo", "Brussels", "London"], hi: ["टोक्यो", "ब्रसेल्स", "लंदन"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-14-b",
+          unlock: "2026-12-14",
+          category: { en: "National", hi: "देश" },
+          icon: "🕯️",
+          title: {
+            en: "Leaders of all parties remember Parliament attack, 25 years on",
+            hi: "संसद हमले के 25 साल: सभी दलों के नेताओं ने शहीदों को याद किया"
+          },
+          body: {
+            en: "Sunday, 13 December, marked 25 years since the terror attack on India's Parliament in New Delhi. Leaders from the government and the opposition paid tribute to those who died.\n\nOn 13 December 2001, five armed terrorists from Pakistan-based groups entered the Parliament complex and opened fire. Nine people were killed, most of them security staff, along with Parliament workers and a gardener. A journalist who was hurt died later. All five attackers were shot dead.\n\nPresident Droupadi Murmu said the country stands united against terrorism. Prime Minister Narendra Modi called it a cowardly attack and said the sacrifice would never be forgotten. Home Minister Amit Shah praised the guards who stopped the attackers.\n\nCongress president Mallikarjun Kharge said the nation remembers their courage and stands with their families. Leader of the Opposition Rahul Gandhi laid flowers at the Parliament complex. Vice-President C. P. Radhakrishnan, who was an MP in 2001, recalled seeing the attack himself.",
+            hi: "रविवार, 13 दिसंबर को नई दिल्ली में भारत की संसद पर हुए आतंकी हमले के 25 साल पूरे हुए। सरकार और विपक्ष, दोनों के नेताओं ने हमले में जान गंवाने वालों को श्रद्धांजलि दी।\n\n13 दिसंबर 2001 को पाकिस्तान स्थित संगठनों के पांच हथियारबंद आतंकवादी संसद परिसर में घुसे और गोलीबारी की। इसमें नौ लोग मारे गए, जिनमें ज़्यादातर सुरक्षाकर्मी थे, साथ ही संसद के कर्मचारी और एक माली भी। घायल एक पत्रकार की बाद में मौत हो गई। पांचों हमलावर मार गिराए गए।\n\nराष्ट्रपति द्रौपदी मुर्मू ने कहा कि देश आतंकवाद के खिलाफ एकजुट है। प्रधानमंत्री नरेंद्र मोदी ने इसे कायराना हमला बताया और कहा कि यह बलिदान कभी भुलाया नहीं जाएगा। गृह मंत्री अमित शाह ने हमलावरों को रोकने वाले जवानों की सराहना की।\n\nकांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे ने कहा कि देश उनकी बहादुरी को याद करता है और उनके परिवारों के साथ खड़ा है। लोकसभा में विपक्ष के नेता राहुल गांधी ने संसद परिसर में पुष्पांजलि दी। उपराष्ट्रपति सी. पी. राधाकृष्णन, जो 2001 में सांसद थे, ने बताया कि उन्होंने वह हमला खुद देखा था।"
+          },
+          keyPoints: {
+            en: ["Parliament attack: 13 December 2001", "Nine killed; a hurt journalist died later", "All five attackers were shot dead", "Tributes from government and opposition leaders"],
+            hi: ["संसद पर हमला: 13 दिसंबर 2001", "नौ लोग मारे गए; घायल पत्रकार की बाद में मौत", "पांचों हमलावर मार गिराए गए", "सरकार और विपक्ष के नेताओं ने दी श्रद्धांजलि"]
+          },
+          source: { name: "ETV Bharat", url: "https://www.etvbharat.com/hi/bharat/prez-murmu-pm-modi-congress-chief-kharge-dignitaries-tributes-to-2001-parliament-attack-bravehearts-hin26121301769" },
+          questions: [
+            {
+              q: { en: "In which year was Parliament attacked?", hi: "संसद पर हमला किस साल हुआ था?" },
+              options: { en: ["1999", "2004", "2001"], hi: ["1999", "2004", "2001"] },
+              answer: 2
+            },
+            {
+              q: { en: "How many attackers were there?", hi: "हमलावर कितने थे?" },
+              options: { en: ["Five", "Three", "Ten"], hi: ["पांच", "तीन", "दस"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which leader said he saw the attack himself as an MP?", hi: "किस नेता ने बताया कि उन्होंने सांसद रहते हुए हमला खुद देखा था?" },
+              options: { en: ["Amit Shah", "C. P. Radhakrishnan", "Mallikarjun Kharge"], hi: ["अमित शाह", "सी. पी. राधाकृष्णन", "मल्लिकार्जुन खड़गे"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-14-c",
+          unlock: "2026-12-14",
+          category: { en: "Haryana", hi: "हरियाणा" },
+          icon: "🌫️",
+          title: {
+            en: "Foggy mornings and colder nights ahead in Ambala",
+            hi: "अंबाला में सुबह कोहरा, रातें होंगी और ठंडी"
+          },
+          body: {
+            en: "After two days of rain and cloud, the sun came out in Ambala on Saturday. The morning began with thick fog, and drivers had to keep their headlights on. Once the sun broke through after 10 am, markets filled up and people sat out in parks and on rooftops.\n\nThe highest temperature on Saturday was 21.3°C and the lowest was 12.3°C.\n\nDr Madan Khichar, head of agricultural weather at Haryana Agricultural University in Hisar, said the state should stay mostly dry until 16 December. Cold winds from the north and north-west will make days a little warmer but nights colder.\n\nThe weather department expects fog in the early mornings over the coming days, light to moderate in some places. It has also warned of dense fog in Punjab, Haryana, Chandigarh and Delhi. Take care on the roads early in the day, and keep warm at night.",
+            hi: "दो दिन की बारिश और बादलों के बाद शनिवार को अंबाला में धूप निकली। सुबह की शुरुआत घने कोहरे से हुई और वाहन चालकों को हेडलाइट जलाकर चलना पड़ा। सुबह 10 बजे के बाद धूप खिली तो बाज़ारों में रौनक लौटी और लोग पार्कों और छतों पर धूप सेंकते दिखे।\n\nशनिवार को अधिकतम तापमान 21.3°C और न्यूनतम 12.3°C रहा।\n\nहिसार के हरियाणा कृषि विश्वविद्यालय के कृषि मौसम विभाग के अध्यक्ष डॉ. मदन खीचड़ ने कहा कि 16 दिसंबर तक प्रदेश में मौसम ज़्यादातर सूखा रहेगा। उत्तर और उत्तर-पश्चिम से आने वाली ठंडी हवाओं से दिन थोड़े गर्म, लेकिन रातें और ठंडी होंगी।\n\nमौसम विभाग को आने वाले दिनों में सुबह के समय कोहरे की उम्मीद है, कुछ जगहों पर हल्का से मध्यम। विभाग ने पंजाब, हरियाणा, चंडीगढ़ और दिल्ली में घने कोहरे की चेतावनी भी दी है। सुबह सड़क पर सावधानी रखें और रात में गर्म कपड़े पहनें।"
+          },
+          keyPoints: {
+            en: ["Sun returned on Saturday after two days of rain", "Saturday: high 21.3°C, low 12.3°C", "Mostly dry until 16 December", "Morning fog; nights getting colder"],
+            hi: ["दो दिन की बारिश के बाद शनिवार को धूप लौटी", "शनिवार: अधिकतम 21.3°C, न्यूनतम 12.3°C", "16 दिसंबर तक मौसम ज़्यादातर सूखा", "सुबह कोहरा; रातें होंगी और ठंडी"]
+          },
+          source: { name: "Amar Ujala", url: "https://www.amarujala.com/haryana/ambala/night-temperatures-will-drop-ambala-news-c-36-1-amb1002-174020-2026-12-13" },
+          questions: [
+            {
+              q: { en: "Until which date should Haryana stay mostly dry?", hi: "हरियाणा में किस तारीख तक मौसम ज़्यादातर सूखा रहेगा?" },
+              options: { en: ["20 December", "16 December", "25 December"], hi: ["20 दिसंबर", "16 दिसंबर", "25 दिसंबर"] },
+              answer: 1
+            },
+            {
+              q: { en: "What will happen to night temperatures?", hi: "रात के तापमान का क्या होगा?" },
+              options: { en: ["They will drop", "They will rise", "They will stay the same"], hi: ["गिरेगा", "बढ़ेगा", "वैसा ही रहेगा"] },
+              answer: 0
+            },
+            {
+              q: { en: "What was Saturday's lowest temperature in Ambala?", hi: "शनिवार को अंबाला का न्यूनतम तापमान कितना था?" },
+              options: { en: ["5.1°C", "8.0°C", "12.3°C"], hi: ["5.1°C", "8.0°C", "12.3°C"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-14-d",
+          unlock: "2026-12-14",
+          category: { en: "Cricket", hi: "क्रिकेट" },
+          icon: "🏏",
+          title: {
+            en: "Sri Lanka chase 341 to beat India despite Kohli and Rohit centuries",
+            hi: "कोहली-रोहित के शतकों के बावजूद श्रीलंका ने 341 का लक्ष्य हासिल कर भारत को हराया"
+          },
+          body: {
+            en: "Sri Lanka beat India by six wickets in the first one-day international in Visakhapatnam on Sunday, and lead the three-match series 1–0.\n\nIndia batted first. Captain Shubman Gill was out for 2, but Virat Kohli (136) and Rohit Sharma (116) added 230 runs together. India were 279 for 3 after 40 overs, but then lost wickets quickly and were all out for 340, one ball short of 50 overs.\n\nSri Lanka were 51 for 2 at one stage. Then captain Kusal Mendis made 123 and Pavan Rathnayake made 119, sharing a stand of 243 runs. Sri Lanka reached 345 for 4 with almost eight overs to spare.\n\nMendis said he had 'no words' for Rathnayake's innings. Gill said India did not make the most of the final ten overs of their batting. The second match is on 16 December.",
+            hi: "रविवार को विशाखापत्तनम में पहले वनडे मैच में श्रीलंका ने भारत को छह विकेट से हरा दिया और तीन मैचों की सीरीज़ में 1–0 की बढ़त ले ली।\n\nभारत ने पहले बल्लेबाज़ी की। कप्तान शुभमन गिल 2 रन पर आउट हो गए, लेकिन विराट कोहली (136) और रोहित शर्मा (116) ने मिलकर 230 रन जोड़े। 40 ओवर के बाद भारत का स्कोर 279 पर 3 विकेट था, पर इसके बाद विकेट तेज़ी से गिरे और पूरी टीम 50 ओवर से एक गेंद पहले 340 रन पर आउट हो गई।\n\nएक समय श्रीलंका का स्कोर 51 रन पर 2 विकेट था। फिर कप्तान कुसल मेंडिस ने 123 और पवन रत्नायके ने 119 रन बनाए और दोनों ने 243 रन की साझेदारी की। श्रीलंका ने लगभग आठ ओवर बाकी रहते 4 विकेट पर 345 रन बनाकर मैच जीत लिया।\n\nमेंडिस ने कहा कि रत्नायके की पारी के लिए उनके पास 'शब्द नहीं हैं'। गिल ने कहा कि भारत आखिरी दस ओवरों का पूरा फायदा नहीं उठा पाया। दूसरा मैच 16 दिसंबर को है।"
+          },
+          keyPoints: {
+            en: ["Sri Lanka won by six wickets in Visakhapatnam", "Kohli 136 and Rohit 116; India all out for 340", "Mendis 123 and Rathnayake 119 in a 243-run stand", "Sri Lanka lead 1–0; next match 16 December"],
+            hi: ["विशाखापत्तनम में श्रीलंका छह विकेट से जीता", "कोहली 136, रोहित 116; भारत 340 पर ऑल आउट", "मेंडिस 123 और रत्नायके 119, 243 रन की साझेदारी", "श्रीलंका 1–0 आगे; अगला मैच 16 दिसंबर"]
+          },
+          source: { name: "India TV", url: "https://www.indiatvnews.com/sports/cricket/sri-lanka-s-kusal-mendis-pavan-rathnayake-hammer-india-in-vizag-as-hosts-fail-to-defend-340-2026-12-13-1061768" },
+          questions: [
+            {
+              q: { en: "How many runs did Virat Kohli score?", hi: "विराट कोहली ने कितने रन बनाए?" },
+              options: { en: ["116", "136", "123"], hi: ["116", "136", "123"] },
+              answer: 1
+            },
+            {
+              q: { en: "Who is Sri Lanka's captain, who scored 123?", hi: "123 रन बनाने वाले श्रीलंका के कप्तान कौन हैं?" },
+              options: { en: ["Pavan Rathnayake", "Dasun Shanaka", "Kusal Mendis"], hi: ["पवन रत्नायके", "दसुन शनाका", "कुसल मेंडिस"] },
+              answer: 2
+            },
+            {
+              q: { en: "In which city was the match played?", hi: "यह मैच किस शहर में खेला गया?" },
+              options: { en: ["Visakhapatnam", "Chennai", "Kolkata"], hi: ["विशाखापत्तनम", "चेन्नई", "कोलकाता"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-14-e",
+          unlock: "2026-12-14",
+          category: { en: "Wildlife", hi: "वन्यजीव" },
+          icon: "🐅",
+          title: {
+            en: "Escaped tiger caught alive near Chennai after nine days",
+            hi: "चेन्नई के पास भागा बाघ नौ दिन बाद ज़िंदा पकड़ा गया"
+          },
+          body: {
+            en: "A tiger that escaped from a rescue centre at the Vandalur zoo near Chennai has been caught alive after a nine-day search. The 12-year-old male tiger, known as T37, got out on 5 December.\n\nForest staff and police searched the forest around Vandalur and Kelambakkam using thermal cameras, drones and trained elephants. Staff sat up in trees and set up nine trapping points. A first attempt to sedate the tiger did not work. On Sunday morning, vets hit it with a tranquiliser dart and moved it safely into a secure enclosure.\n\nTamil Nadu Forest Minister R. V. Ranjithkumar thanked the forest teams, vets, police and local people. He said there will be a detailed inquiry into how the tiger escaped, and security at the centre will be improved.\n\nThe walls around the centre are being raised to 17–19 feet. The main road nearby has reopened after six days, and schools and the zoo are expected to open again on Monday.",
+            hi: "चेन्नई के पास वंडलूर चिड़ियाघर के एक बचाव केंद्र से भागा बाघ नौ दिन की तलाश के बाद ज़िंदा पकड़ लिया गया है। T37 नाम का यह 12 साल का नर बाघ 5 दिसंबर को बाहर निकल गया था।\n\nवन कर्मचारियों और पुलिस ने थर्मल कैमरों, ड्रोन और प्रशिक्षित हाथियों की मदद से वंडलूर और केलमबक्कम के आसपास के जंगल में तलाश की। कर्मचारी पेड़ों पर बैठे रहे और नौ जगह जाल लगाए गए। बाघ को बेहोश करने की पहली कोशिश नाकाम रही। रविवार सुबह पशु चिकित्सकों ने उसे बेहोशी का डार्ट मारा और सुरक्षित रूप से एक बंद बाड़े में पहुंचा दिया।\n\nतमिलनाडु के वन मंत्री आर. वी. रंजीतकुमार ने वन टीमों, पशु चिकित्सकों, पुलिस और स्थानीय लोगों का धन्यवाद किया। उन्होंने कहा कि बाघ के भागने की विस्तृत जांच होगी और केंद्र की सुरक्षा बढ़ाई जाएगी।\n\nकेंद्र के चारों ओर की दीवारें 17–19 फुट ऊंची की जा रही हैं। पास की मुख्य सड़क छह दिन बाद फिर खुल गई है, और स्कूल व चिड़ियाघर सोमवार से दोबारा खुलने की उम्मीद है।"
+          },
+          keyPoints: {
+            en: ["Tiger T37 escaped from Vandalur rescue centre on 5 December", "Caught alive with a tranquiliser dart after nine days", "Inquiry ordered; walls being raised to 17–19 feet", "Road, schools and zoo reopening"],
+            hi: ["बाघ T37 5 दिसंबर को वंडलूर बचाव केंद्र से भागा था", "नौ दिन बाद बेहोशी के डार्ट से ज़िंदा पकड़ा गया", "जांच के आदेश; दीवारें 17–19 फुट ऊंची होंगी", "सड़क, स्कूल और चिड़ियाघर फिर खुल रहे हैं"]
+          },
+          source: { name: "Telangana Today", url: "https://telanganatoday.com/escaped-vandalur-tiger-captured-alive-after-9-day-operation" },
+          questions: [
+            {
+              q: { en: "Near which city did the tiger escape?", hi: "बाघ किस शहर के पास से भागा था?" },
+              options: { en: ["Bengaluru", "Hyderabad", "Chennai"], hi: ["बेंगलुरु", "हैदराबाद", "चेन्नई"] },
+              answer: 2
+            },
+            {
+              q: { en: "How long did the search take?", hi: "तलाश में कितने दिन लगे?" },
+              options: { en: ["Nine days", "Three days", "Three weeks"], hi: ["नौ दिन", "तीन दिन", "तीन हफ्ते"] },
+              answer: 0
+            },
+            {
+              q: { en: "How was the tiger finally caught?", hi: "आखिर में बाघ को कैसे पकड़ा गया?" },
+              options: { en: ["In a net", "With a tranquiliser dart", "It walked back on its own"], hi: ["जाल में", "बेहोशी के डार्ट से", "वह खुद लौट आया"] },
+              answer: 1
+            }
+          ]
         }
   ],
 
