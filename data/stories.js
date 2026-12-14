@@ -940,6 +940,186 @@ window.AKK_DATA = {
               answer: 1
             }
           ]
+        },
+        {
+          id: "2026-12-15-a",
+          unlock: "2026-12-15",
+          category: { en: "Politics", hi: "राजनीति" },
+          icon: "⚖️",
+          title: {
+            en: "Rajasthan passes Uniform Civil Code Bill as Congress walks out",
+            hi: "कांग्रेस के बहिष्कार के बीच राजस्थान विधानसभा ने समान नागरिक संहिता विधेयक पास किया"
+          },
+          body: {
+            en: "The Rajasthan Assembly passed the Uniform Civil Code (UCC) Bill on Monday, 14 December, by a voice vote. Rajasthan is now the fifth state to pass such a law, after Uttarakhand, Gujarat, Assam and Madhya Pradesh.\n\nThe bill sets common rules for marriage, divorce, inheritance and live-in relationships. All marriages, divorces and live-in relationships will have to be registered. People can still marry by their own religious customs. Tribal communities are kept outside the law.\n\nLaw Minister Joga Ram Patel moved the bill. Chief Minister Bhajan Lal Sharma, of the BJP, said it gives equal treatment and justice to everyone, whatever their religion, caste or gender. He accused the Congress of appeasement politics.\n\nThe Congress boycotted the bill. Leader of the Opposition Tika Ram Jully had asked for a full day's debate on law and order in the state. When the Speaker did not agree, Congress members walked out, shouted slogans and gathered in the Well of the House. Their senior leaders did not speak on the bill.\n\nAfter the bill was passed, the session was ended.",
+            hi: "राजस्थान विधानसभा ने सोमवार, 14 दिसंबर को समान नागरिक संहिता (यूसीसी) विधेयक ध्वनिमत से पास कर दिया। उत्तराखंड, गुजरात, असम और मध्य प्रदेश के बाद राजस्थान ऐसा कानून पास करने वाला पांचवां राज्य बन गया है।\n\nइस विधेयक में शादी, तलाक, विरासत और लिव-इन रिश्तों के लिए सबके लिए एक जैसे नियम हैं। सभी शादियों, तलाक और लिव-इन रिश्तों का पंजीकरण ज़रूरी होगा। लोग अपने-अपने धार्मिक रीति-रिवाज़ से शादी कर सकेंगे। आदिवासी समुदायों को इस कानून से बाहर रखा गया है।\n\nविधेयक कानून मंत्री जोगाराम पटेल ने पेश किया। भाजपा के मुख्यमंत्री भजनलाल शर्मा ने कहा कि इससे धर्म, जाति या लिंग से परे सभी को बराबरी और न्याय मिलेगा। उन्होंने कांग्रेस पर तुष्टिकरण की राजनीति करने का आरोप लगाया।\n\nकांग्रेस ने विधेयक का बहिष्कार किया। नेता प्रतिपक्ष टीकाराम जूली ने राज्य की कानून-व्यवस्था पर पूरे दिन की बहस की मांग की थी। अध्यक्ष के न मानने पर कांग्रेस सदस्य सदन से बाहर चले गए, नारे लगाए और सदन के बीचों-बीच (वेल में) आ गए। उनके वरिष्ठ नेताओं ने विधेयक पर कुछ नहीं बोला।\n\nविधेयक पास होने के बाद सत्र समाप्त कर दिया गया।"
+          },
+          keyPoints: {
+            en: ["Rajasthan becomes the fifth state to pass a UCC law", "Common rules for marriage, divorce, inheritance and live-in relationships; tribal communities kept out", "CM Bhajan Lal Sharma says it means equal justice for all", "Congress boycotted, demanding a debate on law and order"],
+            hi: ["यूसीसी कानून पास करने वाला राजस्थान पांचवां राज्य बना", "शादी, तलाक, विरासत और लिव-इन के लिए एक जैसे नियम; आदिवासी समुदाय बाहर", "मुख्यमंत्री भजनलाल शर्मा ने कहा, सबको बराबर न्याय मिलेगा", "कांग्रेस ने कानून-व्यवस्था पर बहस की मांग के साथ बहिष्कार किया"]
+          },
+          source: { name: "The Statesman", url: "https://www.thestatesman.com/india/rajasthan-assembly-passes-ucc-bill-amid-congress-boycott-1503674435.html" },
+          questions: [
+            {
+              q: { en: "Rajasthan is which state to pass a UCC law?", hi: "यूसीसी कानून पास करने वाला राजस्थान कौन-सा राज्य है?" },
+              options: { en: ["Third", "Fifth", "Seventh"], hi: ["तीसरा", "पांचवां", "सातवां"] },
+              answer: 1
+            },
+            {
+              q: { en: "Which communities are kept outside the new law?", hi: "नए कानून से किन समुदायों को बाहर रखा गया है?" },
+              options: { en: ["Tribal communities", "Farmers", "Government employees"], hi: ["आदिवासी समुदाय", "किसान", "सरकारी कर्मचारी"] },
+              answer: 0
+            },
+            {
+              q: { en: "What did the Congress do?", hi: "कांग्रेस ने क्या किया?" },
+              options: { en: ["Voted for the bill", "Asked for a one-year delay", "Boycotted the bill"], hi: ["विधेयक के पक्ष में वोट दिया", "एक साल टालने की मांग की", "विधेयक का बहिष्कार किया"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-15-b",
+          unlock: "2026-12-15",
+          category: { en: "Economy", hi: "अर्थव्यवस्था" },
+          icon: "🛒",
+          title: {
+            en: "Retail inflation rises to 6.17%, food prices up 9%",
+            hi: "खुदरा महंगाई बढ़कर 6.17% हुई, खाने-पीने की चीज़ें 9% महंगी"
+          },
+          body: {
+            en: "Prices in India rose faster in November. Government figures released on Monday, 14 December, show that retail inflation was 6.17%, up from 6.09% in October. This means things in the shops cost about 6% more than a year ago.\n\nThis is the 13th month in a row that inflation has gone up, and the highest rate since October 2024. Food was the main reason. Food prices were 9.04% higher than a year earlier, up from 8.94% in October. Food inflation was higher in villages, at 9.20%, than in towns and cities, at 8.75%.\n\nThere was some relief in wholesale prices, the prices that traders and factories pay. Wholesale inflation fell to 11.92% in November from 12.29% in October.\n\nRising prices are the reason the Reserve Bank of India raised its main interest rate, the repo rate, to 6% earlier this month. Higher rates can make loans costlier, but they are meant to slow down price rises over time.",
+            hi: "नवंबर में देश में महंगाई और तेज़ी से बढ़ी। सोमवार, 14 दिसंबर को जारी सरकारी आंकड़ों के अनुसार खुदरा महंगाई दर 6.17% रही, जो अक्टूबर में 6.09% थी। यानी दुकानों में चीज़ें एक साल पहले से लगभग 6% महंगी हैं।\n\nलगातार 13वें महीने महंगाई बढ़ी है, और यह अक्टूबर 2024 के बाद की सबसे ऊंची दर है। इसकी मुख्य वजह खाने-पीने की चीज़ें रहीं। खाद्य महंगाई 9.04% रही, जो अक्टूबर में 8.94% थी। गांवों में खाद्य महंगाई 9.20% रही, जबकि शहरों और कस्बों में 8.75%।\n\nथोक कीमतों में थोड़ी राहत दिखी। ये वे दाम हैं जो व्यापारी और कारखाने चुकाते हैं। थोक महंगाई अक्टूबर के 12.29% से घटकर नवंबर में 11.92% रह गई।\n\nबढ़ती कीमतों की वजह से ही भारतीय रिज़र्व बैंक ने इस महीने की शुरुआत में अपनी मुख्य ब्याज दर, रेपो रेट, बढ़ाकर 6% कर दी थी। ऊंची दरों से कर्ज़ महंगे हो सकते हैं, लेकिन इनका मकसद समय के साथ महंगाई को धीमा करना है।"
+          },
+          keyPoints: {
+            en: ["Retail inflation 6.17% in November, up from 6.09%", "13th rise in a row; highest since October 2024", "Food inflation 9.04%, higher in villages than in cities", "Wholesale inflation eased to 11.92%"],
+            hi: ["नवंबर में खुदरा महंगाई 6.17%, अक्टूबर में 6.09% थी", "लगातार 13वीं बढ़त; अक्टूबर 2024 के बाद सबसे ऊंची", "खाद्य महंगाई 9.04%, शहरों से ज़्यादा गांवों में", "थोक महंगाई घटकर 11.92% हुई"]
+          },
+          source: { name: "Oneindia", url: "https://www.oneindia.com/business/cpi-inflation-hits-6-17-in-november-marks-13th-straight-monthly-rise-in-india-highest-since-octob-8288869.html" },
+          questions: [
+            {
+              q: { en: "What was retail inflation in November?", hi: "नवंबर में खुदरा महंगाई दर कितनी रही?" },
+              options: { en: ["4.5%", "5.2%", "6.17%"], hi: ["4.5%", "5.2%", "6.17%"] },
+              answer: 2
+            },
+            {
+              q: { en: "What was the main reason prices rose?", hi: "महंगाई बढ़ने की मुख्य वजह क्या थी?" },
+              options: { en: ["Food prices", "Petrol prices", "House rents"], hi: ["खाने-पीने की चीज़ों के दाम", "पेट्रोल के दाम", "मकान किराया"] },
+              answer: 0
+            },
+            {
+              q: { en: "Where was food inflation higher?", hi: "खाद्य महंगाई कहां ज़्यादा रही?" },
+              options: { en: ["In cities", "In villages", "It was the same everywhere"], hi: ["शहरों में", "गांवों में", "हर जगह बराबर"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-15-c",
+          unlock: "2026-12-15",
+          category: { en: "National", hi: "देश" },
+          icon: "✈️",
+          title: {
+            en: "Microsoft cloud outage forces IndiGo to cancel hundreds of flights",
+            hi: "माइक्रोसॉफ्ट क्लाउड में खराबी से इंडिगो की सैकड़ों उड़ानें रद्द"
+          },
+          body: {
+            en: "Hundreds of IndiGo flights were cancelled on Monday, 14 December, after a fault in Microsoft's Azure cloud computing service. The outage began late on Sunday night and hit IndiGo's booking and check-in systems.\n\nThe Civil Aviation Ministry said about 12% of IndiGo's flights for the day were cancelled. IndiGo, India's biggest airline, runs more than 2,200 flights a day, and many more flights were delayed. Thousands of passengers were affected.\n\nAirports in Hyderabad, Chennai and Bengaluru were among those hit. In Hyderabad, 50 IndiGo flights were cancelled by 11 in the morning. At Chennai, staff had to switch to checking in passengers by hand.\n\nIndiGo apologised and said its systems were steadily recovering by Monday morning. The airline and the ministry said passengers can get a full refund or change their flight for free. Microsoft said the outage was not caused by a cyberattack and that customer data was safe.\n\nPassengers have been asked to check their flight status on IndiGo's website or app before leaving for the airport.",
+            hi: "माइक्रोसॉफ्ट की एज़्योर क्लाउड कंप्यूटिंग सेवा में खराबी के कारण सोमवार, 14 दिसंबर को इंडिगो की सैकड़ों उड़ानें रद्द हो गईं। यह खराबी रविवार देर रात शुरू हुई और इससे इंडिगो की बुकिंग और चेक-इन व्यवस्था ठप हो गई।\n\nनागरिक उड्डयन मंत्रालय ने बताया कि उस दिन इंडिगो की लगभग 12% उड़ानें रद्द हुईं। देश की सबसे बड़ी एयरलाइन इंडिगो रोज़ 2,200 से ज़्यादा उड़ानें चलाती है, और बहुत-सी उड़ानें देर से चलीं। हज़ारों यात्री परेशान हुए।\n\nहैदराबाद, चेन्नई और बेंगलुरु के हवाई अड्डों पर ज़्यादा असर पड़ा। हैदराबाद में सुबह 11 बजे तक इंडिगो की 50 उड़ानें रद्द हो चुकी थीं। चेन्नई में कर्मचारियों को हाथ से चेक-इन करना पड़ा।\n\nइंडिगो ने माफ़ी मांगी और कहा कि सोमवार सुबह तक उसकी व्यवस्था धीरे-धीरे ठीक हो रही थी। एयरलाइन और मंत्रालय ने कहा कि यात्री पूरा पैसा वापस ले सकते हैं या मुफ़्त में अपनी उड़ान बदल सकते हैं। माइक्रोसॉफ्ट ने कहा कि यह खराबी किसी साइबर हमले से नहीं हुई और ग्राहकों का डेटा सुरक्षित है।\n\nयात्रियों से कहा गया है कि हवाई अड्डे के लिए निकलने से पहले इंडिगो की वेबसाइट या ऐप पर अपनी उड़ान की स्थिति देख लें।"
+          },
+          keyPoints: {
+            en: ["Microsoft Azure fault hit IndiGo's booking and check-in systems", "About 12% of IndiGo's flights cancelled on 14 December", "Hyderabad, Chennai and Bengaluru among airports hit", "Full refund or free change of flight offered"],
+            hi: ["माइक्रोसॉफ्ट एज़्योर की खराबी से इंडिगो की बुकिंग और चेक-इन ठप", "14 दिसंबर को इंडिगो की लगभग 12% उड़ानें रद्द", "हैदराबाद, चेन्नई और बेंगलुरु हवाई अड्डों पर असर", "पूरा पैसा वापस या मुफ़्त में उड़ान बदलने की सुविधा"]
+          },
+          source: { name: "The Quint", url: "https://www.thequint.com/news/breaking-news/indigo-flights-cancelled-microsoft-azure-outage-impact" },
+          questions: [
+            {
+              q: { en: "What caused the IndiGo cancellations?", hi: "इंडिगो की उड़ानें रद्द होने की वजह क्या थी?" },
+              options: { en: ["Bad weather", "A strike by pilots", "A fault in Microsoft's cloud service"], hi: ["खराब मौसम", "पायलटों की हड़ताल", "माइक्रोसॉफ्ट की क्लाउड सेवा में खराबी"] },
+              answer: 2
+            },
+            {
+              q: { en: "About what share of IndiGo's flights were cancelled that day?", hi: "उस दिन इंडिगो की लगभग कितनी उड़ानें रद्द हुईं?" },
+              options: { en: ["About 12%", "About half", "About 2%"], hi: ["लगभग 12%", "लगभग आधी", "लगभग 2%"] },
+              answer: 0
+            },
+            {
+              q: { en: "What can affected passengers get?", hi: "परेशान यात्रियों को क्या मिल सकता है?" },
+              options: { en: ["A free hotel stay", "A full refund or a free flight change", "Double their money back"], hi: ["मुफ़्त होटल", "पूरा पैसा वापस या मुफ़्त में उड़ान बदलना", "दोगुना पैसा वापस"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-15-d",
+          unlock: "2026-12-15",
+          category: { en: "Ambala", hi: "अंबाला" },
+          icon: "🚆",
+          title: {
+            en: "Ambala railway division gets its first woman DRM",
+            hi: "अंबाला रेल मंडल को मिलीं पहली महिला डीआरएम"
+          },
+          body: {
+            en: "The Ambala division of Northern Railway has its first woman Divisional Railway Manager (DRM). Manisha Chatterjee took charge of the post on Monday, 14 December.\n\nThe DRM is the top railway officer of a division and is responsible for its trains, stations and staff.\n\nMs Chatterjee is a 1999-batch officer of the Indian Railway Traffic Service. Before coming to Ambala, she was a Joint Secretary in the Ministry of Textiles in New Delhi. She has also worked at the Railway Board and in Northern and Southern Railway, and has experience in running trains, passenger facilities, revenue and safety.\n\nShe takes over from Vinod Bhatia, who led the division for about two years.\n\nAfter taking charge, she held a meeting with the division's officers. She said her focus will be on safety, running trains smoothly, building new facilities, better services for passengers and earning more revenue for the railways.",
+            hi: "उत्तर रेलवे के अंबाला मंडल को पहली बार एक महिला मंडल रेल प्रबंधक (डीआरएम) मिली हैं। मनीषा चटर्जी ने सोमवार, 14 दिसंबर को यह पद संभाला।\n\nडीआरएम किसी मंडल का सबसे बड़ा रेल अधिकारी होता है और वहां की ट्रेनों, स्टेशनों और कर्मचारियों की ज़िम्मेदारी उसी की होती है।\n\nसुश्री चटर्जी भारतीय रेल यातायात सेवा के 1999 बैच की अधिकारी हैं। अंबाला आने से पहले वे नई दिल्ली में कपड़ा मंत्रालय में संयुक्त सचिव थीं। वे रेलवे बोर्ड और उत्तर व दक्षिण रेलवे में भी काम कर चुकी हैं, और ट्रेन संचालन, यात्री सुविधाओं, राजस्व और सुरक्षा का अनुभव रखती हैं।\n\nउन्होंने विनोद भाटिया की जगह ली है, जो लगभग दो साल तक मंडल के प्रमुख रहे।\n\nपद संभालने के बाद उन्होंने मंडल के अधिकारियों के साथ बैठक की। उन्होंने कहा कि उनका ध्यान सुरक्षा, ट्रेनों के सुचारु संचालन, नई सुविधाएं बनाने, यात्रियों को बेहतर सेवाएं देने और रेलवे की कमाई बढ़ाने पर रहेगा।"
+          },
+          keyPoints: {
+            en: ["Manisha Chatterjee is Ambala division's first woman DRM", "She took charge on 14 December", "1999-batch officer; was Joint Secretary in the Textiles Ministry", "Focus on safety, passenger services and new facilities"],
+            hi: ["मनीषा चटर्जी अंबाला मंडल की पहली महिला डीआरएम", "14 दिसंबर को पद संभाला", "1999 बैच की अधिकारी; कपड़ा मंत्रालय में संयुक्त सचिव थीं", "सुरक्षा, यात्री सेवाओं और नई सुविधाओं पर ध्यान"]
+          },
+          source: { name: "Amar Ujala", url: "https://amarujala.com/haryana/ambala/ambala-division-of-railways-gets-its-first-woman-drm-ambala-news-c-36-1-amb1002-174080-2026-12-15" },
+          questions: [
+            {
+              q: { en: "What is special about Manisha Chatterjee's new post?", hi: "मनीषा चटर्जी के नए पद में क्या खास है?" },
+              options: { en: ["She is Haryana's first woman train driver", "She is the Ambala division's first woman DRM", "She is India's first woman railway minister"], hi: ["वे हरियाणा की पहली महिला ट्रेन चालक हैं", "वे अंबाला मंडल की पहली महिला डीआरएम हैं", "वे भारत की पहली महिला रेल मंत्री हैं"] },
+              answer: 1
+            },
+            {
+              q: { en: "Where did she work just before coming to Ambala?", hi: "अंबाला आने से ठीक पहले वे कहां काम कर रही थीं?" },
+              options: { en: ["Ministry of Textiles", "Ministry of Health", "Indian Army"], hi: ["कपड़ा मंत्रालय", "स्वास्थ्य मंत्रालय", "भारतीय सेना"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which batch of officers does she belong to?", hi: "वे किस बैच की अधिकारी हैं?" },
+              options: { en: ["1989", "2009", "1999"], hi: ["1989", "2009", "1999"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-15-e",
+          unlock: "2026-12-15",
+          category: { en: "Cricket", hi: "क्रिकेट" },
+          icon: "🏏",
+          title: {
+            en: "Sooryavanshi, 15, hits 42-ball hundred but Bihar lose by four runs",
+            hi: "15 साल के सूर्यवंशी का 42 गेंदों में शतक, फिर भी बिहार 4 रन से हारा"
+          },
+          body: {
+            en: "Fifteen-year-old Vaibhav Sooryavanshi hit a hundred in just 42 balls for Bihar on Monday, but his team still lost a thrilling Vijay Hazare Trophy match to Tamil Nadu by only four runs.\n\nThe one-day match was played at Sanosara in Gujarat. Tamil Nadu batted first and made 422 for 6. Their captain Sai Sudharsan scored a huge 231 from 153 balls, with 26 fours and 9 sixes. N. Jagadeesan added 114.\n\nChasing 423, Bihar came very close. Sooryavanshi, who was also leading Bihar, scored 102 with 13 sixes and 3 fours. Piyush Singh made 123 not out. But Bihar finished on 418 for 8. In all, 840 runs were scored in the match.\n\nThe day also put Sooryavanshi in the record books. At 15, he became the youngest man ever to captain a team in List A, or one-day, cricket.\n\nSai Sudharsan was named Player of the Match.",
+            hi: "पंद्रह साल के वैभव सूर्यवंशी ने सोमवार को बिहार के लिए सिर्फ़ 42 गेंदों में शतक लगाया, लेकिन फिर भी उनकी टीम विजय हज़ारे ट्रॉफी के रोमांचक मैच में तमिलनाडु से सिर्फ़ चार रन से हार गई।\n\nयह वनडे मैच गुजरात के सनोसरा में खेला गया। तमिलनाडु ने पहले बल्लेबाज़ी करते हुए 6 विकेट पर 422 रन बनाए। कप्तान साई सुदर्शन ने 153 गेंदों में 26 चौकों और 9 छक्कों के साथ शानदार 231 रन बनाए। एन. जगदीशन ने 114 रन जोड़े।\n\n423 रन का पीछा करते हुए बिहार जीत के बहुत करीब पहुंचा। बिहार की कप्तानी कर रहे सूर्यवंशी ने 13 छक्कों और 3 चौकों के साथ 102 रन बनाए। पीयूष सिंह 123 रन बनाकर नाबाद रहे। लेकिन बिहार 8 विकेट पर 418 रन ही बना सका। मैच में कुल 840 रन बने।\n\nइस मैच से सूर्यवंशी का नाम रिकॉर्ड बुक में भी दर्ज हो गया। 15 साल की उम्र में वे लिस्ट ए यानी वनडे क्रिकेट में किसी टीम की कप्तानी करने वाले सबसे कम उम्र के खिलाड़ी बन गए।\n\nसाई सुदर्शन को प्लेयर ऑफ़ द मैच चुना गया।"
+          },
+          keyPoints: {
+            en: ["Sooryavanshi, 15, scored a 42-ball hundred for Bihar", "Tamil Nadu made 422; Bihar fell four runs short at 418", "Sai Sudharsan hit 231 and was Player of the Match", "Sooryavanshi became the youngest List A captain"],
+            hi: ["15 साल के सूर्यवंशी ने बिहार के लिए 42 गेंदों में शतक लगाया", "तमिलनाडु ने 422 बनाए; बिहार 418 पर चार रन से चूका", "साई सुदर्शन ने 231 रन बनाए, प्लेयर ऑफ़ द मैच बने", "सूर्यवंशी लिस्ट ए के सबसे कम उम्र के कप्तान बने"]
+          },
+          source: { name: "The Hawk (IANS)", url: "https://www.thehawk.in/news/sports/cricket/vijay-hazare-trophy-record-breaking-sooryavanshis-hundred-not-enough-as-tn-edge-bihar" },
+          questions: [
+            {
+              q: { en: "In how many balls did Sooryavanshi reach his hundred?", hi: "सूर्यवंशी ने कितनी गेंदों में शतक पूरा किया?" },
+              options: { en: ["42", "100", "25"], hi: ["42", "100", "25"] },
+              answer: 0
+            },
+            {
+              q: { en: "Who won the match?", hi: "मैच किसने जीता?" },
+              options: { en: ["Bihar", "Tamil Nadu", "It was a tie"], hi: ["बिहार", "तमिलनाडु", "मैच बराबरी पर रहा"] },
+              answer: 1
+            },
+            {
+              q: { en: "How many runs did Sai Sudharsan score?", hi: "साई सुदर्शन ने कितने रन बनाए?" },
+              options: { en: ["102", "123", "231"], hi: ["102", "123", "231"] },
+              answer: 2
+            }
+          ]
         }
   ],
 
