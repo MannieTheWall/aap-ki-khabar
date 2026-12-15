@@ -1120,6 +1120,186 @@ window.AKK_DATA = {
               answer: 2
             }
           ]
+        },
+        {
+          id: "2026-12-16-a",
+          unlock: "2026-12-16",
+          category: { en: "Economy", hi: "अर्थव्यवस्था" },
+          icon: "🤝",
+          title: {
+            en: "India and US sign first part of trade deal; Congress calls it unclear",
+            hi: "भारत-अमेरिका ने व्यापार समझौते का पहला हिस्सा तय किया; कांग्रेस ने अस्पष्ट बताया"
+          },
+          body: {
+            en: "India and the United States have agreed the first part of a trade deal. Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement on Monday at the G20 summit in Miami, where Prime Minister Narendra Modi met President Donald Trump.\n\nUnder the deal, most Indian goods would face a US import tax (tariff) of 17%. That is lower than for rivals such as Vietnam and China, at 20%. Textiles, gems and jewellery, leather and seafood are expected to gain. India says dairy, grains, poultry and genetically modified foods are kept out of the deal.\n\nIndia also intends to buy US goods worth $500 billion over five years, though officials say this is not binding. The deal starts only after the legal text is ready, which may take two to three months.\n\nMr Modi called it a new chapter in India–US ties that will help farmers, fishermen, workers and young people. Congress leader Jairam Ramesh said the deal is unclear and favours the US, and asked the government to make India's concessions public.",
+            hi: "भारत और अमेरिका ने एक व्यापार समझौते के पहले हिस्से पर सहमति बना ली है। वाणिज्य मंत्री पीयूष गोयल और अमेरिकी व्यापार प्रतिनिधि जेमीसन ग्रीयर ने सोमवार को मियामी में जी20 शिखर सम्मेलन के दौरान एक साझा बयान पर हस्ताक्षर किए। वहीं प्रधानमंत्री नरेंद्र मोदी और राष्ट्रपति डोनाल्ड ट्रंप की मुलाकात भी हुई।\n\nइस समझौते के तहत ज़्यादातर भारतीय सामान पर अमेरिका में 17% आयात शुल्क (टैरिफ़) लगेगा। यह वियतनाम और चीन जैसे प्रतिस्पर्धी देशों पर लगने वाले 20% से कम है। कपड़ा, रत्न-आभूषण, चमड़ा और समुद्री उत्पादों को फ़ायदा होने की उम्मीद है। भारत का कहना है कि डेयरी, अनाज, पोल्ट्री और जीएम (आनुवंशिक रूप से बदले गए) खाद्य पदार्थ समझौते से बाहर रखे गए हैं।\n\nभारत का इरादा पांच साल में 500 अरब डॉलर का अमेरिकी सामान खरीदने का भी है, हालांकि अधिकारियों के मुताबिक यह बाध्यकारी नहीं है। समझौता कानूनी मसौदा तैयार होने के बाद ही लागू होगा, जिसमें दो से तीन महीने लग सकते हैं।\n\nश्री मोदी ने इसे भारत-अमेरिका संबंधों का नया अध्याय बताया, जिससे किसानों, मछुआरों, मज़दूरों और युवाओं को लाभ होगा। कांग्रेस नेता जयराम रमेश ने कहा कि समझौता अस्पष्ट है और अमेरिका के पक्ष में है, और मांग की कि सरकार बताए कि भारत ने क्या रियायतें दी हैं।"
+          },
+          keyPoints: {
+            en: ["Deal signed at the G20 summit in Miami on Monday", "Most Indian goods to face a 17% US tariff, lower than rivals", "Dairy, grains and poultry kept out, says India", "Modi calls it a new chapter; Congress says it is unclear and favours the US"],
+            hi: ["सोमवार को मियामी में जी20 सम्मेलन में हस्ताक्षर", "ज़्यादातर भारतीय सामान पर 17% अमेरिकी शुल्क, प्रतिस्पर्धियों से कम", "भारत के अनुसार डेयरी, अनाज और पोल्ट्री बाहर रखे गए", "मोदी ने नया अध्याय बताया; कांग्रेस ने अस्पष्ट और अमेरिका के पक्ष में कहा"]
+          },
+          source: { name: "The Navhind Times", url: "https://navhindtimes.in/national-news/india-us-seal-interim-trade-deal" },
+          questions: [
+            {
+              q: { en: "What US tariff would most Indian goods face under the deal?", hi: "समझौते के तहत ज़्यादातर भारतीय सामान पर कितना अमेरिकी शुल्क लगेगा?" },
+              options: { en: ["20%", "17%", "50%"], hi: ["20%", "17%", "50%"] },
+              answer: 1
+            },
+            {
+              q: { en: "Where was the joint statement signed?", hi: "साझा बयान पर कहां हस्ताक्षर हुए?" },
+              options: { en: ["Miami", "New Delhi", "London"], hi: ["मियामी", "नई दिल्ली", "लंदन"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which sector does India say it kept out of the deal?", hi: "भारत के अनुसार कौन सा क्षेत्र समझौते से बाहर रखा गया?" },
+              options: { en: ["Textiles", "Seafood", "Dairy"], hi: ["कपड़ा", "समुद्री उत्पाद", "डेयरी"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-16-b",
+          unlock: "2026-12-16",
+          category: { en: "National", hi: "देश" },
+          icon: "⛏️",
+          title: {
+            en: "Army joins rescue of over 50 miners trapped in Bengal coal mine",
+            hi: "बंगाल की कोयला खदान में फंसे 50 से ज़्यादा मज़दूरों को बचाने में सेना जुटी"
+          },
+          body: {
+            en: "Rescuers are racing to reach more than 50 miners trapped deep inside a coal mine in West Bengal. An explosion, thought to be caused by methane gas, hit Chinakuri No. 3 mine at Kulti, near Asansol, at about 7 pm on Sunday, 13 December. The mine belongs to the government company Eastern Coalfields Limited.\n\nThe miners are believed to be about 340 metres below the ground. Officials have given different counts, from 51 to 57 trapped. On Tuesday evening, Chief Minister Suvendu Adhikari said the bodies of four miners had been found. At least five workers have died.\n\nThe work is slow and dangerous. Toxic gas, fallen rock and a broken air supply are blocking the way, and several rescuers fell ill and were taken to hospital.\n\nUnion Coal Minister G. Kishan Reddy asked for the Army's help, and 85 Army personnel were sent to the mine on Tuesday night. A mine rescue team from Australia is also on its way. Families waiting at the mine say they are not being told enough.",
+            hi: "पश्चिम बंगाल की एक कोयला खदान में गहराई में फंसे 50 से ज़्यादा मज़दूरों तक पहुंचने के लिए बचाव दल लगातार जुटे हैं। रविवार, 13 दिसंबर को शाम करीब 7 बजे आसनसोल के पास कुल्टी में चिनाकुड़ी नंबर 3 खदान में धमाका हुआ। माना जा रहा है कि यह मीथेन गैस की वजह से हुआ। यह खदान सरकारी कंपनी ईस्टर्न कोलफ़ील्ड्स लिमिटेड की है।\n\nमाना जा रहा है कि मज़दूर ज़मीन से करीब 340 मीटर नीचे फंसे हैं। फंसे लोगों की संख्या को लेकर अधिकारियों ने अलग-अलग आंकड़े दिए हैं, 51 से 57 तक। मंगलवार शाम मुख्यमंत्री सुवेंदु अधिकारी ने बताया कि चार मज़दूरों के शव मिल गए हैं। कम से कम पांच मज़दूरों की मौत हो चुकी है।\n\nबचाव का काम धीमा और खतरनाक है। ज़हरीली गैस, गिरे हुए पत्थर और खराब हवा की आपूर्ति रास्ता रोक रहे हैं। कई बचावकर्मी बीमार पड़ गए और उन्हें अस्पताल ले जाना पड़ा।\n\nकेंद्रीय कोयला मंत्री जी. किशन रेड्डी ने सेना से मदद मांगी, और मंगलवार रात सेना के 85 जवान खदान पर भेजे गए। ऑस्ट्रेलिया से भी खदान बचाव की एक टीम आ रही है। खदान पर इंतज़ार कर रहे परिवारों का कहना है कि उन्हें पूरी जानकारी नहीं दी जा रही।"
+          },
+          keyPoints: {
+            en: ["Methane blast at Chinakuri mine near Asansol on 13 December", "51 to 57 miners feared trapped about 340 metres down", "At least five dead; four bodies found on Tuesday", "85 Army personnel and an Australian team join the rescue"],
+            hi: ["13 दिसंबर को आसनसोल के पास चिनाकुड़ी खदान में मीथेन धमाका", "करीब 340 मीटर नीचे 51 से 57 मज़दूरों के फंसे होने की आशंका", "कम से कम पांच की मौत; मंगलवार को चार शव मिले", "सेना के 85 जवान और ऑस्ट्रेलियाई टीम बचाव में शामिल"]
+          },
+          source: { name: "The Statesman", url: "https://www.thestatesman.com/cities/kolkata/four-bodies-found-beyond-level-28-in-chinakuri-mine-confirms-suvendu-1503674880.html" },
+          questions: [
+            {
+              q: { en: "In which state is the Chinakuri mine?", hi: "चिनाकुड़ी खदान किस राज्य में है?" },
+              options: { en: ["Jharkhand", "West Bengal", "Odisha"], hi: ["झारखंड", "पश्चिम बंगाल", "ओडिशा"] },
+              answer: 1
+            },
+            {
+              q: { en: "What is thought to have caused the explosion?", hi: "माना जा रहा है कि धमाका किस वजह से हुआ?" },
+              options: { en: ["Methane gas", "An earthquake", "A gas cylinder"], hi: ["मीथेन गैस", "भूकंप", "गैस सिलेंडर"] },
+              answer: 0
+            },
+            {
+              q: { en: "Whose help did the Coal Minister ask for?", hi: "कोयला मंत्री ने किसकी मदद मांगी?" },
+              options: { en: ["The Navy", "The fire brigade", "The Army"], hi: ["नौसेना", "दमकल विभाग", "सेना"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-16-c",
+          unlock: "2026-12-16",
+          category: { en: "Ambala", hi: "अंबाला" },
+          icon: "📱",
+          title: {
+            en: "Ambala worker loses ₹75,000 to fake 'money transfer' call",
+            hi: "अंबाला में फ़र्ज़ी 'पैसे भेजने' वाले कॉल से मज़दूर के 75,000 रुपये ठगे"
+          },
+          body: {
+            en: "A tile factory worker in Ambala has lost ₹75,000 to cyber fraudsters, and police have registered a case.\n\nOn 12 December, he got a phone call from a man who said the factory owner wanted to send him ₹1 lakh to buy tiles. A second caller then pretended to be the owner's son.\n\nTo \"receive\" the money, the callers told the worker to open the PhonePe app and type in his PIN. After a small test payment of ₹20, he entered his PIN two more times. Instead of getting money, he lost ₹50,000 and then ₹25,000 from his bank account. The caller blamed a server problem and hung up, and his phone was then switched off.\n\nAmbala's cyber crime police station is investigating the case.\n\nRemember: you never need to enter your UPI PIN to receive money. The PIN is only for sending money. If anyone asks for it to \"send\" you money, it is a fraud. Cut the call and report it on the cyber crime helpline, 1930.",
+            hi: "अंबाला में टाइल फ़ैक्टरी में काम करने वाले एक मज़दूर से साइबर ठगों ने 75,000 रुपये ठग लिए। पुलिस ने मामला दर्ज कर लिया है।\n\n12 दिसंबर को उसे एक व्यक्ति का फ़ोन आया, जिसने कहा कि फ़ैक्टरी मालिक टाइलें खरीदने के लिए उसे 1 लाख रुपये भेजना चाहते हैं। फिर दूसरे कॉल करने वाले ने खुद को मालिक का बेटा बताया।\n\nपैसे \"पाने\" के लिए ठगों ने उससे फ़ोनपे ऐप खोलकर पिन डालने को कहा। 20 रुपये के एक छोटे परीक्षण भुगतान के बाद उसने दो बार और पिन डाला। पैसे मिलने की बजाय उसके बैंक खाते से पहले 50,000 और फिर 25,000 रुपये कट गए। ठग ने सर्वर की खराबी का बहाना बनाकर फ़ोन काट दिया, और बाद में उसका फ़ोन बंद मिला।\n\nअंबाला का साइबर क्राइम थाना मामले की जांच कर रहा है।\n\nयाद रखें: पैसे पाने के लिए कभी भी यूपीआई पिन डालने की ज़रूरत नहीं होती। पिन सिर्फ़ पैसे भेजने के लिए होता है। अगर कोई पैसे \"भेजने\" के नाम पर पिन मांगे, तो यह धोखा है। फ़ोन काट दें और साइबर क्राइम हेल्पलाइन 1930 पर शिकायत करें।"
+          },
+          keyPoints: {
+            en: ["Worker lost ₹75,000 after fake calls about a ₹1 lakh payment", "Fraudsters made him enter his PhonePe PIN", "Cyber crime police have registered a case", "You never need your UPI PIN to receive money; report fraud on 1930"],
+            hi: ["1 लाख रुपये भेजने के फ़र्ज़ी कॉल के बाद मज़दूर के 75,000 रुपये ठगे", "ठगों ने फ़ोनपे पिन डलवाया", "साइबर क्राइम पुलिस ने मामला दर्ज किया", "पैसे पाने के लिए यूपीआई पिन की ज़रूरत नहीं; धोखे की शिकायत 1930 पर करें"]
+          },
+          source: { name: "Amar Ujala", url: "https://www.amarujala.com/haryana/ambala/rs-75000-swindled-under-the-pretext-of-sending-money-via-phonepe-ambala-news-c-36-1-amb1001-174134-2026-12-16" },
+          questions: [
+            {
+              q: { en: "How much money did the worker lose?", hi: "मज़दूर के कितने रुपये ठगे गए?" },
+              options: { en: ["₹75,000", "₹1 lakh", "₹20"], hi: ["75,000 रुपये", "1 लाख रुपये", "20 रुपये"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which app did the fraudsters ask him to open?", hi: "ठगों ने उससे कौन सा ऐप खोलने को कहा?" },
+              options: { en: ["Paytm", "PhonePe", "WhatsApp"], hi: ["पेटीएम", "फ़ोनपे", "व्हाट्सऐप"] },
+              answer: 1
+            },
+            {
+              q: { en: "What do you need to enter to receive money by UPI?", hi: "यूपीआई से पैसे पाने के लिए क्या डालना पड़ता है?" },
+              options: { en: ["Your UPI PIN", "Your bank password", "Nothing — no PIN is needed"], hi: ["अपना यूपीआई पिन", "अपना बैंक पासवर्ड", "कुछ नहीं — पिन की ज़रूरत नहीं"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-16-d",
+          unlock: "2026-12-16",
+          category: { en: "Cricket", hi: "क्रिकेट" },
+          icon: "🏏",
+          title: {
+            en: "India must beat Sri Lanka in Bengaluru today to stay in ODI series",
+            hi: "वनडे सीरीज़ में बने रहने के लिए भारत को आज बेंगलुरु में श्रीलंका को हराना होगा"
+          },
+          body: {
+            en: "India play Sri Lanka in the second one-day international today, Wednesday, at the M. Chinnaswamy Stadium in Bengaluru. The match starts at 2 pm.\n\nSri Lanka lead the three-match series 1–0. If they win today, they will take the series with one match still to play. So India must win to keep the series alive.\n\nIn the first match in Visakhapatnam, India made 340. Rohit Sharma and Virat Kohli both hit centuries, and India were 234 for 1 at one stage. But India then lost their last eight wickets for just 64 runs. Sri Lanka chased the target with six wickets in hand, led by captain Kusal Mendis and Pavan Rathnayake.\n\nIndia's middle order, including Shreyas Iyer, KL Rahul and Ishan Kishan, will be under pressure to do better. Shubman Gill is India's captain.\n\nBengaluru has short boundaries and a fast outfield, so another high-scoring game is likely. The match will be shown on Star Sports and JioHotstar.",
+            hi: "भारत आज, बुधवार को बेंगलुरु के एम. चिन्नास्वामी स्टेडियम में श्रीलंका के खिलाफ़ दूसरा वनडे मैच खेलेगा। मैच दोपहर 2 बजे शुरू होगा।\n\nतीन मैचों की सीरीज़ में श्रीलंका 1–0 से आगे है। अगर वह आज जीत गया, तो एक मैच बाकी रहते ही सीरीज़ उसके नाम हो जाएगी। इसलिए सीरीज़ में बने रहने के लिए भारत को जीतना ही होगा।\n\nविशाखापत्तनम में पहले मैच में भारत ने 340 रन बनाए थे। रोहित शर्मा और विराट कोहली दोनों ने शतक लगाए, और एक समय भारत का स्कोर 1 विकेट पर 234 था। लेकिन इसके बाद भारत ने आखिरी आठ विकेट सिर्फ़ 64 रन पर गंवा दिए। कप्तान कुसल मेंडिस और पवन रत्नायके की पारियों की बदौलत श्रीलंका ने छह विकेट बाकी रहते लक्ष्य हासिल कर लिया।\n\nश्रेयस अय्यर, केएल राहुल और ईशान किशन समेत भारत के मध्य क्रम पर बेहतर खेलने का दबाव होगा। भारत के कप्तान शुभमन गिल हैं।\n\nबेंगलुरु में बाउंड्री छोटी हैं और आउटफ़ील्ड तेज़ है, इसलिए फिर से बड़े स्कोर वाला मैच होने की उम्मीद है। मैच स्टार स्पोर्ट्स और जियोहॉटस्टार पर दिखाया जाएगा।"
+          },
+          keyPoints: {
+            en: ["Second ODI today at 2 pm in Bengaluru", "Sri Lanka lead the three-match series 1–0", "India lost eight wickets for 64 in the first match", "Middle order under pressure; Shubman Gill leads India"],
+            hi: ["दूसरा वनडे आज दोपहर 2 बजे बेंगलुरु में", "तीन मैचों की सीरीज़ में श्रीलंका 1–0 से आगे", "पहले मैच में भारत ने 64 रन पर आठ विकेट गंवाए", "मध्य क्रम पर दबाव; शुभमन गिल कप्तान"]
+          },
+          source: { name: "IANS", url: "https://ianslive.in/2nd-odi-india-face-middle-order-examination-as-sl-look-to-seal-series-preview--20261215105711" },
+          questions: [
+            {
+              q: { en: "Where is today's match being played?", hi: "आज का मैच कहां खेला जा रहा है?" },
+              options: { en: ["Bengaluru", "Chennai", "Mumbai"], hi: ["बेंगलुरु", "चेन्नई", "मुंबई"] },
+              answer: 0
+            },
+            {
+              q: { en: "What was the series score before today's match?", hi: "आज के मैच से पहले सीरीज़ का स्कोर क्या था?" },
+              options: { en: ["1–1", "Sri Lanka lead 1–0", "India lead 1–0"], hi: ["1–1", "श्रीलंका 1–0 से आगे", "भारत 1–0 से आगे"] },
+              answer: 1
+            },
+            {
+              q: { en: "Who is India's captain in this series?", hi: "इस सीरीज़ में भारत के कप्तान कौन हैं?" },
+              options: { en: ["Rohit Sharma", "Virat Kohli", "Shubman Gill"], hi: ["रोहित शर्मा", "विराट कोहली", "शुभमन गिल"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-16-e",
+          unlock: "2026-12-16",
+          category: { en: "History", hi: "इतिहास" },
+          icon: "🎖️",
+          title: {
+            en: "Vijay Diwas: 55 years since India's 1971 victory",
+            hi: "विजय दिवस: भारत की 1971 की जीत के 55 साल"
+          },
+          body: {
+            en: "Today, 16 December, India marks Vijay Diwas, or Victory Day. This year is the 55th anniversary of India's win in the 1971 war with Pakistan.\n\nFull-scale war began on 3 December 1971, when Pakistan carried out air strikes on India. India recognised Bangladesh as a country on 6 December.\n\nOn 16 December 1971, Pakistan's forces in the east surrendered in Dhaka. Lt Gen A. A. K. Niazi signed for Pakistan, and Lt Gen Jagjit Singh Aurora signed for the Indian and Bangladeshi forces. About 93,000 Pakistani soldiers and others laid down their arms, the largest military surrender since the Second World War. The victory led to the birth of Bangladesh, which marks the same day as its own Victory Day.\n\nOn Vijay Diwas, wreaths are laid at war memorials across the country, including the National War Memorial in New Delhi, and veterans and the families of fallen soldiers are honoured. Earlier this month, the Army's Eastern Command held a bike ride in Kolkata with 142 riders to mark the anniversary.",
+            hi: "आज, 16 दिसंबर को देश विजय दिवस मना रहा है। इस साल 1971 के युद्ध में पाकिस्तान पर भारत की जीत की 55वीं वर्षगांठ है।\n\n3 दिसंबर 1971 को पाकिस्तान के भारत पर हवाई हमलों के साथ पूरा युद्ध शुरू हुआ। 6 दिसंबर को भारत ने बांग्लादेश को एक देश के रूप में मान्यता दी।\n\n16 दिसंबर 1971 को पूर्व में पाकिस्तानी सेना ने ढाका में आत्मसमर्पण किया। पाकिस्तान की ओर से लेफ़्टिनेंट जनरल ए. ए. के. नियाज़ी ने और भारतीय व बांग्लादेशी सेनाओं की ओर से लेफ़्टिनेंट जनरल जगजीत सिंह अरोड़ा ने हस्ताक्षर किए। करीब 93,000 पाकिस्तानी सैनिकों और अन्य लोगों ने हथियार डाले। यह दूसरे विश्व युद्ध के बाद का सबसे बड़ा सैन्य आत्मसमर्पण है। इसी जीत से बांग्लादेश का जन्म हुआ, जो इसी दिन अपना विजय दिवस मनाता है।\n\nविजय दिवस पर देश भर के युद्ध स्मारकों पर, जिनमें नई दिल्ली का राष्ट्रीय युद्ध स्मारक भी शामिल है, पुष्पांजलि दी जाती है और पूर्व सैनिकों व शहीदों के परिवारों का सम्मान किया जाता है। इस महीने की शुरुआत में सेना की पूर्वी कमान ने इस वर्षगांठ पर कोलकाता में 142 सवारों के साथ बाइक रैली निकाली।"
+          },
+          keyPoints: {
+            en: ["16 December marks India's 1971 victory over Pakistan", "This year is the 55th anniversary", "About 93,000 surrendered in Dhaka, the largest since World War II", "The victory led to the birth of Bangladesh"],
+            hi: ["16 दिसंबर 1971 में पाकिस्तान पर भारत की जीत का दिन", "इस साल 55वीं वर्षगांठ", "ढाका में करीब 93,000 ने आत्मसमर्पण किया, दूसरे विश्व युद्ध के बाद सबसे बड़ा", "इसी जीत से बांग्लादेश का जन्म हुआ"]
+          },
+          source: { name: "Vajiram & Ravi", url: "https://vajiramandravi.com/current-affairs/vijay-diwas-2026/" },
+          questions: [
+            {
+              q: { en: "Which anniversary of the 1971 victory is marked this year?", hi: "इस साल 1971 की जीत की कौन सी वर्षगांठ है?" },
+              options: { en: ["50th", "55th", "75th"], hi: ["50वीं", "55वीं", "75वीं"] },
+              answer: 1
+            },
+            {
+              q: { en: "In which city did Pakistan's forces surrender?", hi: "पाकिस्तानी सेना ने किस शहर में आत्मसमर्पण किया?" },
+              options: { en: ["Dhaka", "Lahore", "Karachi"], hi: ["ढाका", "लाहौर", "कराची"] },
+              answer: 0
+            },
+            {
+              q: { en: "About how many people surrendered?", hi: "करीब कितने लोगों ने आत्मसमर्पण किया?" },
+              options: { en: ["9,000", "9,30,000", "93,000"], hi: ["9,000", "9,30,000", "93,000"] },
+              answer: 2
+            }
+          ]
         }
   ],
 
