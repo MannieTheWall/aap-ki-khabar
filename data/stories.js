@@ -1300,6 +1300,186 @@ window.AKK_DATA = {
               answer: 2
             }
           ]
+        },
+        {
+          id: "2026-12-17-a",
+          unlock: "2026-12-17",
+          category: { en: "Politics", hi: "राजनीति" },
+          icon: "🏛️",
+          title: {
+            en: "Chhattisgarh protest: Rahul Gandhi and BJP trade charges",
+            hi: "छत्तीसगढ़ प्रदर्शन: राहुल गांधी और भाजपा में आरोप-प्रत्यारोप"
+          },
+          body: {
+            en: "A large protest by tribal groups outside the Chhattisgarh Legislative Assembly in Raipur turned violent on Monday, 15 December. The protest was led by the Sarva Adivasi Samaj and was about the rights of tribal people.\n\nCongress leader Rahul Gandhi backed the protesters' cause. He said the BJP and the central government were weakening tribal identity and rights, and asked for laws such as PESA and the Forest Rights Act to be properly put in place. He also called the state government illegitimate.\n\nThe BJP hit back. Its spokesperson Sambit Patra said Mr Gandhi was defending an attack on the Assembly, which he called the temple of democracy. He said the tribal group's own leaders had distanced themselves from the violence, and claimed that Congress leaders were involved.\n\nState Congress chief Deepak Baij asked Chief Minister Vishnu Deo Sai and Union Home Minister Amit Shah to resign. He said only 500 police were on duty for a crowd of over 50,000. The protesters' demands include 32% reservation and rights over water, forest and land.",
+            hi: "सोमवार, 15 दिसंबर को रायपुर में छत्तीसगढ़ विधानसभा के बाहर आदिवासी संगठनों का एक बड़ा प्रदर्शन हिंसक हो गया। यह प्रदर्शन सर्व आदिवासी समाज ने आदिवासियों के अधिकारों को लेकर किया था।\n\nकांग्रेस नेता राहुल गांधी ने प्रदर्शनकारियों की मांगों का समर्थन किया। उन्होंने कहा कि भाजपा और केंद्र सरकार आदिवासियों की पहचान और अधिकारों को कमज़ोर कर रही हैं, और पेसा कानून व वन अधिकार कानून जैसे कानूनों को ठीक से लागू करने की मांग की। उन्होंने राज्य सरकार को अवैध भी बताया।\n\nभाजपा ने पलटवार किया। पार्टी प्रवक्ता संबित पात्रा ने कहा कि राहुल गांधी विधानसभा पर हुए हमले को सही ठहरा रहे हैं, जिसे उन्होंने लोकतंत्र का मंदिर बताया। उन्होंने कहा कि सर्व आदिवासी समाज के नेताओं ने खुद को हिंसा से अलग कर लिया है, और दावा किया कि इसमें कांग्रेस नेता शामिल थे।\n\nप्रदेश कांग्रेस अध्यक्ष दीपक बैज ने मुख्यमंत्री विष्णु देव साय और केंद्रीय गृह मंत्री अमित शाह से इस्तीफ़ा मांगा। उन्होंने कहा कि 50,000 से ज़्यादा की भीड़ के लिए सिर्फ़ 500 पुलिसकर्मी तैनात थे। प्रदर्शनकारियों की मांगों में 32% आरक्षण और जल, जंगल, ज़मीन पर अधिकार शामिल हैं।"
+          },
+          keyPoints: {
+            en: ["A tribal groups' protest outside the Chhattisgarh Assembly in Raipur turned violent", "Rahul Gandhi backed the cause and accused the BJP of weakening tribal rights", "BJP's Sambit Patra said Congress was defending an attack on the Assembly", "State Congress asked the Chief Minister and Amit Shah to resign"],
+            hi: ["रायपुर में छत्तीसगढ़ विधानसभा के बाहर आदिवासी संगठनों का प्रदर्शन हिंसक हुआ", "राहुल गांधी ने समर्थन किया और भाजपा पर आदिवासी अधिकार कमज़ोर करने का आरोप लगाया", "भाजपा के संबित पात्रा ने कहा कि कांग्रेस विधानसभा पर हमले को सही ठहरा रही है", "प्रदेश कांग्रेस ने मुख्यमंत्री और अमित शाह से इस्तीफ़ा मांगा"]
+          },
+          source: { name: "ANI via MENAFN", url: "https://menafn.com/1112126718/Rahul-Gandhi-And-BJP-Clash-Over-Violent-Chhattisgarh-Adivasi-Protest" },
+          questions: [
+            {
+              q: { en: "In which city was the protest held?", hi: "प्रदर्शन किस शहर में हुआ?" },
+              options: { en: ["Bhopal", "Raipur", "Ranchi"], hi: ["भोपाल", "रायपुर", "रांची"] },
+              answer: 1
+            },
+            {
+              q: { en: "Which group led the protest?", hi: "प्रदर्शन किस संगठन ने किया?" },
+              options: { en: ["Sarva Adivasi Samaj", "Samyukt Kisan Morcha", "Bharatiya Mazdoor Sangh"], hi: ["सर्व आदिवासी समाज", "संयुक्त किसान मोर्चा", "भारतीय मज़दूर संघ"] },
+              answer: 0
+            },
+            {
+              q: { en: "How many police were on duty, according to the state Congress chief?", hi: "प्रदेश कांग्रेस अध्यक्ष के अनुसार कितने पुलिसकर्मी तैनात थे?" },
+              options: { en: ["50", "5,000", "500"], hi: ["50", "5,000", "500"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-17-b",
+          unlock: "2026-12-17",
+          category: { en: "Economy", hi: "अर्थव्यवस्था" },
+          icon: "📉",
+          title: {
+            en: "Sensex falls 922 points; rupee slips to 92.11 a dollar",
+            hi: "सेंसेक्स 922 अंक गिरा; रुपया 92.11 प्रति डॉलर पर"
+          },
+          body: {
+            en: "Indian share markets had a bad day on Wednesday, 16 December. The Sensex fell 922 points to close at 83,537, and the Nifty lost 234 points to end at 25,666. It was the second day in a row of losses.\n\nMarket experts linked the fall to worries around the world. Technology shares were sold off globally, prices are still rising in many countries, and investors expect big central banks to keep money tight. In India, banking and IT shares were hit hardest. HCL Technologies, SBI, Infosys, TCS and Reliance were among the biggest losers, while Sun Pharma, Tata Steel and HDFC Bank gained.\n\nThe rupee also weakened. It lost 12 paise to close at 92.11 against the US dollar, a day after reaching its strongest level in nine months. Costlier crude oil, with Brent near 84 dollars a barrel, added to the pressure, since India buys most of its oil from abroad.\n\nAnalysts said the market mood may stay cautious in the short term.",
+            hi: "बुधवार, 16 दिसंबर को भारतीय शेयर बाज़ार के लिए दिन खराब रहा। सेंसेक्स 922 अंक गिरकर 83,537 पर और निफ़्टी 234 अंक गिरकर 25,666 पर बंद हुआ। यह लगातार दूसरे दिन की गिरावट थी।\n\nबाज़ार के जानकारों ने इसे दुनिया भर की चिंताओं से जोड़ा। विदेशों में टेक्नोलॉजी कंपनियों के शेयर बिके, कई देशों में महंगाई अब भी बढ़ रही है, और निवेशकों को उम्मीद है कि बड़े केंद्रीय बैंक पैसे पर सख़्ती बनाए रखेंगे। भारत में बैंकिंग और आईटी शेयरों पर सबसे ज़्यादा मार पड़ी। एचसीएल टेक्नोलॉजीज़, एसबीआई, इंफ़ोसिस, टीसीएस और रिलायंस सबसे ज़्यादा गिरने वालों में थे, जबकि सन फ़ार्मा, टाटा स्टील और एचडीएफ़सी बैंक के शेयर चढ़े।\n\nरुपया भी कमज़ोर हुआ। यह 12 पैसे गिरकर डॉलर के मुकाबले 92.11 पर बंद हुआ, जबकि एक दिन पहले ही यह नौ महीने के सबसे मज़बूत स्तर पर पहुंचा था। कच्चे तेल के महंगे होने से भी दबाव बढ़ा। ब्रेंट तेल करीब 84 डॉलर प्रति बैरल रहा, और भारत अपना ज़्यादातर तेल विदेश से खरीदता है।\n\nविश्लेषकों का कहना है कि थोड़े समय तक बाज़ार का मिज़ाज सतर्क रह सकता है।"
+          },
+          keyPoints: {
+            en: ["Sensex fell 922 points to 83,537; Nifty fell 234 points to 25,666", "Global worries hit banking and IT shares hardest", "The rupee fell 12 paise to 92.11 against the dollar", "Costlier crude oil added to the pressure"],
+            hi: ["सेंसेक्स 922 अंक गिरकर 83,537 पर, निफ़्टी 234 अंक गिरकर 25,666 पर", "दुनिया भर की चिंताओं से बैंकिंग और आईटी शेयरों पर सबसे ज़्यादा मार", "रुपया 12 पैसे गिरकर डॉलर के मुकाबले 92.11 पर", "महंगे कच्चे तेल से भी दबाव बढ़ा"]
+          },
+          source: { name: "Business Today", url: "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-over-900-pts-factors-behind-the-market-crash-573748-2026-12-16" },
+          questions: [
+            {
+              q: { en: "By how many points did the Sensex fall?", hi: "सेंसेक्स कितने अंक गिरा?" },
+              options: { en: ["522", "922", "1,922"], hi: ["522", "922", "1,922"] },
+              answer: 1
+            },
+            {
+              q: { en: "Where did the rupee close against the dollar?", hi: "डॉलर के मुकाबले रुपया कहां बंद हुआ?" },
+              options: { en: ["92.11", "82.11", "90.11"], hi: ["92.11", "82.11", "90.11"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which shares were hit hardest?", hi: "किन शेयरों पर सबसे ज़्यादा मार पड़ी?" },
+              options: { en: ["Pharma and steel", "Auto and cement", "Banking and IT"], hi: ["फ़ार्मा और स्टील", "ऑटो और सीमेंट", "बैंकिंग और आईटी"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-17-c",
+          unlock: "2026-12-17",
+          category: { en: "Ambala", hi: "अंबाला" },
+          icon: "🌫️",
+          title: {
+            en: "Some roadways buses running in Ambala fog without fog lights",
+            hi: "अंबाला: कोहरे में बिना फ़ॉग लाइट के दौड़ रहीं कुछ रोडवेज़ बसें"
+          },
+          body: {
+            en: "Dense fog has made it hard to see on the roads in recent days, and some Haryana Roadways buses are running on highways without fog lights. This raises the risk of accidents.\n\nA check at the Ambala Cantt bus stand found fog lights missing on several buses, both AC and ordinary. They included an AC bus of the Faridabad depot on a route through Solan and Shimla, and AC buses on the Shimla–Faridabad and Gurugram–Shimla routes. An ordinary bus on the Gurugram–Chandigarh route had none either.\n\nBuses leave this stand for towns across Haryana and for Punjab, Chandigarh, Himachal, Jammu, Delhi, Uttar Pradesh and Uttarakhand. More than 10,000 passengers travel from it every day.\n\nThe chief inspector at the stand admitted that some buses do not have fog lights. Drivers have been told to get the lights fitted, and the general manager has been informed.",
+            hi: "पिछले दिनों घने कोहरे से सड़कों पर देखना मुश्किल हो गया है, और हरियाणा रोडवेज़ की कुछ बसें बिना फ़ॉग लाइट के हाईवे पर चल रही हैं। इससे हादसों का खतरा बढ़ जाता है।\n\nअंबाला कैंट बस स्टैंड पर जांच में कई बसों में फ़ॉग लाइट नहीं मिलीं, एसी और साधारण दोनों तरह की बसों में। इनमें फ़रीदाबाद डिपो की एक एसी बस थी जो सोलन और शिमला होकर जाती है, और शिमला–फ़रीदाबाद व गुरुग्राम–शिमला रूट की एसी बसें भी थीं। गुरुग्राम–चंडीगढ़ रूट की एक साधारण बस में भी फ़ॉग लाइट नहीं थी।\n\nइस बस स्टैंड से हरियाणा के कई शहरों के अलावा पंजाब, चंडीगढ़, हिमाचल, जम्मू, दिल्ली, उत्तर प्रदेश और उत्तराखंड के लिए बसें जाती हैं। यहां से रोज़ 10,000 से ज़्यादा यात्री सफ़र करते हैं।\n\nबस स्टैंड के मुख्य निरीक्षक ने माना कि कुछ बसों में फ़ॉग लाइट नहीं हैं। चालकों को लाइट लगवाने के निर्देश दिए गए हैं और महाप्रबंधक को भी जानकारी दे दी गई है।"
+          },
+          keyPoints: {
+            en: ["Some roadways buses are running in dense fog without fog lights", "A check at the Ambala Cantt bus stand found both AC and ordinary buses without them", "More than 10,000 passengers travel from the stand every day", "Drivers have been told to get fog lights fitted"],
+            hi: ["कुछ रोडवेज़ बसें घने कोहरे में बिना फ़ॉग लाइट के चल रही हैं", "अंबाला कैंट बस स्टैंड पर जांच में एसी और साधारण दोनों बसों में लाइट नहीं मिलीं", "इस स्टैंड से रोज़ 10,000 से ज़्यादा यात्री सफ़र करते हैं", "चालकों को फ़ॉग लाइट लगवाने के निर्देश दिए गए"]
+          },
+          source: { name: "Amar Ujala", url: "https://amarujala.com/haryana/ambala/roadways-buses-plying-on-the-highway-in-the-fog-without-fog-lights-ambala-news-c-36-1-sknl1003-174177-2026-12-17" },
+          questions: [
+            {
+              q: { en: "At which bus stand was the check done?", hi: "जांच किस बस स्टैंड पर हुई?" },
+              options: { en: ["Ambala City", "Ambala Cantt", "Panchkula"], hi: ["अंबाला सिटी", "अंबाला कैंट", "पंचकूला"] },
+              answer: 1
+            },
+            {
+              q: { en: "About how many passengers travel from the stand each day?", hi: "इस स्टैंड से रोज़ करीब कितने यात्री सफ़र करते हैं?" },
+              options: { en: ["More than 1,000", "More than 1 lakh", "More than 10,000"], hi: ["1,000 से ज़्यादा", "1 लाख से ज़्यादा", "10,000 से ज़्यादा"] },
+              answer: 2
+            },
+            {
+              q: { en: "What have drivers been told to do?", hi: "चालकों को क्या निर्देश दिया गया है?" },
+              options: { en: ["Get fog lights fitted", "Stop night buses", "Drive only in daylight"], hi: ["फ़ॉग लाइट लगवाएं", "रात की बसें बंद करें", "सिर्फ़ दिन में बस चलाएं"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-17-d",
+          unlock: "2026-12-17",
+          category: { en: "Cricket", hi: "क्रिकेट" },
+          icon: "🏏",
+          title: {
+            en: "Rohit's 179 helps India beat Sri Lanka by 96 runs; series level",
+            hi: "रोहित के 179 रन से भारत ने श्रीलंका को 96 रन से हराया; सीरीज़ बराबर"
+          },
+          body: {
+            en: "India bounced back in the second one-day international against Sri Lanka in Bengaluru on Wednesday, winning by 96 runs. The three-match series is now level at 1-1.\n\nRohit Sharma was the star. He hit 179 runs off 122 balls, with 11 sixes. It was his 37th ODI hundred, and his second in two matches. He and Shubman Gill, who made 52, put on 143 for the first wicket. Ishan Kishan added 64. India finished on 397 for eight in their 50 overs.\n\nSri Lanka slipped to 93 for four. Dunith Wellalage (94) and Wanindu Hasaranga (58) then added 142 for the seventh wicket, a Sri Lankan record, but the team was all out for 301 in under 40 overs. Mohammed Siraj took three wickets.\n\nSri Lanka won the first match on Sunday. The deciding match will be played in Ahmedabad on 19 December.",
+            hi: "बुधवार को बेंगलुरु में दूसरे वनडे में भारत ने श्रीलंका को 96 रन से हराकर ज़ोरदार वापसी की। तीन मैचों की सीरीज़ अब 1-1 से बराबर है।\n\nरोहित शर्मा मैच के हीरो रहे। उन्होंने 122 गेंदों पर 179 रन बनाए, जिसमें 11 छक्के शामिल थे। यह उनका 37वां वनडे शतक था और लगातार दो मैचों में दूसरा। उन्होंने शुभमन गिल (52) के साथ पहले विकेट के लिए 143 रन जोड़े। ईशान किशन ने 64 रन बनाए। भारत ने 50 ओवर में 8 विकेट पर 397 रन बनाए।\n\nश्रीलंका का स्कोर 4 विकेट पर 93 रन हो गया था। फिर दुनिथ वेल्लालागे (94) और वानिंदु हसरंगा (58) ने सातवें विकेट के लिए 142 रन जोड़े, जो श्रीलंका का रिकॉर्ड है, लेकिन पूरी टीम 40 ओवर से पहले 301 रन पर आउट हो गई। मोहम्मद सिराज ने तीन विकेट लिए।\n\nपहला मैच रविवार को श्रीलंका ने जीता था। निर्णायक मैच 19 दिसंबर को अहमदाबाद में खेला जाएगा।"
+          },
+          keyPoints: {
+            en: ["India beat Sri Lanka by 96 runs in Bengaluru; series level 1-1", "Rohit Sharma hit 179 off 122 balls, with 11 sixes", "India made 397 for eight; Sri Lanka were all out for 301", "The decider is in Ahmedabad on 19 December"],
+            hi: ["बेंगलुरु में भारत ने श्रीलंका को 96 रन से हराया; सीरीज़ 1-1 से बराबर", "रोहित शर्मा ने 122 गेंदों पर 11 छक्कों के साथ 179 रन बनाए", "भारत ने 8 विकेट पर 397 रन बनाए; श्रीलंका 301 पर आउट", "निर्णायक मैच 19 दिसंबर को अहमदाबाद में"]
+          },
+          source: { name: "Deccan Herald", url: "https://www.deccanherald.com/sports/cricket/rohit-sharmas-majestic-179-helps-india-level-odi-series-with-96-run-win-over-sri-lanka-4257101" },
+          questions: [
+            {
+              q: { en: "How many runs did Rohit Sharma score?", hi: "रोहित शर्मा ने कितने रन बनाए?" },
+              options: { en: ["179", "197", "117"], hi: ["179", "197", "117"] },
+              answer: 0
+            },
+            {
+              q: { en: "By how many runs did India win?", hi: "भारत कितने रन से जीता?" },
+              options: { en: ["69 runs", "96 runs", "9 runs"], hi: ["69 रन", "96 रन", "9 रन"] },
+              answer: 1
+            },
+            {
+              q: { en: "Where will the deciding match be played?", hi: "निर्णायक मैच कहां खेला जाएगा?" },
+              options: { en: ["Mumbai", "Kolkata", "Ahmedabad"], hi: ["मुंबई", "कोलकाता", "अहमदाबाद"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-17-e",
+          unlock: "2026-12-17",
+          category: { en: "Festivals", hi: "त्योहार" },
+          icon: "☀️",
+          title: {
+            en: "Kharmas begins: no weddings until mid-January",
+            hi: "खरमास शुरू: मध्य जनवरी तक नहीं होंगी शादियां"
+          },
+          body: {
+            en: "Kharmas began on Wednesday, 16 December, when the Sun moved into the sign of Sagittarius (Dhanu). This day is also called Dhanu Sankranti. Kharmas lasts about a month and ends on 14 January 2027, when the Sun moves into Capricorn (Makar). Makar Sankranti will be celebrated on 15 January.\n\nIn many Hindu families, weddings are not held during Kharmas. Engagements, housewarming (griha pravesh), the mundan ceremony and other big family rites are also usually put off until it ends.\n\nThe belief is linked to the planet Jupiter (Guru), which is tied to marriage and new beginnings. Sagittarius is one of Jupiter's signs, and its good influence is thought to be weak while the Sun is there.\n\nKharmas is not a sad time, though. It is seen as a good month for prayer. People worship the Sun and Lord Vishnu, visit temples, read scriptures, chant mantras and give food and clothes to those in need. Customs differ from region to region and family to family.",
+            hi: "बुधवार, 16 दिसंबर को सूर्य के धनु राशि में प्रवेश के साथ खरमास शुरू हो गया। इस दिन को धनु संक्रांति भी कहते हैं। खरमास करीब एक महीने चलता है और 14 जनवरी 2027 को खत्म होगा, जब सूर्य मकर राशि में जाएगा। मकर संक्रांति 15 जनवरी को मनाई जाएगी।\n\nकई हिंदू परिवारों में खरमास के दौरान शादियां नहीं होतीं। सगाई, गृह प्रवेश, मुंडन और दूसरे बड़े पारिवारिक संस्कार भी आमतौर पर इसके खत्म होने तक टाल दिए जाते हैं।\n\nयह मान्यता बृहस्पति (गुरु) ग्रह से जुड़ी है, जिसे विवाह और शुभ शुरुआत से जोड़ा जाता है। धनु बृहस्पति की राशि है, और माना जाता है कि सूर्य के वहां रहने पर इसका शुभ असर कमज़ोर रहता है।\n\nफिर भी खरमास दुख का समय नहीं है। इसे पूजा-पाठ का अच्छा महीना माना जाता है। लोग सूर्य देव और भगवान विष्णु की पूजा करते हैं, मंदिर जाते हैं, धर्मग्रंथ पढ़ते हैं, मंत्र जपते हैं और ज़रूरतमंदों को अन्न और कपड़े दान करते हैं। रीति-रिवाज हर क्षेत्र और परिवार में अलग-अलग होते हैं।"
+          },
+          keyPoints: {
+            en: ["Kharmas began on 16 December as the Sun entered Sagittarius", "It ends on 14 January 2027; Makar Sankranti is on 15 January", "Weddings, griha pravesh and mundan are usually put off", "It is seen as a good month for prayer and charity"],
+            hi: ["16 दिसंबर को सूर्य के धनु राशि में जाने के साथ खरमास शुरू हुआ", "यह 14 जनवरी 2027 को खत्म होगा; मकर संक्रांति 15 जनवरी को", "शादी, गृह प्रवेश और मुंडन आमतौर पर टाले जाते हैं", "इसे पूजा-पाठ और दान का अच्छा महीना माना जाता है"]
+          },
+          source: { name: "Free Press Journal", url: "https://www.freepressjournal.in/lifestyle/kharmas-2026-date-why-are-hindu-weddings-avoided-for-nearly-a-month-from-december-16" },
+          questions: [
+            {
+              q: { en: "Which sign does the Sun enter when Kharmas begins?", hi: "खरमास शुरू होने पर सूर्य किस राशि में जाता है?" },
+              options: { en: ["Capricorn (Makar)", "Sagittarius (Dhanu)", "Aries (Mesh)"], hi: ["मकर", "धनु", "मेष"] },
+              answer: 1
+            },
+            {
+              q: { en: "What is usually not held during Kharmas?", hi: "खरमास में आमतौर पर क्या नहीं होता?" },
+              options: { en: ["Weddings", "Temple visits", "Charity"], hi: ["शादियां", "मंदिर जाना", "दान"] },
+              answer: 0
+            },
+            {
+              q: { en: "When does Kharmas end?", hi: "खरमास कब खत्म होगा?" },
+              options: { en: ["31 December 2026", "26 January 2027", "14 January 2027"], hi: ["31 दिसंबर 2026", "26 जनवरी 2027", "14 जनवरी 2027"] },
+              answer: 2
+            }
+          ]
         }
   ],
 
