@@ -1480,6 +1480,186 @@ window.AKK_DATA = {
               answer: 2
             }
           ]
+        },
+        {
+          id: "2026-12-18-a",
+          unlock: "2026-12-18",
+          category: { en: "Economy", hi: "अर्थव्यवस्था" },
+          icon: "🤝",
+          title: {
+            en: "India and the European Union sign a free trade deal",
+            hi: "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते पर हस्ताक्षर किए"
+          },
+          body: {
+            en: "India and the European Union signed a free trade agreement in Brussels on Wednesday, 16 December. Commerce Minister Piyush Goyal and EU Trade Commissioner Maros Sefcovic signed it, with Prime Minister Narendra Modi and EU leaders Ursula von der Leyen and Antonio Costa present. Talks on the deal first began in 2007.\n\nUnder the deal, the EU will remove or cut duties on nearly all Indian goods. Textiles, clothes, leather, shoes and gems should become easier to sell in Europe, which may help jobs in these industries.\n\nIndia will cut duties on most European goods too. Duty on European cars will fall from up to 110% to 10%, but only for 2.5 lakh cars a year. Duty on wine will drop from 150% to 20–30%, and olive oil will become duty-free. India has kept protection for dairy products such as cheese, and for cereals.\n\nPrices will not change straight away. The European Parliament must first approve the deal. Officials expect it to come into force by the middle of 2027, and some duty cuts will be brought in step by step over several years.",
+            hi: "भारत और यूरोपीय संघ (ईयू) ने बुधवार, 16 दिसंबर को ब्रसेल्स में मुक्त व्यापार समझौते पर हस्ताक्षर किए। वाणिज्य मंत्री पीयूष गोयल और ईयू के व्यापार आयुक्त मारोश शेफचोविच ने इस पर दस्तख़त किए। इस मौके पर प्रधानमंत्री नरेंद्र मोदी और ईयू के नेता उर्सुला वॉन डेर लेयेन और एंटोनियो कोस्टा मौजूद थे। इस समझौते पर बातचीत पहली बार 2007 में शुरू हुई थी।\n\nसमझौते के तहत ईयू लगभग सभी भारतीय सामानों पर शुल्क हटाएगा या घटाएगा। कपड़ा, सिले-सिलाए कपड़े, चमड़ा, जूते और रत्न यूरोप में बेचना आसान होगा, जिससे इन उद्योगों में रोज़गार बढ़ सकता है।\n\nभारत भी ज़्यादातर यूरोपीय सामानों पर शुल्क घटाएगा। यूरोपीय कारों पर शुल्क 110% तक से घटकर 10% होगा, लेकिन सिर्फ़ साल में 2.5 लाख कारों के लिए। वाइन पर शुल्क 150% से घटकर 20–30% होगा और जैतून का तेल शुल्क-मुक्त हो जाएगा। भारत ने पनीर-चीज़ जैसे डेयरी उत्पादों और अनाज को सुरक्षा दी है।\n\nदाम तुरंत नहीं बदलेंगे। पहले यूरोपीय संसद को समझौते को मंज़ूरी देनी होगी। अधिकारियों को उम्मीद है कि यह 2027 के मध्य तक लागू हो जाएगा, और कुछ शुल्क कटौतियां कई सालों में धीरे-धीरे लागू होंगी।"
+          },
+          keyPoints: {
+            en: ["Signed in Brussels on 16 December; talks began in 2007", "EU to remove or cut duties on nearly all Indian goods", "Car duty to fall to 10% for 2.5 lakh cars a year; wine to 20–30%", "Dairy and cereals protected; deal expected in force by mid-2027"],
+            hi: ["16 दिसंबर को ब्रसेल्स में हस्ताक्षर; बातचीत 2007 में शुरू हुई थी", "ईयू लगभग सभी भारतीय सामानों पर शुल्क हटाएगा या घटाएगा", "साल में 2.5 लाख कारों पर शुल्क 10%; वाइन पर 20–30%", "डेयरी और अनाज सुरक्षित; 2027 के मध्य तक लागू होने की उम्मीद"]
+          },
+          source: { name: "Gujarat Samachar", url: "https://english.gujaratsamachar.com/news/national/india-eu-trade-deal-signed-cheaper-european-cars-wine-and-chocolates-coming-but-not-immediately-29890293013" },
+          questions: [
+            {
+              q: { en: "Where was the India–EU trade deal signed?", hi: "भारत–ईयू व्यापार समझौते पर कहां हस्ताक्षर हुए?" },
+              options: { en: ["New Delhi", "Brussels", "Geneva"], hi: ["नई दिल्ली", "ब्रसेल्स", "जिनेवा"] },
+              answer: 1
+            },
+            {
+              q: { en: "Duty on European cars will fall to what level (for up to 2.5 lakh cars a year)?", hi: "यूरोपीय कारों पर शुल्क घटकर कितना होगा (साल में 2.5 लाख कारों तक)?" },
+              options: { en: ["10%", "50%", "110%"], hi: ["10%", "50%", "110%"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which products has India kept protected in the deal?", hi: "समझौते में भारत ने किन उत्पादों को सुरक्षा दी है?" },
+              options: { en: ["Wine", "Olive oil", "Dairy products such as cheese"], hi: ["वाइन", "जैतून का तेल", "पनीर-चीज़ जैसे डेयरी उत्पाद"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-18-b",
+          unlock: "2026-12-18",
+          category: { en: "Politics", hi: "राजनीति" },
+          icon: "🗳️",
+          title: {
+            en: "UP campaign heats up: Congress rally in Saharanpur, BJP hits back",
+            hi: "यूपी में चुनावी माहौल गरम: सहारनपुर में कांग्रेस की रैली, भाजपा का पलटवार"
+          },
+          body: {
+            en: "Uttar Pradesh votes for a new state Assembly early next year, and the campaign is getting louder.\n\nOn Thursday, 17 December, Congress leaders Rahul Gandhi and Priyanka Gandhi Vadra spoke at a rally in Saharanpur. Rahul Gandhi, Leader of the Opposition in the Lok Sabha, said his fight was against fear and injustice. He said the proposed trade deal with the US could hurt farmers, small traders and young people. He also raised paper leaks and fertiliser shortages. Priyanka Gandhi said demonetisation and GST had hurt small businesses.\n\nThe BJP hit back. Its national spokesperson Pradeep Bhandari shared a poster mocking Rahul Gandhi and Samajwadi Party chief Akhilesh Yadav as 'two brothers' who bring ruin. He said the Congress and the SP lost badly when they fought together in 2017, and that the people of UP would reject them again.\n\nThe Congress and the SP want to fight the election together, but their seat-sharing talks are not yet complete. Meanwhile, Mayawati's BSP has released its second list, naming candidates for 25 more seats.",
+            hi: "उत्तर प्रदेश में अगले साल की शुरुआत में विधानसभा चुनाव होने हैं, और प्रचार तेज़ हो रहा है।\n\nगुरुवार, 17 दिसंबर को कांग्रेस नेता राहुल गांधी और प्रियंका गांधी वाड्रा ने सहारनपुर में एक रैली की। लोकसभा में विपक्ष के नेता राहुल गांधी ने कहा कि उनकी लड़ाई डर और अन्याय के खिलाफ़ है। उन्होंने कहा कि अमेरिका के साथ प्रस्तावित व्यापार समझौते से किसानों, छोटे व्यापारियों और युवाओं को नुकसान हो सकता है। उन्होंने पेपर लीक और खाद की कमी का मुद्दा भी उठाया। प्रियंका गांधी ने कहा कि नोटबंदी और जीएसटी से छोटे कारोबारों को चोट पहुंची।\n\nभाजपा ने पलटवार किया। पार्टी के राष्ट्रीय प्रवक्ता प्रदीप भंडारी ने एक पोस्टर साझा किया, जिसमें राहुल गांधी और समाजवादी पार्टी प्रमुख अखिलेश यादव को 'दो भाई' कहकर तबाही लाने वाला बताया गया। उन्होंने कहा कि 2017 में साथ लड़ने पर कांग्रेस और सपा बुरी तरह हारी थीं, और यूपी की जनता उन्हें फिर नकार देगी।\n\nकांग्रेस और सपा मिलकर चुनाव लड़ना चाहती हैं, लेकिन सीटों के बंटवारे पर बातचीत अभी पूरी नहीं हुई है। इस बीच मायावती की बसपा ने अपनी दूसरी सूची जारी कर 25 और सीटों के उम्मीदवार घोषित किए हैं।"
+          },
+          keyPoints: {
+            en: ["Rahul and Priyanka Gandhi held a rally in Saharanpur on 17 December", "Rahul Gandhi said the US trade deal could hurt farmers and traders", "BJP said Congress and SP lost together in 2017 and will lose again", "BSP named candidates for 25 more seats"],
+            hi: ["17 दिसंबर को राहुल और प्रियंका गांधी ने सहारनपुर में रैली की", "राहुल गांधी ने कहा, अमेरिका से व्यापार समझौता किसानों-व्यापारियों को नुकसान पहुंचा सकता है", "भाजपा ने कहा, कांग्रेस-सपा 2017 में साथ हारीं और फिर हारेंगी", "बसपा ने 25 और सीटों पर उम्मीदवार घोषित किए"]
+          },
+          source: { name: "Free Press Journal", url: "https://www.freepressjournal.in/uttar-pradesh/my-fight-is-against-fear-rahul-gandhi-targets-bjp-at-saharanpur-rally-ahead-of-up-assembly-elections-2027-video" },
+          questions: [
+            {
+              q: { en: "Where did Rahul and Priyanka Gandhi hold their rally?", hi: "राहुल और प्रियंका गांधी ने रैली कहां की?" },
+              options: { en: ["Mathura", "Lucknow", "Saharanpur"], hi: ["मथुरा", "लखनऊ", "सहारनपुर"] },
+              answer: 2
+            },
+            {
+              q: { en: "Which deal did Rahul Gandhi say could hurt farmers?", hi: "राहुल गांधी ने किस समझौते से किसानों को नुकसान की बात कही?" },
+              options: { en: ["The trade deal with the US", "The trade deal with the EU", "The trade deal with Canada"], hi: ["अमेरिका के साथ व्यापार समझौता", "ईयू के साथ व्यापार समझौता", "कनाडा के साथ व्यापार समझौता"] },
+              answer: 0
+            },
+            {
+              q: { en: "In which year did the Congress and SP fight the UP election together?", hi: "कांग्रेस और सपा ने किस साल यूपी चुनाव साथ लड़ा था?" },
+              options: { en: ["2012", "2017", "2022"], hi: ["2012", "2017", "2022"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-18-c",
+          unlock: "2026-12-18",
+          category: { en: "Ambala", hi: "अंबाला" },
+          icon: "💡",
+          title: {
+            en: "200 self-switching LED street lights for Ambala Cantt roads",
+            hi: "अंबाला छावनी की सड़कों पर लगेंगी 200 अपने-आप जलने-बुझने वाली एलईडी लाइटें"
+          },
+          body: {
+            en: "Roads in Ambala Cantonment will soon be brighter at night. The Cantonment Board is buying 200 new LED street lights, each of 90 watts.\n\nThe lights will switch themselves on and off. Each lamp will have a small light sensor. When there is enough daylight, the lamp turns off, and when it gets dark, it turns on. Nobody will need to go round switching them by hand.\n\nThe lights are being bought through the government's online market, the GeM portal. The order covers supplying the lights, putting them up, testing them and starting them.\n\nSeven companies applied. On 19 November, three were found to meet the technical rules and moved on to the price stage. The other four were given a chance to upload missing papers, but none of them sent all the certificates needed. The purchase is now in its final stage, and the contract will go to the firm with the lowest price.\n\nThe new lamps will light up public roads and other places across the Cantonment area.",
+            hi: "अंबाला छावनी की सड़कें जल्द ही रात में ज़्यादा रोशन होंगी। छावनी बोर्ड 90-90 वॉट की 200 नई एलईडी स्ट्रीट लाइटें खरीद रहा है।\n\nये लाइटें अपने-आप जलेंगी और बुझेंगी। हर लैंप में रोशनी पहचानने वाला एक छोटा सेंसर होगा। दिन में पर्याप्त उजाला होने पर लैंप बंद हो जाएगा और अंधेरा होते ही जल उठेगा। इन्हें हाथ से चालू-बंद करने के लिए किसी को घूमना नहीं पड़ेगा।\n\nये लाइटें सरकार के ऑनलाइन बाज़ार, जेम (GeM) पोर्टल से खरीदी जा रही हैं। ऑर्डर में लाइटों की सप्लाई, उन्हें लगाना, जांचना और चालू करना शामिल है।\n\nसात कंपनियों ने आवेदन किया था। 19 नवंबर को तीन कंपनियां तकनीकी शर्तों पर खरी उतरीं और कीमत वाले चरण में पहुंचीं। बाकी चार को छूटे कागज़ अपलोड करने का मौका दिया गया, लेकिन किसी ने भी सारे ज़रूरी प्रमाणपत्र नहीं भेजे। खरीद अब आखिरी चरण में है और ठेका सबसे कम कीमत देने वाली कंपनी को मिलेगा।\n\nनए लैंप छावनी क्षेत्र की सार्वजनिक सड़कों और दूसरी जगहों को रोशन करेंगे।"
+          },
+          keyPoints: {
+            en: ["Cantonment Board buying 200 LED street lights of 90 watts", "A light sensor switches each lamp on at dark and off by day", "Bought through the government's GeM portal", "Three of seven firms qualified; lowest bidder will get the contract"],
+            hi: ["छावनी बोर्ड 90 वॉट की 200 एलईडी स्ट्रीट लाइटें खरीद रहा है", "सेंसर अंधेरे में लैंप जलाएगा और दिन में बुझाएगा", "खरीद सरकार के जेम पोर्टल से", "सात में से तीन कंपनियां योग्य; सबसे कम बोली वाली को ठेका"]
+          },
+          source: { name: "Amar Ujala", url: "https://www.amarujala.com/haryana/ambala/cantonment-roads-will-be-illuminated-by-200-automatic-90-watt-led-lights-ambala-news-c-36-1-amb1001-174208-2026-12-18" },
+          questions: [
+            {
+              q: { en: "How many new LED street lights is the Cantonment Board buying?", hi: "छावनी बोर्ड कितनी नई एलईडी स्ट्रीट लाइटें खरीद रहा है?" },
+              options: { en: ["100", "200", "500"], hi: ["100", "200", "500"] },
+              answer: 1
+            },
+            {
+              q: { en: "What will switch the lamps on and off?", hi: "लैंप को कौन चालू-बंद करेगा?" },
+              options: { en: ["A light sensor in each lamp", "A timer clock", "A worker on rounds"], hi: ["हर लैंप में लगा रोशनी सेंसर", "एक टाइमर घड़ी", "घूमकर आने वाला कर्मचारी"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which company will get the contract?", hi: "ठेका किस कंपनी को मिलेगा?" },
+              options: { en: ["The oldest company", "A local Ambala shop", "The firm with the lowest price"], hi: ["सबसे पुरानी कंपनी", "अंबाला की कोई स्थानीय दुकान", "सबसे कम कीमत देने वाली कंपनी"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-18-d",
+          unlock: "2026-12-18",
+          category: { en: "Cricket", hi: "क्रिकेट" },
+          icon: "🏏",
+          title: {
+            en: "Pathirana sold for a record ₹28 crore at IPL auction",
+            hi: "आईपीएल नीलामी में पथिराना रिकॉर्ड ₹28 करोड़ में बिके"
+          },
+          body: {
+            en: "Sri Lankan fast bowler Matheesha Pathirana has become the most expensive player in IPL history. At the IPL 2027 auction in Goa on Wednesday, 16 December, Mumbai Indians bought him for ₹28 crore after a bidding battle with Delhi Capitals.\n\nThe old record was ₹27 crore, paid by Lucknow Super Giants for Rishabh Pant at the previous big auction.\n\nEngland fast bowler Sonny Baker went to Delhi Capitals for ₹24 crore. The biggest surprise was Siddharth Joon, a wicketkeeper-batter who has not yet played for India. Lucknow paid ₹19.75 crore for him, the highest price ever for such an uncapped player. He hit 34 sixes in the Delhi Premier League this year.\n\nEngland all-rounder Ben Stokes returns to the IPL after three years: Kolkata Knight Riders bought him for ₹14 crore. Rajasthan Royals paid ₹15 crore for Bangladesh fast bowler Nahid Rana, and Sunrisers Hyderabad paid ₹15.25 crore for Andhra Pradesh spinner B Yeswanth.\n\nThe new IPL season will be played next year.",
+            hi: "श्रीलंका के तेज़ गेंदबाज़ मथीशा पथिराना आईपीएल इतिहास के सबसे महंगे खिलाड़ी बन गए हैं। बुधवार, 16 दिसंबर को गोवा में हुई आईपीएल 2027 की नीलामी में मुंबई इंडियंस ने दिल्ली कैपिटल्स से कड़ी बोली के बाद उन्हें ₹28 करोड़ में खरीदा।\n\nपिछला रिकॉर्ड ₹27 करोड़ का था, जो लखनऊ सुपर जायंट्स ने पिछली बड़ी नीलामी में ऋषभ पंत के लिए दिया था।\n\nइंग्लैंड के तेज़ गेंदबाज़ सनी बेकर को दिल्ली कैपिटल्स ने ₹24 करोड़ में लिया। सबसे बड़ा चौंकाने वाला नाम रहा सिद्धार्थ जून, एक विकेटकीपर-बल्लेबाज़ जो अभी भारत के लिए नहीं खेले हैं। लखनऊ ने उन्हें ₹19.75 करोड़ में खरीदा, जो किसी अनकैप्ड खिलाड़ी के लिए अब तक की सबसे ऊंची कीमत है। उन्होंने इस साल दिल्ली प्रीमियर लीग में 34 छक्के लगाए।\n\nइंग्लैंड के ऑलराउंडर बेन स्टोक्स तीन साल बाद आईपीएल में लौट रहे हैं: कोलकाता नाइट राइडर्स ने उन्हें ₹14 करोड़ में खरीदा। राजस्थान रॉयल्स ने बांग्लादेश के तेज़ गेंदबाज़ नाहिद राणा को ₹15 करोड़ में और सनराइज़र्स हैदराबाद ने आंध्र प्रदेश के स्पिनर बी यशवंत को ₹15.25 करोड़ में लिया।\n\nआईपीएल का नया सीज़न अगले साल खेला जाएगा।"
+          },
+          keyPoints: {
+            en: ["Mumbai Indians bought Matheesha Pathirana for a record ₹28 crore", "Old record: ₹27 crore for Rishabh Pant", "Uncapped Siddharth Joon went to Lucknow for ₹19.75 crore", "Ben Stokes returns, bought by Kolkata for ₹14 crore"],
+            hi: ["मुंबई इंडियंस ने मथीशा पथिराना को रिकॉर्ड ₹28 करोड़ में खरीदा", "पिछला रिकॉर्ड: ऋषभ पंत के लिए ₹27 करोड़", "अनकैप्ड सिद्धार्थ जून ₹19.75 करोड़ में लखनऊ गए", "बेन स्टोक्स की वापसी, कोलकाता ने ₹14 करोड़ में खरीदा"]
+          },
+          source: { name: "The Tribune", url: "https://www.tribuneindia.com/news/sports/pathirana-shatters-all-time-ipl-record-at-%E2%82%B928-cr-uncapped-siddharth-joon-sparks-%E2%82%B919-75-cr-gold-rush-in-goa" },
+          questions: [
+            {
+              q: { en: "Which team bought Matheesha Pathirana?", hi: "मथीशा पथिराना को किस टीम ने खरीदा?" },
+              options: { en: ["Delhi Capitals", "Mumbai Indians", "Chennai Super Kings"], hi: ["दिल्ली कैपिटल्स", "मुंबई इंडियंस", "चेन्नई सुपर किंग्स"] },
+              answer: 1
+            },
+            {
+              q: { en: "What record price was paid for Pathirana?", hi: "पथिराना के लिए रिकॉर्ड कितनी कीमत दी गई?" },
+              options: { en: ["₹19.75 crore", "₹24 crore", "₹28 crore"], hi: ["₹19.75 करोड़", "₹24 करोड़", "₹28 करोड़"] },
+              answer: 2
+            },
+            {
+              q: { en: "Where was the IPL auction held?", hi: "आईपीएल नीलामी कहां हुई?" },
+              options: { en: ["Goa", "Mumbai", "Dubai"], hi: ["गोवा", "मुंबई", "दुबई"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-18-e",
+          unlock: "2026-12-18",
+          category: { en: "Culture & travel", hi: "संस्कृति और पर्यटन" },
+          icon: "❄️",
+          title: {
+            en: "Kashmir gets its first snow of the winter",
+            hi: "कश्मीर में सर्दी की पहली बर्फ़बारी"
+          },
+          body: {
+            en: "Kashmir has had its first snowfall of the winter. On Wednesday, 16 December, fresh snow fell in the tourist resorts of Gulmarg and Sonamarg and in higher areas such as Mughal Road and the Zoji La pass. Light snow was also reported in parts of the plains.\n\nTourists were delighted. Visitors crowded Dal Lake in Srinagar for shikara rides, and a newly married couple said they felt lucky to see snow on their trip.\n\nIt is very cold. Gulmarg dropped to about minus 8.5 degrees at night, and Srinagar to minus 2.7 degrees.\n\nThe weather office says 17 and 18 December will be dry and cold, with more rain and snow likely on 20 and 21 December. That is when Chillai Kalan begins: the 40 harshest days of the Kashmiri winter, running from 21 December to 29 January.\n\nSnow on the mountains is also good news for water. It feeds the glaciers, streams and rivers that people depend on in summer.",
+            hi: "कश्मीर में इस सर्दी की पहली बर्फ़बारी हुई है। बुधवार, 16 दिसंबर को पर्यटन स्थल गुलमर्ग और सोनमर्ग के साथ-साथ मुगल रोड और ज़ोजिला दर्रे जैसे ऊंचे इलाकों में ताज़ा बर्फ़ गिरी। मैदानी इलाकों के कुछ हिस्सों में भी हल्की बर्फ़ की खबर है।\n\nपर्यटक बहुत खुश हुए। श्रीनगर की डल झील पर शिकारे की सैर के लिए भीड़ लगी रही, और एक नवविवाहित जोड़े ने कहा कि यात्रा में बर्फ़ देखकर वे खुद को भाग्यशाली मानते हैं।\n\nठंड बहुत है। रात में गुलमर्ग का तापमान करीब शून्य से 8.5 डिग्री नीचे और श्रीनगर का शून्य से 2.7 डिग्री नीचे चला गया।\n\nमौसम विभाग के अनुसार 17 और 18 दिसंबर को मौसम सूखा और ठंडा रहेगा, और 20-21 दिसंबर को फिर बारिश और बर्फ़बारी हो सकती है। उसी समय चिल्लई कलां शुरू होता है: कश्मीरी सर्दी के सबसे कड़े 40 दिन, जो 21 दिसंबर से 29 जनवरी तक चलते हैं।\n\nपहाड़ों पर बर्फ़ पानी के लिए भी अच्छी खबर है। इससे ग्लेशियर, नाले और नदियां भरती हैं, जिन पर गर्मियों में लोग निर्भर रहते हैं।"
+          },
+          keyPoints: {
+            en: ["First snow of winter fell on 16 December", "Gulmarg, Sonamarg and higher areas got fresh snow", "Gulmarg fell to about minus 8.5 degrees at night", "Chillai Kalan, the 40 harshest days, runs 21 December to 29 January"],
+            hi: ["16 दिसंबर को सर्दी की पहली बर्फ़ गिरी", "गुलमर्ग, सोनमर्ग और ऊंचे इलाकों में ताज़ा बर्फ़बारी", "रात में गुलमर्ग का पारा करीब शून्य से 8.5 डिग्री नीचे", "चिल्लई कलां, सबसे कड़े 40 दिन, 21 दिसंबर से 29 जनवरी तक"]
+          },
+          source: { name: "Rising Kashmir", url: "https://risingkashmir.com/top-stories/kashmir-plains-receive-seasons-first-snowfall-12916573" },
+          questions: [
+            {
+              q: { en: "Which tourist resort got fresh snow?", hi: "किस पर्यटन स्थल पर ताज़ा बर्फ़ गिरी?" },
+              options: { en: ["Shimla", "Gulmarg", "Ooty"], hi: ["शिमला", "गुलमर्ग", "ऊटी"] },
+              answer: 1
+            },
+            {
+              q: { en: "What is Chillai Kalan?", hi: "चिल्लई कलां क्या है?" },
+              options: { en: ["A Kashmiri food festival", "A boat race on Dal Lake", "The 40 harshest days of winter"], hi: ["एक कश्मीरी खान-पान उत्सव", "डल झील पर नाव दौड़", "सर्दी के सबसे कड़े 40 दिन"] },
+              answer: 2
+            },
+            {
+              q: { en: "When does Chillai Kalan begin?", hi: "चिल्लई कलां कब शुरू होता है?" },
+              options: { en: ["21 December", "1 January", "29 January"], hi: ["21 दिसंबर", "1 जनवरी", "29 जनवरी"] },
+              answer: 0
+            }
+          ]
         }
   ],
 
