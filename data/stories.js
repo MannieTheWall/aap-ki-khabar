@@ -1660,6 +1660,186 @@ window.AKK_DATA = {
               answer: 0
             }
           ]
+        },
+        {
+          id: "2026-12-19-a",
+          unlock: "2026-12-19",
+          category: { en: "National", hi: "देश" },
+          icon: "⛏️",
+          title: {
+            en: "Bengal mine blast: 36 dead; Centre orders safety check of all mines",
+            hi: "बंगाल खदान विस्फोट: 36 की मौत, केंद्र ने सभी खदानों की सुरक्षा जाँच का आदेश दिया"
+          },
+          body: {
+            en: "The number of miners killed in the Chinakuri coal mine explosion near Asansol in West Bengal has risen to 36. Rescuers found 18 more bodies on Thursday. At least 26 workers are still missing.\n\nThe blast happened on 13 December and damaged the mine's air system. Rescue teams still have about 720 metres of tunnel to cover, and the air there is full of poisonous gases. Five rescuers have been taken to hospital.\n\nUnion Coal Minister G. Kishan Reddy said the Centre will carry out a safety audit of every coal mine in the country, both government and private, along with the states and mine safety experts. He promised strict action once the rescue is over.\n\nWest Bengal Chief Minister Suvendu Adhikari announced ₹99 lakh for each dead worker's family, a government job for one family member, free schooling for the children and lifelong medical care. Police have arrested three people, including the mine manager.",
+            hi: "पश्चिम बंगाल में आसनसोल के पास चिनाकुड़ी कोयला खदान में हुए विस्फोट में मरने वालों की संख्या बढ़कर 36 हो गई है। गुरुवार को बचाव दल को 18 और शव मिले। कम से कम 26 मज़दूर अब भी लापता हैं।\n\nविस्फोट 13 दिसंबर को हुआ था, जिससे खदान में हवा पहुँचाने की व्यवस्था टूट गई। बचाव दल को अभी लगभग 720 मीटर सुरंग और पार करनी है, जहाँ ज़हरीली गैसें भरी हैं। पाँच बचावकर्मियों को अस्पताल ले जाना पड़ा है।\n\nकेंद्रीय कोयला मंत्री जी. किशन रेड्डी ने कहा कि केंद्र राज्यों और खदान सुरक्षा विशेषज्ञों के साथ मिलकर देश की हर कोयला खदान की सुरक्षा जाँच करेगा, चाहे वह सरकारी हो या निजी। उन्होंने कहा कि बचाव पूरा होने के बाद दोषियों पर सख़्त कार्रवाई होगी।\n\nपश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी ने हर मृत मज़दूर के परिवार को ₹99 लाख, परिवार के एक सदस्य को सरकारी नौकरी, बच्चों की मुफ़्त पढ़ाई और जीवन भर इलाज की घोषणा की। पुलिस ने खदान मैनेजर समेत तीन लोगों को गिरफ़्तार किया है।"
+          },
+          points: {
+            en: ["Death toll 36; at least 26 still missing", "Safety audit of all coal mines, government and private", "₹99 lakh and a government job for each victim's family", "Three arrested, including the mine manager"],
+            hi: ["36 की मौत, कम से कम 26 अब भी लापता", "सभी सरकारी और निजी कोयला खदानों की सुरक्षा जाँच", "हर पीड़ित परिवार को ₹99 लाख और एक सरकारी नौकरी", "खदान मैनेजर समेत तीन गिरफ़्तार"]
+          },
+          source: { name: "WION", url: "https://www.wionews.com/india-news/36-dead-26-missing-99-lac-compensation-promised-nationwide-mine-safety-audit-announced-as-chinakuri-rescue-remains-fraught-with-risk-1797562331250" },
+          questions: [
+            {
+              q: { en: "How many miners have died in the Chinakuri blast so far?", hi: "चिनाकुड़ी विस्फोट में अब तक कितने मज़दूरों की मौत हुई है?" },
+              options: { en: ["18", "26", "36"], hi: ["18", "26", "36"] },
+              answer: 2
+            },
+            {
+              q: { en: "What did the Coal Minister announce?", hi: "कोयला मंत्री ने क्या घोषणा की?" },
+              options: { en: ["A safety audit of all coal mines", "Closing all mines in Bengal", "A new coal tax"], hi: ["सभी कोयला खदानों की सुरक्षा जाँच", "बंगाल की सभी खदानें बंद करना", "कोयले पर नया कर"] },
+              answer: 0
+            },
+            {
+              q: { en: "How much will each dead worker's family get from the state?", hi: "राज्य सरकार हर मृत मज़दूर के परिवार को कितनी राशि देगी?" },
+              options: { en: ["₹10 lakh", "₹99 lakh", "₹5 crore"], hi: ["₹10 लाख", "₹99 लाख", "₹5 करोड़"] },
+              answer: 1
+            }
+          ]
+        },
+        {
+          id: "2026-12-19-b",
+          unlock: "2026-12-19",
+          category: { en: "Politics", hi: "राजनीति" },
+          icon: "🗳️",
+          title: {
+            en: "Congress plans rallies in 10,500 blocks against delimitation; BJP stands by the law",
+            hi: "परिसीमन के ख़िलाफ़ कांग्रेस 10,500 ब्लॉकों में सभाएँ करेगी; भाजपा क़ानून के साथ"
+          },
+          body: {
+            en: "The Congress will hold public meetings in more than 10,500 blocks across India on 28 December, the party's 142nd Foundation Day. It is calling them 'Vote Bachao, Desh Bachao' (Save the Vote, Save the Country) meetings.\n\nParty general secretary K. C. Venugopal said the meetings will oppose the new delimitation law, the special revision of voter lists (SIR) and what the party calls 'vote chori', or vote theft. He said Congress president Mallikarjun Kharge asked four times for an all-party meeting before the bills were passed. Congress says linking the women's quota to delimitation delays it, and that using the 2011 Census is unfair to OBCs.\n\nThe government and the BJP reject these charges. Home Minister Amit Shah has said Congress is spreading confusion, that the government has no role in drawing the new boundaries, and that the change will bring about 275 women into the Lok Sabha from 2029.\n\nEach block meeting will end with an oath to protect the Constitution and the right to vote.",
+            hi: "कांग्रेस 28 दिसंबर को, अपने 142वें स्थापना दिवस पर, देश के 10,500 से ज़्यादा ब्लॉकों में जनसभाएँ करेगी। इन्हें 'वोट बचाओ, देश बचाओ' सभाएँ नाम दिया गया है।\n\nपार्टी महासचिव के. सी. वेणुगोपाल ने कहा कि ये सभाएँ नए परिसीमन क़ानून, मतदाता सूचियों के विशेष पुनरीक्षण (SIR) और उस बात के विरोध में होंगी जिसे पार्टी 'वोट चोरी' कहती है। उन्होंने बताया कि कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे ने विधेयक पारित होने से पहले चार बार सर्वदलीय बैठक की माँग की थी। कांग्रेस का कहना है कि महिला आरक्षण को परिसीमन से जोड़ने से वह टल रहा है, और 2011 की जनगणना को आधार बनाना ओबीसी के साथ अन्याय है।\n\nसरकार और भाजपा इन आरोपों को ख़ारिज करती हैं। गृह मंत्री अमित शाह कह चुके हैं कि कांग्रेस भ्रम फैला रही है, नई सीमाएँ तय करने में सरकार की कोई भूमिका नहीं है, और इस बदलाव से 2029 से लोकसभा में लगभग 275 महिलाएँ पहुँचेंगी।\n\nहर ब्लॉक की सभा संविधान और वोट के अधिकार की रक्षा की शपथ के साथ ख़त्म होगी।"
+          },
+          points: {
+            en: ["Congress meetings in 10,500+ blocks on 28 December", "28 December is the party's 142nd Foundation Day", "Congress opposes delimitation, SIR and alleged 'vote chori'", "Amit Shah: Congress spreading confusion; about 275 women MPs from 2029"],
+            hi: ["28 दिसंबर को 10,500 से ज़्यादा ब्लॉकों में कांग्रेस की सभाएँ", "28 दिसंबर पार्टी का 142वाँ स्थापना दिवस है", "कांग्रेस परिसीमन, SIR और कथित 'वोट चोरी' के विरोध में", "अमित शाह: कांग्रेस भ्रम फैला रही है; 2029 से लगभग 275 महिला सांसद"]
+          },
+          source: { name: "ETV Bharat", url: "https://www.etvbharat.com/en/bharat/congress-to-hold-vote-bachao-desh-bachao-rallies-in-over-10500-blocks-on-december-28-foundation-day-enn26121707511" },
+          questions: [
+            {
+              q: { en: "On which date will the Congress hold its block meetings?", hi: "कांग्रेस अपनी ब्लॉक सभाएँ किस तारीख़ को करेगी?" },
+              options: { en: ["25 December", "28 December", "1 January"], hi: ["25 दिसंबर", "28 दिसंबर", "1 जनवरी"] },
+              answer: 1
+            },
+            {
+              q: { en: "What is the name of the Congress campaign?", hi: "कांग्रेस के अभियान का नाम क्या है?" },
+              options: { en: ["Bharat Jodo", "Samvidhan Yatra", "Vote Bachao, Desh Bachao"], hi: ["भारत जोड़ो", "संविधान यात्रा", "वोट बचाओ, देश बचाओ"] },
+              answer: 2
+            },
+            {
+              q: { en: "About how many women MPs does Amit Shah say the change will bring from 2029?", hi: "अमित शाह के अनुसार 2029 से लगभग कितनी महिला सांसद आएँगी?" },
+              options: { en: ["275", "100", "543"], hi: ["275", "100", "543"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-19-c",
+          unlock: "2026-12-19",
+          category: { en: "Economy", hi: "अर्थव्यवस्था" },
+          icon: "📉",
+          title: {
+            en: "Markets end week lower as crude oil climbs near $89",
+            hi: "कच्चा तेल $89 के पास, शेयर बाज़ार हफ़्ते भर में गिरा"
+          },
+          body: {
+            en: "Indian share markets ended Friday slightly higher, but still closed the week with a loss. The Sensex rose 68 points to 83,654. The Nifty gained 68 points to 25,729.\n\nOver the whole week, the Sensex fell about 1.1% and the Nifty about 0.8%. This came after seven weeks of gains, as investors sold shares to take profits.\n\nA big worry was crude oil. The price of Brent oil rose about 5% during the week to nearly $89 a barrel, after attacks on oil tankers in the Middle East. India buys most of its oil from abroad, so costlier oil can push up prices at home and hurt company profits.\n\nInformation technology shares fell 4.4% over the week, and public sector bank shares 2.8%. Medicine companies did well, rising 4.9%. Sun Pharma completed its purchase of the drug maker Organon.\n\nMarket watchers say the next big events are company results in early January and the Union Budget in February.",
+            hi: "शुक्रवार को भारतीय शेयर बाज़ार थोड़ी बढ़त के साथ बंद हुए, लेकिन पूरे हफ़्ते का हिसाब घाटे में रहा। सेंसेक्स 68 अंक चढ़कर 83,654 पर और निफ़्टी 68 अंक चढ़कर 25,729 पर बंद हुआ।\n\nपूरे हफ़्ते में सेंसेक्स लगभग 1.1% और निफ़्टी लगभग 0.8% गिरा। इससे पहले लगातार सात हफ़्ते बाज़ार चढ़ा था, इसलिए निवेशकों ने मुनाफ़ा निकालने के लिए शेयर बेचे।\n\nसबसे बड़ी चिंता कच्चे तेल की रही। मध्य पूर्व में तेल टैंकरों पर हमलों के बाद ब्रेंट तेल हफ़्ते भर में लगभग 5% महँगा होकर क़रीब $89 प्रति बैरल पहुँच गया। भारत अपना ज़्यादातर तेल बाहर से ख़रीदता है, इसलिए महँगा तेल देश में महँगाई बढ़ा सकता है और कंपनियों का मुनाफ़ा घटा सकता है।\n\nहफ़्ते भर में आईटी कंपनियों के शेयर 4.4% और सरकारी बैंकों के शेयर 2.8% गिरे। दवा कंपनियों के शेयर 4.9% चढ़े। सन फ़ार्मा ने दवा कंपनी ऑर्गनॉन की ख़रीद पूरी कर ली।\n\nबाज़ार के जानकारों के अनुसार अब नज़र जनवरी की शुरुआत में आने वाले कंपनियों के नतीजों और फ़रवरी के केंद्रीय बजट पर है।"
+          },
+          points: {
+            en: ["Friday: Sensex 83,654, Nifty 25,729, both up 68 points", "Week: Sensex down about 1.1%, Nifty about 0.8%", "Brent crude up about 5% to nearly $89 a barrel", "IT shares down 4.4%; medicine shares up 4.9%"],
+            hi: ["शुक्रवार: सेंसेक्स 83,654, निफ़्टी 25,729, दोनों 68 अंक ऊपर", "हफ़्ता: सेंसेक्स लगभग 1.1% और निफ़्टी लगभग 0.8% नीचे", "ब्रेंट कच्चा तेल लगभग 5% चढ़कर क़रीब $89 प्रति बैरल", "आईटी शेयर 4.4% नीचे, दवा कंपनियों के शेयर 4.9% ऊपर"]
+          },
+          source: { name: "NewsDrum", url: "https://www.newsdrum.in/business/sensex-nifty-stock-market-closing-december-18-2026-12921959" },
+          questions: [
+            {
+              q: { en: "Where did the Sensex close on Friday?", hi: "शुक्रवार को सेंसेक्स कहाँ बंद हुआ?" },
+              options: { en: ["79,500", "83,654", "88,000"], hi: ["79,500", "83,654", "88,000"] },
+              answer: 1
+            },
+            {
+              q: { en: "Why did crude oil prices rise this week?", hi: "इस हफ़्ते कच्चा तेल महँगा क्यों हुआ?" },
+              options: { en: ["Attacks on tankers in the Middle East", "A new tax in India", "A cold winter in Europe"], hi: ["मध्य पूर्व में टैंकरों पर हमले", "भारत में नया कर", "यूरोप में कड़ी सर्दी"] },
+              answer: 0
+            },
+            {
+              q: { en: "Which type of shares rose most over the week?", hi: "हफ़्ते भर में किन शेयरों में सबसे ज़्यादा बढ़त रही?" },
+              options: { en: ["IT companies", "Public sector banks", "Medicine companies"], hi: ["आईटी कंपनियाँ", "सरकारी बैंक", "दवा कंपनियाँ"] },
+              answer: 2
+            }
+          ]
+        },
+        {
+          id: "2026-12-19-d",
+          unlock: "2026-12-19",
+          category: { en: "Haryana", hi: "हरियाणा" },
+          icon: "🏛️",
+          title: {
+            en: "Ambala's 1857 martyrs' memorial now open with tickets",
+            hi: "अंबाला का 1857 शहीद स्मारक अब टिकट के साथ खुला"
+          },
+          body: {
+            en: "The memorial to the First War of Independence of 1857 in Ambala Cantonment opened to ticketed visitors from 18 December. Tickets can be booked online or bought at the gate.\n\nThe memorial covers about 22 acres and has 23 galleries telling the story of the 1857 uprising. There is also a light and sound show, and audio guides and virtual reality rides for an extra charge.\n\nEntry to the museum costs ₹250 for most visitors, or ₹300 with the light and sound show. People over 60, college students under 25 and armed forces members pay ₹100, or ₹120 with the show. Children aged 5 to 18 pay ₹50, and children under 5 go free.\n\nThe memorial is open from 9 am to 5 pm, with the last tickets sold at 3 pm. It is closed every Wednesday for upkeep. Visitors need to carry an Aadhaar card.\n\nMemorial director Dr Kuldeep Saini said more than 8,400 people visited the museum in its first 21 days.",
+            hi: "अंबाला छावनी में 1857 के पहले स्वतंत्रता संग्राम का शहीद स्मारक 18 दिसंबर से टिकट लेकर आने वाले लोगों के लिए खुल गया है। टिकट ऑनलाइन बुक किए जा सकते हैं या गेट पर भी मिलते हैं।\n\nस्मारक लगभग 22 एकड़ में फैला है और इसकी 23 गैलरियों में 1857 की क्रांति की कहानी दिखाई गई है। यहाँ लाइट एंड साउंड शो भी है, और अलग शुल्क देकर ऑडियो गाइड और वर्चुअल रियलिटी का अनुभव भी लिया जा सकता है।\n\nज़्यादातर लोगों के लिए संग्रहालय का टिकट ₹250 का है, और लाइट एंड साउंड शो के साथ ₹300 का। 60 साल से ऊपर के लोग, 25 साल से कम उम्र के कॉलेज छात्र और सशस्त्र बलों के सदस्य ₹100 देंगे, शो के साथ ₹120। 5 से 18 साल के बच्चों का टिकट ₹50 है और 5 साल से छोटे बच्चों का प्रवेश मुफ़्त है।\n\nस्मारक सुबह 9 से शाम 5 बजे तक खुला रहता है और आख़िरी टिकट दोपहर 3 बजे तक मिलता है। हर बुधवार रखरखाव के लिए बंद रहता है। साथ में आधार कार्ड लाना ज़रूरी है।\n\nस्मारक के निदेशक डॉ. कुलदीप सैनी ने बताया कि पहले 21 दिनों में 8,400 से ज़्यादा लोग संग्रहालय देखने आए।"
+          },
+          points: {
+            en: ["Ticketed entry from 18 December; online booking open", "22 acres, 23 galleries on the 1857 uprising", "₹250 general; ₹100 for people over 60", "Open 9 am to 5 pm, closed on Wednesdays"],
+            hi: ["18 दिसंबर से टिकट से प्रवेश, ऑनलाइन बुकिंग शुरू", "22 एकड़, 1857 की क्रांति पर 23 गैलरियाँ", "सामान्य टिकट ₹250, 60 से ऊपर के लोगों के लिए ₹100", "सुबह 9 से शाम 5 बजे तक खुला, बुधवार को बंद"]
+          },
+          source: { name: "Daily Excelsior", url: "https://www.dailyexcelsior.com/ambalas-1857-war-memorial-to-introduce-paid-entry-from-december-18-online-booking-opens" },
+          questions: [
+            {
+              q: { en: "How much is museum entry for people over 60?", hi: "60 साल से ऊपर के लोगों के लिए संग्रहालय का टिकट कितना है?" },
+              options: { en: ["Free", "₹100", "₹250"], hi: ["मुफ़्त", "₹100", "₹250"] },
+              answer: 1
+            },
+            {
+              q: { en: "On which day is the memorial closed?", hi: "स्मारक किस दिन बंद रहता है?" },
+              options: { en: ["Sunday", "Monday", "Wednesday"], hi: ["रविवार", "सोमवार", "बुधवार"] },
+              answer: 2
+            },
+            {
+              q: { en: "How many galleries does the memorial have?", hi: "स्मारक में कितनी गैलरियाँ हैं?" },
+              options: { en: ["23", "12", "57"], hi: ["23", "12", "57"] },
+              answer: 0
+            }
+          ]
+        },
+        {
+          id: "2026-12-19-e",
+          unlock: "2026-12-19",
+          category: { en: "Cricket", hi: "क्रिकेट" },
+          icon: "🏏",
+          title: {
+            en: "India and Sri Lanka meet in Ahmedabad today for the ODI series decider",
+            hi: "आज अहमदाबाद में भारत और श्रीलंका के बीच वनडे सीरीज़ का फ़ैसला"
+          },
+          body: {
+            en: "India and Sri Lanka play the third and final one-day match today at the Narendra Modi Stadium in Ahmedabad. The series is level at 1-1, so whoever wins today takes the series. Play starts at 2 pm Indian time.\n\nSri Lanka won the first match by six wickets. India hit back in the second, winning by 96 runs after Rohit Sharma scored 179 from 122 balls.\n\nThe stakes are high for Sri Lanka. They have never won a two-team one-day series in India, and a win today would be a first.\n\nIndia are led by Shubman Gill, and Sri Lanka by wicketkeeper Kusal Mendis. Rohit has hit hundreds in both matches so far, and Virat Kohli averages over 82 against Sri Lanka at home. Jasprit Bumrah leads India's bowling.\n\nNo rain is expected. The pitch is good for batting, and dew may help the side batting second later in the evening. The match will be shown on Star Sports and JioHotstar.",
+            hi: "भारत और श्रीलंका आज अहमदाबाद के नरेंद्र मोदी स्टेडियम में तीसरा और आख़िरी वनडे मैच खेलेंगे। सीरीज़ 1-1 से बराबर है, इसलिए आज जो जीतेगा, सीरीज़ उसी की होगी। मैच भारतीय समय से दोपहर 2 बजे शुरू होगा।\n\nपहला मैच श्रीलंका ने छह विकेट से जीता था। दूसरे मैच में भारत ने रोहित शर्मा की 122 गेंदों में 179 रन की पारी के दम पर 96 रन से जीत दर्ज की।\n\nश्रीलंका के लिए यह मैच बहुत अहम है। उसने भारत में आज तक कोई भी दो देशों वाली वनडे सीरीज़ नहीं जीती है, और आज जीत मिली तो यह पहली बार होगा।\n\nभारत की कप्तानी शुभमन गिल कर रहे हैं और श्रीलंका की विकेटकीपर कुसल मेंडिस। रोहित अब तक दोनों मैचों में शतक लगा चुके हैं, और विराट कोहली का घर में श्रीलंका के ख़िलाफ़ औसत 82 से ज़्यादा है। गेंदबाज़ी में भारत की सबसे बड़ी उम्मीद जसप्रीत बुमराह हैं।\n\nबारिश की कोई आशंका नहीं है। पिच बल्लेबाज़ी के लिए अच्छी है और शाम को ओस से बाद में बल्लेबाज़ी करने वाली टीम को मदद मिल सकती है। मैच स्टार स्पोर्ट्स और जियोहॉटस्टार पर दिखाया जाएगा।"
+          },
+          points: {
+            en: ["Series level at 1-1; today's winner takes it", "Narendra Modi Stadium, Ahmedabad, 2 pm IST", "Sri Lanka have never won an ODI series in India", "Rohit Sharma has hit hundreds in both matches"],
+            hi: ["सीरीज़ 1-1 से बराबर, आज का विजेता सीरीज़ जीतेगा", "नरेंद्र मोदी स्टेडियम, अहमदाबाद, दोपहर 2 बजे", "श्रीलंका ने भारत में कभी वनडे सीरीज़ नहीं जीती", "रोहित शर्मा दोनों मैचों में शतक लगा चुके हैं"]
+          },
+          source: { name: "NewsBytes", url: "https://www.newsbytesapp.com/news/sports/india-vs-sri-lanka-3rd-odi-preview-and-stats/story" },
+          questions: [
+            {
+              q: { en: "In which city is the deciding match being played?", hi: "फ़ैसले वाला मैच किस शहर में हो रहा है?" },
+              options: { en: ["Ahmedabad", "Bengaluru", "Kolkata"], hi: ["अहमदाबाद", "बेंगलुरु", "कोलकाता"] },
+              answer: 0
+            },
+            {
+              q: { en: "What is the series score before today's match?", hi: "आज के मैच से पहले सीरीज़ का स्कोर क्या है?" },
+              options: { en: ["2-0 to India", "1-1", "2-0 to Sri Lanka"], hi: ["भारत 2-0 से आगे", "1-1", "श्रीलंका 2-0 से आगे"] },
+              answer: 1
+            },
+            {
+              q: { en: "Who captains Sri Lanka?", hi: "श्रीलंका के कप्तान कौन हैं?" },
+              options: { en: ["Pavan Rathnayake", "Asitha Fernando", "Kusal Mendis"], hi: ["पवन रत्नायके", "असिता फ़र्नांडो", "कुसल मेंडिस"] },
+              answer: 2
+            }
+          ]
         }
   ],
 
