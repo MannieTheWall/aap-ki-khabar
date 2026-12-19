@@ -1840,6 +1840,476 @@ window.AKK_DATA = {
               answer: 2
             }
           ]
+        },
+        {
+          "id": "2026-12-20-a",
+          "unlock": "2026-12-20",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Parliament's winter session opens tomorrow; all-party meeting today",
+            "hi": "संसद का शीतकालीन सत्र कल से; आज सर्वदलीय बैठक"
+          },
+          "body": {
+            "en": "Parliament's winter session begins tomorrow, Monday 21 December, and runs until 30 December. Both Houses are expected to sit on seven days.\n\nAhead of the session, Parliamentary Affairs Minister Kiren Rijiju has called a meeting of all parties today to talk about the work plan and seek their cooperation.\n\nThe government plans to bring a bill on how public sector banks are run, changes to the GST laws, a bill on anti-doping rules in sport, and its first request for extra spending in this financial year.\n\nOpposition parties say the session is too short. Leaders of the TMC and the CPI(M) argue that Parliament is getting less and less time for debate. Rijiju has said the Christmas holiday was kept in mind when the dates were fixed.\n\nCongress leaders Mallikarjun Kharge and Rahul Gandhi have written to Prime Minister Narendra Modi asking for a debate on the rights of Adivasi communities and on the special revision of voter lists.",
+            "hi": "संसद का शीतकालीन सत्र कल, सोमवार 21 दिसंबर से शुरू होकर 30 दिसंबर तक चलेगा। दोनों सदनों की सात दिन बैठक होने की उम्मीद है।\n\nसत्र से पहले संसदीय कार्य मंत्री किरेन रिजिजू ने आज सभी दलों की बैठक बुलाई है, ताकि कामकाज की योजना पर बात हो और सबका सहयोग मिले।\n\nसरकार सरकारी बैंकों के कामकाज से जुड़ा एक विधेयक, जीएसटी क़ानूनों में बदलाव, खेलों में डोपिंग रोकने के नियमों का विधेयक, और इस वित्त वर्ष के लिए अतिरिक्त ख़र्च की पहली माँग लाने की तैयारी में है।\n\nविपक्षी दलों का कहना है कि सत्र बहुत छोटा है। टीएमसी और सीपीआई(एम) के नेताओं का तर्क है कि संसद को बहस के लिए लगातार कम समय मिल रहा है। रिजिजू ने कहा है कि तारीख़ें तय करते समय क्रिसमस की छुट्टी का ध्यान रखा गया।\n\nकांग्रेस नेता मल्लिकार्जुन खड़गे और राहुल गांधी ने प्रधानमंत्री नरेंद्र मोदी को पत्र लिखकर आदिवासी समुदायों के अधिकारों और मतदाता सूचियों के विशेष पुनरीक्षण पर बहस की माँग की है।"
+          },
+          "points": {
+            "en": [
+              "Winter session runs 21–30 December, with seven sittings",
+              "Kiren Rijiju has called an all-party meeting today",
+              "Bills planned on bank governance, GST and anti-doping",
+              "Opposition says the session is too short and wants debate on Adivasi rights and voter lists"
+            ],
+            "hi": [
+              "शीतकालीन सत्र 21 से 30 दिसंबर तक, सात बैठकें",
+              "किरेन रिजिजू ने आज सर्वदलीय बैठक बुलाई",
+              "बैंकों के कामकाज, जीएसटी और डोपिंग पर विधेयक लाने की तैयारी",
+              "विपक्ष सत्र को छोटा बता रहा है, आदिवासी अधिकारों और मतदाता सूचियों पर बहस चाहता है"
+            ]
+          },
+          "source": {
+            "name": "Education Post",
+            "url": "https://educationpost.in/news/national/parliament-winter-session-2026-six-bills-agenda"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "On which date does the winter session end?",
+                "hi": "शीतकालीन सत्र किस तारीख़ को ख़त्म होगा?"
+              },
+              "options": {
+                "en": [
+                  "25 December",
+                  "5 January",
+                  "30 December"
+                ],
+                "hi": [
+                  "25 दिसंबर",
+                  "5 जनवरी",
+                  "30 दिसंबर"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Who called today's all-party meeting?",
+                "hi": "आज की सर्वदलीय बैठक किसने बुलाई है?"
+              },
+              "options": {
+                "en": [
+                  "Kiren Rijiju",
+                  "Mallikarjun Kharge",
+                  "Rahul Gandhi"
+                ],
+                "hi": [
+                  "किरेन रिजिजू",
+                  "मल्लिकार्जुन खड़गे",
+                  "राहुल गांधी"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What complaint do opposition parties make about the session?",
+                "hi": "विपक्षी दलों को सत्र से क्या शिकायत है?"
+              },
+              "options": {
+                "en": [
+                  "It is being held outside Delhi",
+                  "It is too short",
+                  "It starts too late in the day"
+                ],
+                "hi": [
+                  "यह दिल्ली के बाहर हो रहा है",
+                  "यह बहुत छोटा है",
+                  "यह दिन में बहुत देर से शुरू होता है"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-b",
+          "unlock": "2026-12-20",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "☀️",
+          "title": {
+            "en": "Rooftop solar scheme reaches 1 crore homes; new applications paused",
+            "hi": "छत पर सोलर योजना एक करोड़ घरों तक पहुँची; नए आवेदन रुके"
+          },
+          "body": {
+            "en": "The government has stopped taking new applications for the PM Surya Ghar Muft Bijli Yojana, the scheme that helps families put solar panels on their roofs. Active applications have reached the scheme's target of one crore households.\n\nThe scheme began in February 2024. The central government gives money to families who fit rooftop solar, so they can make their own electricity. The aim is to cover one crore homes by 31 March 2027.\n\nOf these, about 28 lakh homes come through state-run arrangements meant for poorer families. The other 72 lakh applied directly on the national portal.\n\nApplications that are stuck will now be cleared out. For families not taking a bank loan through the scheme's portal, an application can be removed if no vendor is chosen within 15 days, or if the panels are not fitted within 45 days after that. The next clear-outs are on 20 and 30 December.\n\nFamilies who are removed can apply again when slots open, but only as new applicants. Updates will be put on pmsuryaghar.gov.in.\n\nEveryone already in the scheme must upload installation details by 31 March 2027 to get the subsidy.",
+            "hi": "सरकार ने पीएम सूर्य घर मुफ़्त बिजली योजना के लिए नए आवेदन लेना बंद कर दिया है। इस योजना में परिवारों को घर की छत पर सोलर पैनल लगाने में मदद मिलती है। चालू आवेदन एक करोड़ घरों के लक्ष्य तक पहुँच गए हैं।\n\nयह योजना फ़रवरी 2024 में शुरू हुई थी। छत पर सोलर लगाने वाले परिवारों को केंद्र सरकार पैसे की मदद देती है, ताकि वे अपनी बिजली ख़ुद बना सकें। लक्ष्य 31 मार्च 2027 तक एक करोड़ घरों तक पहुँचना है।\n\nइनमें से लगभग 28 लाख घर राज्यों की उन व्यवस्थाओं से जुड़े हैं जो ग़रीब परिवारों के लिए हैं। बाक़ी 72 लाख ने सीधे राष्ट्रीय पोर्टल पर आवेदन किया है।\n\nअब अटके हुए आवेदन हटाए जाएँगे। जो परिवार योजना के पोर्टल से बैंक लोन नहीं ले रहे, उनका आवेदन हट सकता है अगर 15 दिन में वेंडर नहीं चुना गया, या उसके बाद 45 दिन में पैनल नहीं लगे। अगली बार आवेदन 20 और 30 दिसंबर को हटाए जाएँगे।\n\nजिनका आवेदन हट जाएगा, वे जगह खुलने पर फिर आवेदन कर सकेंगे, लेकिन नए आवेदक के रूप में। जानकारी pmsuryaghar.gov.in पर मिलेगी।\n\nयोजना में पहले से शामिल सभी लोगों को सब्सिडी पाने के लिए 31 मार्च 2027 तक सोलर लगने की जानकारी पोर्टल पर डालनी होगी।"
+          },
+          "points": {
+            "en": [
+              "Applications have reached the target of 1 crore homes",
+              "Scheme started in February 2024; deadline 31 March 2027",
+              "Stuck applications can be removed after 15 or 45 days",
+              "Removed families can reapply later as new applicants"
+            ],
+            "hi": [
+              "आवेदन एक करोड़ घरों के लक्ष्य तक पहुँचे",
+              "योजना फ़रवरी 2024 में शुरू; आख़िरी तारीख़ 31 मार्च 2027",
+              "अटके आवेदन 15 या 45 दिन बाद हटाए जा सकते हैं",
+              "हटाए गए परिवार बाद में नए आवेदक के रूप में फिर आवेदन कर सकते हैं"
+            ]
+          },
+          "source": {
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in/latest/economy/story/pm-surya-ghar-muft-bijli-yojana-new-applications-paused-as-scheme-hits-1-crore-household-target-574540-2026-12-19"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "What is the scheme's target number of homes?",
+                "hi": "योजना का लक्ष्य कितने घरों का है?"
+              },
+              "options": {
+                "en": [
+                  "10 lakh",
+                  "1 crore",
+                  "50 lakh"
+                ],
+                "hi": [
+                  "10 लाख",
+                  "एक करोड़",
+                  "50 लाख"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Within how many days must a vendor be chosen?",
+                "hi": "वेंडर कितने दिन के अंदर चुनना ज़रूरी है?"
+              },
+              "options": {
+                "en": [
+                  "15 days",
+                  "30 days",
+                  "60 days"
+                ],
+                "hi": [
+                  "15 दिन",
+                  "30 दिन",
+                  "60 दिन"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "By when must installation details be uploaded?",
+                "hi": "सोलर लगने की जानकारी कब तक पोर्टल पर डालनी है?"
+              },
+              "options": {
+                "en": [
+                  "31 December 2026",
+                  "30 June 2027",
+                  "31 March 2027"
+                ],
+                "hi": [
+                  "31 दिसंबर 2026",
+                  "30 जून 2027",
+                  "31 मार्च 2027"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-c",
+          "unlock": "2026-12-20",
+          "category": {
+            "en": "Ambala",
+            "hi": "अंबाला"
+          },
+          "icon": "🏅",
+          "title": {
+            "en": "Khel Mahakumbh in Ambala Cantt from tomorrow",
+            "hi": "अंबाला छावनी में कल से खेल महाकुंभ"
+          },
+          "body": {
+            "en": "Young athletes will gather in Ambala from tomorrow for the Khel Mahakumbh, a sports meet run by the Sports Department for the Ambala zone. It will last four days, from 21 to 24 December.\n\nThree sports are on the list this time: gymnastics, football and swimming. The gymnastics and football events will be held at the War Heroes Memorial Stadium in Ambala Cantt.\n\nDeputy Commissioner Sachin Gupta held a meeting with officials on Friday to check the preparations. He told them to arrange places to stay, food, clean drinking water, toilets, cleanliness and security for all the players.\n\nHe also asked for ambulances to be kept ready, and for enough buses to carry the players to and from the grounds, so that nobody is left waiting.\n\nDistrict Sports Officer Ram Swaroop gave the meeting details of where each event will take place.\n\nMeets like this give young players from the area a chance to compete and be noticed, close to home.",
+            "hi": "कल से अंबाला में खेल महाकुंभ के लिए युवा खिलाड़ी जुटेंगे। अंबाला ज़ोन के लिए यह खेल प्रतियोगिता खेल विभाग करवा रहा है। यह चार दिन, 21 से 24 दिसंबर तक चलेगी।\n\nइस बार तीन खेल होंगे: जिमनास्टिक, फ़ुटबॉल और तैराकी। जिमनास्टिक और फ़ुटबॉल के मुक़ाबले अंबाला छावनी के वॉर हीरोज़ मेमोरियल स्टेडियम में होंगे।\n\nउपायुक्त सचिन गुप्ता ने शुक्रवार को अधिकारियों के साथ बैठक कर तैयारियों का जायज़ा लिया। उन्होंने सभी खिलाड़ियों के लिए रहने, खाने, साफ़ पीने के पानी, शौचालय, सफ़ाई और सुरक्षा का इंतज़ाम करने को कहा।\n\nउन्होंने एंबुलेंस तैयार रखने और खिलाड़ियों को मैदान तक लाने-ले जाने के लिए पर्याप्त बसों का इंतज़ाम करने के भी निर्देश दिए, ताकि किसी को इंतज़ार न करना पड़े।\n\nज़िला खेल अधिकारी राम स्वरूप ने बैठक में बताया कि कौन सा मुक़ाबला कहाँ होगा।\n\nऐसी प्रतियोगिताओं से इलाक़े के युवा खिलाड़ियों को घर के पास ही मुक़ाबला करने और आगे आने का मौक़ा मिलता है।"
+          },
+          "points": {
+            "en": [
+              "Khel Mahakumbh runs 21–24 December",
+              "Sports: gymnastics, football and swimming",
+              "Gymnastics and football at War Heroes Memorial Stadium, Ambala Cantt",
+              "DC Sachin Gupta ordered food, lodging, ambulances and buses for players"
+            ],
+            "hi": [
+              "खेल महाकुंभ 21 से 24 दिसंबर तक",
+              "खेल: जिमनास्टिक, फ़ुटबॉल और तैराकी",
+              "जिमनास्टिक और फ़ुटबॉल वॉर हीरोज़ मेमोरियल स्टेडियम, अंबाला छावनी में",
+              "उपायुक्त सचिन गुप्ता ने खिलाड़ियों के लिए खाना, रहना, एंबुलेंस और बसों के निर्देश दिए"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/athletes-will-gather-for-the-khel-mahakumbh-starting-on-the-21st-ambala-news-c-36-1-amb1002-174284-2026-12-19"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Which sports are in this Khel Mahakumbh?",
+                "hi": "इस खेल महाकुंभ में कौन से खेल हैं?"
+              },
+              "options": {
+                "en": [
+                  "Wrestling, boxing and kabaddi",
+                  "Gymnastics, football and swimming",
+                  "Hockey, athletics and cricket"
+                ],
+                "hi": [
+                  "कुश्ती, मुक्केबाज़ी और कबड्डी",
+                  "जिमनास्टिक, फ़ुटबॉल और तैराकी",
+                  "हॉकी, एथलेटिक्स और क्रिकेट"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Where will the gymnastics and football be held?",
+                "hi": "जिमनास्टिक और फ़ुटबॉल के मुक़ाबले कहाँ होंगे?"
+              },
+              "options": {
+                "en": [
+                  "War Heroes Memorial Stadium, Ambala Cantt",
+                  "A college ground in Ambala City",
+                  "A stadium in Kurukshetra"
+                ],
+                "hi": [
+                  "वॉर हीरोज़ मेमोरियल स्टेडियम, अंबाला छावनी",
+                  "अंबाला शहर के एक कॉलेज का मैदान",
+                  "कुरुक्षेत्र का एक स्टेडियम"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "How many days will the meet last?",
+                "hi": "यह प्रतियोगिता कितने दिन चलेगी?"
+              },
+              "options": {
+                "en": [
+                  "Two",
+                  "Seven",
+                  "Four"
+                ],
+                "hi": [
+                  "दो",
+                  "सात",
+                  "चार"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-d",
+          "unlock": "2026-12-20",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Gill and Kohli hundreds win India the ODI series against Sri Lanka",
+            "hi": "गिल और कोहली के शतक, भारत ने श्रीलंका से वनडे सीरीज़ जीती"
+          },
+          "body": {
+            "en": "India beat Sri Lanka by nine wickets in the third and final one-day match in Ahmedabad on Saturday, and won the series 2-1. India had lost the first match, so it was a strong comeback.\n\nSri Lanka batted first and made 311 for 5. Their captain Kusal Mendis scored 108, Dasun Shanaka made 79 not out and Pathum Nissanka 63. Jasprit Bumrah took two wickets.\n\nIndia reached the target with 16 balls to spare and lost only one wicket. Captain Shubman Gill hit 172 not out from 157 balls, with 22 fours and three sixes. Virat Kohli made 107 not out. Together they added 273 runs without being parted.\n\nGill became the first batter to score three innings of 150 or more in one calendar year. It was Kohli's 57th one-day hundred and his 88th in international cricket.\n\nRohit Sharma made 25 and finished the series with 320 runs. Nearly 96,000 people watched at the Narendra Modi Stadium.",
+            "hi": "शनिवार को अहमदाबाद में तीसरे और आख़िरी वनडे में भारत ने श्रीलंका को नौ विकेट से हराकर सीरीज़ 2-1 से जीत ली। भारत पहला मैच हार गया था, इसलिए यह शानदार वापसी रही।\n\nश्रीलंका ने पहले बल्लेबाज़ी करते हुए 5 विकेट पर 311 रन बनाए। कप्तान कुसल मेंडिस ने 108, दसुन शनाका ने नाबाद 79 और पथुम निसांका ने 63 रन बनाए। जसप्रीत बुमराह को दो विकेट मिले।\n\nभारत ने सिर्फ़ एक विकेट खोकर 16 गेंद बाक़ी रहते लक्ष्य हासिल कर लिया। कप्तान शुभमन गिल ने 157 गेंदों में 22 चौकों और तीन छक्कों के साथ नाबाद 172 रन बनाए। विराट कोहली 107 रन बनाकर नाबाद रहे। दोनों ने बिना आउट हुए 273 रन जोड़े।\n\nगिल एक कैलेंडर वर्ष में तीन बार 150 या उससे ज़्यादा रन बनाने वाले पहले बल्लेबाज़ बन गए। यह कोहली का 57वाँ वनडे शतक और अंतरराष्ट्रीय क्रिकेट में 88वाँ शतक था।\n\nरोहित शर्मा ने 25 रन बनाए और सीरीज़ में कुल 320 रन बनाए। नरेंद्र मोदी स्टेडियम में लगभग 96,000 लोगों ने मैच देखा।"
+          },
+          "points": {
+            "en": [
+              "India won by nine wickets and took the series 2-1",
+              "Shubman Gill 172 not out, Virat Kohli 107 not out",
+              "Sri Lanka made 311 for 5; Kusal Mendis scored 108",
+              "Kohli's 57th one-day hundred"
+            ],
+            "hi": [
+              "भारत नौ विकेट से जीता, सीरीज़ 2-1 से अपने नाम की",
+              "शुभमन गिल नाबाद 172, विराट कोहली नाबाद 107",
+              "श्रीलंका ने 5 विकेट पर 311 रन बनाए; कुसल मेंडिस के 108",
+              "कोहली का 57वाँ वनडे शतक"
+            ]
+          },
+          "source": {
+            "name": "Nation Press",
+            "url": "https://www.nationpress.com/sports/gill-kohli-tons-seal-indias-2-1-win-over-sl"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "By how many wickets did India win?",
+                "hi": "भारत कितने विकेट से जीता?"
+              },
+              "options": {
+                "en": [
+                  "Three",
+                  "Nine",
+                  "Six"
+                ],
+                "hi": [
+                  "तीन",
+                  "नौ",
+                  "छह"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How many runs did Shubman Gill score?",
+                "hi": "शुभमन गिल ने कितने रन बनाए?"
+              },
+              "options": {
+                "en": [
+                  "107 not out",
+                  "179",
+                  "172 not out"
+                ],
+                "hi": [
+                  "नाबाद 107",
+                  "179",
+                  "नाबाद 172"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "What was the final series score?",
+                "hi": "सीरीज़ का अंतिम नतीजा क्या रहा?"
+              },
+              "options": {
+                "en": [
+                  "India won 2-1",
+                  "India won 3-0",
+                  "Sri Lanka won 2-1"
+                ],
+                "hi": [
+                  "भारत 2-1 से जीता",
+                  "भारत 3-0 से जीता",
+                  "श्रीलंका 2-1 से जीता"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-20-e",
+          "unlock": "2026-12-20",
+          "category": {
+            "en": "Health & culture",
+            "hi": "स्वास्थ्य और संस्कृति"
+          },
+          "icon": "🧘",
+          "title": {
+            "en": "World Meditation Day tomorrow: a few quiet minutes for the mind",
+            "hi": "कल विश्व ध्यान दिवस: मन के लिए कुछ शांत पल"
+          },
+          "body": {
+            "en": "Tomorrow, 21 December, is World Meditation Day. The United Nations General Assembly named this day in 2024, and the first one was marked that same year, so this will be the third.\n\nThe date falls on the winter solstice, the shortest day of the year in the northern half of the world.\n\nThis year's theme is \"Dhyana: an inner journey towards global well-being\".\n\nMeditation has deep roots in India, in yoga and in many spiritual traditions. The Ministry of AYUSH promotes it through research and wellness programmes, including Y-Break, a short yoga and breathing routine that people can do during a work break.\n\nMany yoga and spiritual groups hold special sessions on the day, often in parks and halls, and families are welcome.\n\nYou do not need anything to try it. Sit comfortably, close your eyes and breathe slowly for a few minutes, paying attention to each breath. If your mind wanders, gently bring it back. Many people find that a few quiet minutes each day help them feel calmer and think more clearly.",
+            "hi": "कल, 21 दिसंबर को विश्व ध्यान दिवस है। संयुक्त राष्ट्र महासभा ने 2024 में यह दिन घोषित किया था और उसी साल पहली बार मनाया गया, इसलिए यह तीसरा विश्व ध्यान दिवस होगा।\n\nयह तारीख़ शीत अयनांत (विंटर सॉल्स्टिस) के दिन पड़ती है, जो धरती के उत्तरी हिस्से में साल का सबसे छोटा दिन होता है।\n\nइस साल का विषय है \"ध्यान: वैश्विक कल्याण की ओर एक आंतरिक यात्रा\"।\n\nध्यान की जड़ें भारत में योग और कई आध्यात्मिक परंपराओं में गहरी हैं। आयुष मंत्रालय शोध और स्वास्थ्य कार्यक्रमों के ज़रिए इसे बढ़ावा देता है, जैसे वाई-ब्रेक, जो योग और साँस का छोटा अभ्यास है और काम के बीच ब्रेक में किया जा सकता है।\n\nइस दिन कई योग और आध्यात्मिक संस्थाएँ पार्कों और सभागारों में ख़ास सत्र रखती हैं, जिनमें परिवार भी आ सकते हैं।\n\nध्यान के लिए कुछ भी नहीं चाहिए। आराम से बैठिए, आँखें बंद कीजिए और कुछ मिनट धीरे-धीरे साँस लीजिए, हर साँस पर ध्यान देते हुए। मन भटके तो धीरे से उसे वापस ले आइए। बहुत से लोगों को लगता है कि रोज़ कुछ शांत मिनट उन्हें ज़्यादा सुकून देते हैं और सोच साफ़ रखते हैं।"
+          },
+          "points": {
+            "en": [
+              "World Meditation Day is on 21 December",
+              "The UN General Assembly named the day in 2024",
+              "2026 theme: \"Dhyana: an inner journey towards global well-being\"",
+              "The Ministry of AYUSH promotes meditation, including through Y-Break"
+            ],
+            "hi": [
+              "विश्व ध्यान दिवस 21 दिसंबर को",
+              "संयुक्त राष्ट्र महासभा ने 2024 में यह दिन घोषित किया",
+              "2026 का विषय: \"ध्यान: वैश्विक कल्याण की ओर एक आंतरिक यात्रा\"",
+              "आयुष मंत्रालय वाई-ब्रेक जैसे कार्यक्रमों से ध्यान को बढ़ावा देता है"
+            ]
+          },
+          "source": {
+            "name": "Vajiram & Ravi",
+            "url": "https://vajiramandravi.com/current-affairs/world-meditation-day-2026/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "On which date is World Meditation Day?",
+                "hi": "विश्व ध्यान दिवस किस तारीख़ को है?"
+              },
+              "options": {
+                "en": [
+                  "21 June",
+                  "21 December",
+                  "2 October"
+                ],
+                "hi": [
+                  "21 जून",
+                  "21 दिसंबर",
+                  "2 अक्टूबर"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Who named World Meditation Day?",
+                "hi": "विश्व ध्यान दिवस किसने घोषित किया?"
+              },
+              "options": {
+                "en": [
+                  "The UN General Assembly",
+                  "The World Health Organization",
+                  "India's Parliament"
+                ],
+                "hi": [
+                  "संयुक्त राष्ट्र महासभा",
+                  "विश्व स्वास्थ्य संगठन",
+                  "भारत की संसद"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which ministry promotes meditation through Y-Break?",
+                "hi": "कौन सा मंत्रालय वाई-ब्रेक के ज़रिए ध्यान को बढ़ावा देता है?"
+              },
+              "options": {
+                "en": [
+                  "Ministry of Sports",
+                  "Ministry of Culture",
+                  "Ministry of AYUSH"
+                ],
+                "hi": [
+                  "खेल मंत्रालय",
+                  "संस्कृति मंत्रालय",
+                  "आयुष मंत्रालय"
+                ]
+              },
+              "answer": 2
+            }
+          ]
         }
   ],
 
