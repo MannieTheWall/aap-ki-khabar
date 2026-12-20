@@ -2310,6 +2310,476 @@ window.AKK_DATA = {
               "answer": 2
             }
           ]
+        },
+        {
+          "id": "2026-12-21-a",
+          "unlock": "2026-12-21",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Parliament's winter session begins today; government and opposition set out their plans",
+            "hi": "संसद का शीतकालीन सत्र आज से; सरकार और विपक्ष ने रखीं अपनी बातें"
+          },
+          "body": {
+            "en": "Parliament's winter session begins today and runs until 30 December, with seven sittings.\n\nAt an all-party meeting on Sunday, chaired by Defence Minister Rajnath Singh, the government asked all parties to help Parliament run smoothly. Parliamentary Affairs Minister Kiren Rijiju said every party has its own issues, but they should let Parliament function.\n\nThe government plans to bring three GST amendment bills, an anti-doping bill, a bill on how public sector banks are run, and its first request for extra spending this year.\n\nOpposition parties raised the special revision of voter lists, the rights of tribal communities, the banking bill and the short length of the session. The Congress also wants to discuss rising prices, the India–US trade deal and the deaths in the West Bengal coal mine blast.\n\nSeparately, the BJP ended its two-day National Executive meeting in Delhi. Its resolutions praised Prime Minister Narendra Modi's leadership, the new trade deals and the women's reservation law, and criticised the Congress. Home Minister Amit Shah called the opposition incompetent.",
+            "hi": "संसद का शीतकालीन सत्र आज शुरू हो रहा है और 30 दिसंबर तक चलेगा। इसमें सात बैठकें होंगी।\n\nरविवार को रक्षा मंत्री राजनाथ सिंह की अध्यक्षता में सर्वदलीय बैठक हुई, जिसमें सरकार ने सभी दलों से संसद को सुचारु रूप से चलाने में मदद माँगी। संसदीय कार्य मंत्री किरेन रिजिजू ने कहा कि हर दल के अपने मुद्दे हैं, लेकिन उन्हें संसद चलने देनी चाहिए।\n\nसरकार जीएसटी में बदलाव के तीन विधेयक, डोपिंग रोकने से जुड़ा एक विधेयक, सरकारी बैंकों के कामकाज पर एक विधेयक, और इस साल अतिरिक्त ख़र्च की पहली माँग लाने की तैयारी में है।\n\nविपक्षी दलों ने मतदाता सूचियों के विशेष पुनरीक्षण, आदिवासी समुदायों के अधिकारों, बैंकिंग विधेयक और सत्र की छोटी अवधि के मुद्दे उठाए। कांग्रेस बढ़ती महँगाई, भारत-अमेरिका व्यापार समझौते और पश्चिम बंगाल की कोयला खदान में हुए धमाके में मौतों पर भी चर्चा चाहती है।\n\nउधर, भाजपा की दो दिन की राष्ट्रीय कार्यकारिणी बैठक दिल्ली में ख़त्म हुई। इसके प्रस्तावों में प्रधानमंत्री नरेंद्र मोदी के नेतृत्व, नए व्यापार समझौतों और महिला आरक्षण क़ानून की तारीफ़ की गई और कांग्रेस की आलोचना की गई। गृह मंत्री अमित शाह ने विपक्ष को अक्षम बताया।"
+          },
+          "points": {
+            "en": [
+              "Winter session runs 21–30 December, with seven sittings",
+              "Government asked all parties to let Parliament work",
+              "Opposition wants debate on voter-list revision, tribal rights and the banking bill",
+              "BJP National Executive praised PM Modi and criticised the Congress"
+            ],
+            "hi": [
+              "शीतकालीन सत्र 21 से 30 दिसंबर तक, सात बैठकें",
+              "सरकार ने सभी दलों से संसद चलने देने की अपील की",
+              "विपक्ष मतदाता सूची पुनरीक्षण, आदिवासी अधिकारों और बैंकिंग विधेयक पर बहस चाहता है",
+              "भाजपा राष्ट्रीय कार्यकारिणी ने प्रधानमंत्री मोदी की तारीफ़ की और कांग्रेस की आलोचना की"
+            ]
+          },
+          "source": {
+            "name": "Outlook",
+            "url": "https://www.outlookindia.com/national/all-party-meet-today-ahead-of-winter-session-opposition-flags-short-duration"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Who chaired Sunday's all-party meeting?",
+                "hi": "रविवार की सर्वदलीय बैठक की अध्यक्षता किसने की?"
+              },
+              "options": {
+                "en": [
+                  "Amit Shah",
+                  "Rajnath Singh",
+                  "Mallikarjun Kharge"
+                ],
+                "hi": [
+                  "अमित शाह",
+                  "राजनाथ सिंह",
+                  "मल्लिकार्जुन खड़गे"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How many sittings will the winter session have?",
+                "hi": "शीतकालीन सत्र में कितनी बैठकें होंगी?"
+              },
+              "options": {
+                "en": [
+                  "Seven",
+                  "Ten",
+                  "Fifteen"
+                ],
+                "hi": [
+                  "सात",
+                  "दस",
+                  "पंद्रह"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which party held its National Executive meeting in Delhi?",
+                "hi": "किस दल की राष्ट्रीय कार्यकारिणी बैठक दिल्ली में हुई?"
+              },
+              "options": {
+                "en": [
+                  "Congress",
+                  "Samajwadi Party",
+                  "BJP"
+                ],
+                "hi": [
+                  "कांग्रेस",
+                  "समाजवादी पार्टी",
+                  "भाजपा"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-b",
+          "unlock": "2026-12-21",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "🏦",
+          "title": {
+            "en": "Bill would let foreign investors own up to 49% of government banks",
+            "hi": "विधेयक से सरकारी बैंकों में 49% तक विदेशी निवेश की छूट मिलेगी"
+          },
+          "body": {
+            "en": "The government plans to bring a new bill in the winter session that would change the rules for public sector banks, such as the State Bank of India.\n\nThe Banking Corporate Governance Reforms Bill, 2026 would raise the limit on foreign investment in these banks from 20% to 49%. The government says it will still own and control the banks.\n\nThe government says the change will help the banks raise money from around the world and bring their rules in line with good practice in other countries. The bill would also change how bank boards work. Every board would need at least one woman independent director, and the banks would look for directors with skills in technology, risk and green finance.\n\nThe bill would amend three older laws, including the State Bank of India Act of 1955.\n\nThe Congress has said it will oppose the bill strongly. Its leader Jairam Ramesh called it a first step towards selling off the banks, and linked it to the trade deal with the US, which he called one-sided.",
+            "hi": "सरकार शीतकालीन सत्र में एक नया विधेयक लाने की तैयारी में है, जिससे भारतीय स्टेट बैंक जैसे सरकारी बैंकों के नियम बदलेंगे।\n\nबैंकिंग कॉरपोरेट गवर्नेंस सुधार विधेयक, 2026 के तहत इन बैंकों में विदेशी निवेश की सीमा 20% से बढ़ाकर 49% की जाएगी। सरकार का कहना है कि बैंकों का मालिकाना हक़ और नियंत्रण उसी के पास रहेगा।\n\nसरकार के मुताबिक़ इससे बैंक दुनिया भर से पैसा जुटा सकेंगे और उनके नियम दूसरे देशों के अच्छे तौर-तरीक़ों के बराबर होंगे। विधेयक से बैंकों के बोर्ड के कामकाज में भी बदलाव होगा। हर बोर्ड में कम से कम एक महिला स्वतंत्र निदेशक ज़रूरी होगी, और तकनीक, जोखिम और हरित वित्त की जानकारी रखने वाले निदेशक लाए जाएँगे।\n\nयह विधेयक तीन पुराने क़ानूनों में बदलाव करेगा, जिनमें 1955 का भारतीय स्टेट बैंक अधिनियम भी शामिल है।\n\nकांग्रेस ने कहा है कि वह इस विधेयक का पूरी ताक़त से विरोध करेगी। पार्टी नेता जयराम रमेश ने इसे बैंकों को बेचने की दिशा में पहला क़दम बताया और इसे अमेरिका के साथ हुए व्यापार समझौते से जोड़ा, जिसे उन्होंने एकतरफ़ा कहा।"
+          },
+          "points": {
+            "en": [
+              "Foreign investment limit in public sector banks to rise from 20% to 49%",
+              "Government says it will keep ownership and control of the banks",
+              "Every bank board must have at least one woman independent director",
+              "Congress says it will oppose the bill, calling it a step towards privatisation"
+            ],
+            "hi": [
+              "सरकारी बैंकों में विदेशी निवेश की सीमा 20% से बढ़कर 49% होगी",
+              "सरकार का कहना है कि बैंकों का मालिकाना हक़ और नियंत्रण उसी के पास रहेगा",
+              "हर बैंक बोर्ड में कम से कम एक महिला स्वतंत्र निदेशक ज़रूरी",
+              "कांग्रेस ने विरोध का एलान किया, इसे निजीकरण की ओर क़दम बताया"
+            ]
+          },
+          "source": {
+            "name": "ETV Bharat",
+            "url": "https://www.etvbharat.com/en/business/govt-to-introduce-bill-to-align-psu-banks-governance-with-modern-global-standards-enn26121708356"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "What would the new limit on foreign investment in government banks be?",
+                "hi": "सरकारी बैंकों में विदेशी निवेश की नई सीमा कितनी होगी?"
+              },
+              "options": {
+                "en": [
+                  "26%",
+                  "49%",
+                  "74%"
+                ],
+                "hi": [
+                  "26%",
+                  "49%",
+                  "74%"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "What is the limit on foreign investment in these banks now?",
+                "hi": "अभी इन बैंकों में विदेशी निवेश की सीमा कितनी है?"
+              },
+              "options": {
+                "en": [
+                  "10%",
+                  "35%",
+                  "20%"
+                ],
+                "hi": [
+                  "10%",
+                  "35%",
+                  "20%"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which party said it will oppose the bill strongly?",
+                "hi": "किस दल ने कहा कि वह विधेयक का पूरी ताक़त से विरोध करेगा?"
+              },
+              "options": {
+                "en": [
+                  "Congress",
+                  "BJP",
+                  "Shiv Sena"
+                ],
+                "hi": [
+                  "कांग्रेस",
+                  "भाजपा",
+                  "शिवसेना"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-c",
+          "unlock": "2026-12-21",
+          "category": {
+            "en": "Ambala",
+            "hi": "अंबाला"
+          },
+          "icon": "🏥",
+          "title": {
+            "en": "Ultrasound tests stop for a day at Ambala City civil hospital",
+            "hi": "अंबाला शहर के नागरिक अस्पताल में एक दिन ठप रही अल्ट्रासाउंड सेवा"
+          },
+          "body": {
+            "en": "Patients who came for ultrasound tests at the civil hospital in Ambala City on Saturday had to go home without them.\n\nMany had booked their tests in advance. Older people, women and patients in pain from faraway villages waited outside the ultrasound room for hours, but no doctor came. A pregnant woman was among those waiting.\n\nPatients were told that the hospital's only radiologist, the doctor who does the scans, had been sent on duty to the hospital in Narayangarh. The doctor who was meant to stand in for him also did not come.\n\nPatients said they were given no clear information while they waited. Many worried that they would now have to pay for a scan at a private centre, on top of the money they had already spent on travel.\n\nChief Medical Officer Dr Renu Berry said another doctor had been arranged for ultrasound work for one day, and that Saturday's problem would be kept in mind in future.",
+            "hi": "शनिवार को अंबाला शहर के नागरिक अस्पताल में अल्ट्रासाउंड कराने आए मरीज़ों को बिना जाँच के ही घर लौटना पड़ा।\n\nकई मरीज़ों ने पहले से जाँच का समय ले रखा था। बुज़ुर्ग, महिलाएँ और दूर के गाँवों से आए दर्द से परेशान मरीज़ घंटों अल्ट्रासाउंड कक्ष के बाहर इंतज़ार करते रहे, लेकिन कोई डॉक्टर नहीं आया। इंतज़ार करने वालों में एक गर्भवती महिला भी थी।\n\nमरीज़ों को बताया गया कि अस्पताल के इकलौते रेडियोलॉजिस्ट, यानी जाँच करने वाले डॉक्टर, की ड्यूटी नारायणगढ़ के अस्पताल में लगा दी गई है। जिस डॉक्टर को उनकी जगह आना था, वे भी नहीं आए।\n\nमरीज़ों का कहना था कि इंतज़ार के दौरान उन्हें कोई साफ़ जानकारी नहीं दी गई। कई लोगों को चिंता थी कि अब उन्हें किसी निजी केंद्र पर पैसे देकर जाँच करानी पड़ेगी, जबकि आने-जाने का ख़र्च वे पहले ही कर चुके थे।\n\nमुख्य चिकित्सा अधिकारी डॉ. रेणु बेरी ने कहा कि एक दिन के लिए अल्ट्रासाउंड के काम के लिए दूसरे डॉक्टर की व्यवस्था की गई थी, और शनिवार की परेशानी का आगे ध्यान रखा जाएगा।"
+          },
+          "points": {
+            "en": [
+              "No ultrasound tests at the Ambala City civil hospital on Saturday",
+              "The only radiologist was on duty in Narayangarh; the stand-in did not come",
+              "Patients, including older people and a pregnant woman, waited for hours",
+              "The Chief Medical Officer says the problem will be kept in mind in future"
+            ],
+            "hi": [
+              "शनिवार को अंबाला शहर के नागरिक अस्पताल में अल्ट्रासाउंड नहीं हुए",
+              "इकलौते रेडियोलॉजिस्ट की ड्यूटी नारायणगढ़ में थी, उनकी जगह आने वाले डॉक्टर भी नहीं आए",
+              "बुज़ुर्गों और एक गर्भवती महिला समेत मरीज़ घंटों इंतज़ार करते रहे",
+              "मुख्य चिकित्सा अधिकारी ने कहा कि आगे इसका ध्यान रखा जाएगा"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/ultrasound-services-at-city-hospital-remained-suspended-patients-returned-disappointed-ambala-news-c-36-1-amb1002-174326-2026-12-20"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where had the hospital's only radiologist been sent on duty?",
+                "hi": "अस्पताल के इकलौते रेडियोलॉजिस्ट की ड्यूटी कहाँ लगाई गई थी?"
+              },
+              "options": {
+                "en": [
+                  "Narayangarh",
+                  "Panchkula",
+                  "Kurukshetra"
+                ],
+                "hi": [
+                  "नारायणगढ़",
+                  "पंचकूला",
+                  "कुरुक्षेत्र"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "On which day did the ultrasound service stop?",
+                "hi": "अल्ट्रासाउंड सेवा किस दिन ठप रही?"
+              },
+              "options": {
+                "en": [
+                  "Monday",
+                  "Saturday",
+                  "Wednesday"
+                ],
+                "hi": [
+                  "सोमवार",
+                  "शनिवार",
+                  "बुधवार"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "What were many patients worried about?",
+                "hi": "कई मरीज़ों को किस बात की चिंता थी?"
+              },
+              "options": {
+                "en": [
+                  "Losing their ration cards",
+                  "The hospital closing for good",
+                  "Paying for a scan at a private centre"
+                ],
+                "hi": [
+                  "राशन कार्ड छिन जाने की",
+                  "अस्पताल हमेशा के लिए बंद होने की",
+                  "निजी केंद्र पर पैसे देकर जाँच कराने की"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-d",
+          "unlock": "2026-12-21",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "India women beat South Africa by 130 runs to win ODI series",
+            "hi": "भारतीय महिला टीम ने दक्षिण अफ़्रीका को 130 रन से हराकर वनडे सीरीज़ जीती"
+          },
+          "body": {
+            "en": "India's women's cricket team has won the one-day series in South Africa with a match to spare. In the second ODI at Newlands in Cape Town, India won by 130 runs and took an unbeatable 2-0 lead in the three-match series.\n\nIndia batted first and made 366 for 5 in 50 overs, their highest ODI score against South Africa. Harmanpreet Kaur scored 98, just missing a century. Shafali Verma made 75 and Smriti Mandhana 66. Wicketkeeper Richa Ghosh hit an unbeaten 79 off only 47 balls.\n\nSouth Africa were bowled out for 236 in 46 overs. Nadine de Klerk was their top scorer with 56. For India, Sayali Satghare took 4 wickets for 43 runs.\n\nThe third and last ODI is in Bloemfontein on Tuesday. After that, the two teams move to Benoni for three T20 matches.",
+            "hi": "भारतीय महिला क्रिकेट टीम ने एक मैच बाक़ी रहते दक्षिण अफ़्रीका में वनडे सीरीज़ जीत ली है। केप टाउन के न्यूलैंड्स में दूसरे वनडे में भारत ने 130 रन से जीत दर्ज की और तीन मैचों की सीरीज़ में 2-0 की अजेय बढ़त ले ली।\n\nभारत ने पहले बल्लेबाज़ी करते हुए 50 ओवर में 5 विकेट पर 366 रन बनाए। यह दक्षिण अफ़्रीका के ख़िलाफ़ वनडे में भारत का सबसे बड़ा स्कोर है। हरमनप्रीत कौर ने 98 रन बनाए और शतक से बस चूक गईं। शेफाली वर्मा ने 75 और स्मृति मंधाना ने 66 रन बनाए। विकेटकीपर ऋचा घोष ने सिर्फ़ 47 गेंदों पर नाबाद 79 रन ठोके।\n\nदक्षिण अफ़्रीका की टीम 46 ओवर में 236 रन पर सिमट गई। उसकी ओर से नादिन डी क्लर्क ने सबसे ज़्यादा 56 रन बनाए। भारत के लिए सायली सतघरे ने 43 रन देकर 4 विकेट लिए।\n\nतीसरा और आख़िरी वनडे मंगलवार को ब्लूमफ़ोन्टेन में होगा। इसके बाद दोनों टीमें तीन टी20 मैचों के लिए बेनोनी जाएँगी।"
+          },
+          "points": {
+            "en": [
+              "India women won the second ODI in Cape Town by 130 runs",
+              "India's 366 for 5 is their best ODI score against South Africa",
+              "Harmanpreet Kaur made 98; Sayali Satghare took 4 wickets",
+              "Last ODI in Bloemfontein on Tuesday, then three T20s in Benoni"
+            ],
+            "hi": [
+              "भारतीय महिलाओं ने केप टाउन में दूसरा वनडे 130 रन से जीता",
+              "5 विकेट पर 366 रन दक्षिण अफ़्रीका के ख़िलाफ़ भारत का सबसे बड़ा वनडे स्कोर",
+              "हरमनप्रीत कौर के 98 रन; सायली सतघरे के 4 विकेट",
+              "आख़िरी वनडे मंगलवार को ब्लूमफ़ोन्टेन में, फिर बेनोनी में तीन टी20"
+            ]
+          },
+          "source": {
+            "name": "ETV Bharat",
+            "url": "https://www.etvbharat.com/en/sports/ind-w-vs-sa-w-2nd-odi-india-win-series-with-130-run-victory-in-second-match-in-cape-town-enn26122000508"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "By how many runs did India win the second ODI?",
+                "hi": "भारत ने दूसरा वनडे कितने रन से जीता?"
+              },
+              "options": {
+                "en": [
+                  "96 runs",
+                  "130 runs",
+                  "13 runs"
+                ],
+                "hi": [
+                  "96 रन",
+                  "130 रन",
+                  "13 रन"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How many runs did Harmanpreet Kaur score?",
+                "hi": "हरमनप्रीत कौर ने कितने रन बनाए?"
+              },
+              "options": {
+                "en": [
+                  "98",
+                  "79",
+                  "66"
+                ],
+                "hi": [
+                  "98",
+                  "79",
+                  "66"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Where will the third ODI be played?",
+                "hi": "तीसरा वनडे कहाँ खेला जाएगा?"
+              },
+              "options": {
+                "en": [
+                  "Cape Town",
+                  "Benoni",
+                  "Bloemfontein"
+                ],
+                "hi": [
+                  "केप टाउन",
+                  "बेनोनी",
+                  "ब्लूमफ़ोन्टेन"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-e",
+          "unlock": "2026-12-21",
+          "category": {
+            "en": "Science",
+            "hi": "विज्ञान"
+          },
+          "icon": "🔬",
+          "title": {
+            "en": "India's big science festival opens its labs to visitors in Pune",
+            "hi": "पुणे में बड़ा विज्ञान महोत्सव, आम लोगों के लिए खुलीं प्रयोगशालाएँ"
+          },
+          "body": {
+            "en": "The 12th India International Science Festival is under way in Pune. It began on 19 December and ends on Tuesday, 22 December. This is the first time Pune has hosted the festival.\n\nThe theme is \"India's Science, World's Future\". Events are being held in 17 working laboratories at five Pune institutions, including the National Chemical Laboratory and IISER Pune.\n\nThe festival is organised by the Department of Biotechnology together with Vijnana Bharati. Seven central ministries and departments and 16 national institutions are taking part.\n\nThere is plenty for ordinary visitors. A public exhibition shows India's work in space, defence and new technology, including Chandrayaan-3, Gaganyaan and the aircraft carrier INS Vikrant. Students can meet scientists, and children can join a \"science safari\" of hands-on activities.\n\nOne programme looks at the engineering of the Maratha forts. Nobel Prize winner Sir Tim Hunt is also giving a special lecture. The organisers expect about 60,000 visitors.",
+            "hi": "12वाँ भारत अंतरराष्ट्रीय विज्ञान महोत्सव पुणे में चल रहा है। यह 19 दिसंबर को शुरू हुआ और मंगलवार, 22 दिसंबर को ख़त्म होगा। पुणे पहली बार इस महोत्सव की मेज़बानी कर रहा है।\n\nइसका विषय है \"भारत का विज्ञान, विश्व का भविष्य\"। कार्यक्रम पुणे के पाँच संस्थानों की 17 चालू प्रयोगशालाओं में हो रहे हैं, जिनमें राष्ट्रीय रासायनिक प्रयोगशाला और आईआईएसईआर पुणे शामिल हैं।\n\nमहोत्सव का आयोजन जैव प्रौद्योगिकी विभाग और विज्ञान भारती मिलकर कर रहे हैं। इसमें केंद्र के सात मंत्रालय और विभाग तथा 16 राष्ट्रीय संस्थान हिस्सा ले रहे हैं।\n\nआम लोगों के लिए भी यहाँ बहुत कुछ है। एक सार्वजनिक प्रदर्शनी में अंतरिक्ष, रक्षा और नई तकनीक में भारत का काम दिखाया जा रहा है, जिसमें चंद्रयान-3, गगनयान और विमानवाहक पोत आईएनएस विक्रांत शामिल हैं। विद्यार्थी वैज्ञानिकों से मिल सकते हैं और बच्चे ख़ुद करके सीखने वाली \"साइंस सफ़ारी\" में हिस्सा ले सकते हैं।\n\nएक कार्यक्रम मराठा किलों की इंजीनियरिंग पर है। नोबेल पुरस्कार विजेता सर टिम हंट का विशेष व्याख्यान भी है। आयोजकों को लगभग 60,000 लोगों के आने की उम्मीद है।"
+          },
+          "points": {
+            "en": [
+              "12th India International Science Festival in Pune, 19–22 December",
+              "Theme: \"India's Science, World's Future\"",
+              "Public exhibition on Chandrayaan-3, Gaganyaan and INS Vikrant",
+              "About 60,000 visitors expected"
+            ],
+            "hi": [
+              "12वाँ भारत अंतरराष्ट्रीय विज्ञान महोत्सव पुणे में, 19 से 22 दिसंबर",
+              "विषय: \"भारत का विज्ञान, विश्व का भविष्य\"",
+              "चंद्रयान-3, गगनयान और आईएनएस विक्रांत पर सार्वजनिक प्रदर्शनी",
+              "लगभग 60,000 लोगों के आने की उम्मीद"
+            ]
+          },
+          "source": {
+            "name": "ETV Bharat",
+            "url": "https://www.etvbharat.com/en/bharat/iisf-2026-to-showcase-indias-scientific-innovations-bring-together-students-researchers-and-industry-in-pune-from-december-19-enn26111807767"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Which city is hosting this year's science festival?",
+                "hi": "इस साल का विज्ञान महोत्सव किस शहर में हो रहा है?"
+              },
+              "options": {
+                "en": [
+                  "Pune",
+                  "Hyderabad",
+                  "Goa"
+                ],
+                "hi": [
+                  "पुणे",
+                  "हैदराबाद",
+                  "गोवा"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which edition of the festival is this?",
+                "hi": "यह महोत्सव का कौन-सा संस्करण है?"
+              },
+              "options": {
+                "en": [
+                  "5th",
+                  "12th",
+                  "20th"
+                ],
+                "hi": [
+                  "5वाँ",
+                  "12वाँ",
+                  "20वाँ"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which Indian space mission is shown at the public exhibition?",
+                "hi": "सार्वजनिक प्रदर्शनी में भारत का कौन-सा अंतरिक्ष मिशन दिखाया जा रहा है?"
+              },
+              "options": {
+                "en": [
+                  "Apollo 11",
+                  "Voyager",
+                  "Chandrayaan-3"
+                ],
+                "hi": [
+                  "अपोलो 11",
+                  "वॉयेजर",
+                  "चंद्रयान-3"
+                ]
+              },
+              "answer": 2
+            }
+          ]
         }
   ],
 
