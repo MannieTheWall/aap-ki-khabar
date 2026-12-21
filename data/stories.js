@@ -2780,6 +2780,476 @@ window.AKK_DATA = {
               "answer": 2
             }
           ]
+        },
+        {
+          "id": "2026-12-22-a",
+          "unlock": "2026-12-22",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Winter session's first day: protests stop both Houses; GST bills introduced",
+            "hi": "शीतकालीन सत्र का पहला दिन: हंगामे से दोनों सदन स्थगित, जीएसटी विधेयक पेश"
+          },
+          "body": {
+            "en": "Parliament's winter session began on Monday, but both Houses were adjourned for the day after opposition protests.\n\nIn the Lok Sabha, opposition MPs led by Rahul Gandhi protested over the rights of tribal people in Chhattisgarh and the special revision of voter lists. Speaker Om Birla said he would not allow planned disruptions and asked members for meaningful debate. Question Hour ran for a short time, and the House was adjourned for the day at 3:31 pm.\n\nBefore that, Finance Minister Nirmala Sitharaman introduced three GST amendment bills. They raise the limit for prosecution in tax cases to ₹5 crore and promise faster refunds. Commerce Minister Piyush Goyal said the India–EU trade deal will give 99.5% of India's exports, by value, easier entry to Europe.\n\nIn the Rajya Sabha, Chairman C P Radhakrishnan turned down a notice from Mallikarjun Kharge on tribal rights, and Congress members walked out. Kharge said the session is too short and that Parliament should sit for at least 15 days. Prime Minister Narendra Modi asked all MPs to work together.",
+            "hi": "संसद का शीतकालीन सत्र सोमवार को शुरू हुआ, लेकिन विपक्ष के विरोध के बाद दोनों सदनों की कार्यवाही दिन भर के लिए स्थगित कर दी गई।\n\nलोकसभा में राहुल गांधी के नेतृत्व में विपक्षी सांसदों ने छत्तीसगढ़ में आदिवासियों के अधिकारों और मतदाता सूचियों के विशेष पुनरीक्षण को लेकर विरोध किया। लोकसभा अध्यक्ष ओम बिरला ने कहा कि वे सोची-समझी रुकावट नहीं होने देंगे और सदस्यों से सार्थक बहस की अपील की। प्रश्नकाल थोड़ी देर चला, और दोपहर 3:31 बजे सदन दिन भर के लिए स्थगित हो गया।\n\nइससे पहले वित्त मंत्री निर्मला सीतारमण ने जीएसटी में बदलाव के तीन विधेयक पेश किए। इनमें टैक्स मामलों में मुक़दमे की सीमा बढ़ाकर ₹5 करोड़ की गई है और रिफ़ंड जल्दी देने का वादा है। वाणिज्य मंत्री पीयूष गोयल ने कहा कि भारत-यूरोपीय संघ व्यापार समझौते से मूल्य के हिसाब से भारत के 99.5% निर्यात को यूरोप में आसान पहुँच मिलेगी।\n\nराज्यसभा में सभापति सी. पी. राधाकृष्णन ने आदिवासी अधिकारों पर मल्लिकार्जुन खड़गे का नोटिस नामंज़ूर कर दिया, जिसके बाद कांग्रेस सदस्यों ने वॉकआउट किया। खड़गे ने कहा कि सत्र बहुत छोटा है और संसद को कम से कम 15 दिन चलना चाहिए। प्रधानमंत्री नरेंद्र मोदी ने सभी सांसदों से मिलकर काम करने को कहा।"
+          },
+          "points": {
+            "en": [
+              "Both Houses adjourned for the day amid opposition protests",
+              "Opposition raised tribal rights in Chhattisgarh and the voter-list revision",
+              "Three GST amendment bills introduced in the Lok Sabha",
+              "Kharge says the session is too short; PM asks MPs to work together"
+            ],
+            "hi": [
+              "विपक्ष के विरोध के बीच दोनों सदन दिन भर के लिए स्थगित",
+              "विपक्ष ने छत्तीसगढ़ में आदिवासी अधिकारों और मतदाता सूची पुनरीक्षण का मुद्दा उठाया",
+              "लोकसभा में जीएसटी में बदलाव के तीन विधेयक पेश",
+              "खड़गे ने सत्र को बहुत छोटा बताया; प्रधानमंत्री ने सांसदों से मिलकर काम करने को कहा"
+            ]
+          },
+          "source": {
+            "name": "The Tribune",
+            "url": "https://www.tribuneindia.com/live-blog/delhi/parliament-winter-session-live-sir-tribal-rights-price-rise-top-oppositions-agenda/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many GST amendment bills did the Finance Minister introduce?",
+                "hi": "वित्त मंत्री ने जीएसटी में बदलाव के कितने विधेयक पेश किए?"
+              },
+              "options": {
+                "en": [
+                  "One",
+                  "Two",
+                  "Three"
+                ],
+                "hi": [
+                  "एक",
+                  "दो",
+                  "तीन"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which state's tribal rights did the opposition protest about?",
+                "hi": "विपक्ष ने किस राज्य के आदिवासी अधिकारों को लेकर विरोध किया?"
+              },
+              "options": {
+                "en": [
+                  "Chhattisgarh",
+                  "Odisha",
+                  "Jharkhand"
+                ],
+                "hi": [
+                  "छत्तीसगढ़",
+                  "ओडिशा",
+                  "झारखंड"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Who turned down Kharge's notice in the Rajya Sabha?",
+                "hi": "राज्यसभा में खड़गे का नोटिस किसने नामंज़ूर किया?"
+              },
+              "options": {
+                "en": [
+                  "Om Birla",
+                  "C P Radhakrishnan",
+                  "Kiren Rijiju"
+                ],
+                "hi": [
+                  "ओम बिरला",
+                  "सी. पी. राधाकृष्णन",
+                  "किरेन रिजिजू"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-b",
+          "unlock": "2026-12-22",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📉",
+          "title": {
+            "en": "Government bank shares tumble; Sensex falls 377 points",
+            "hi": "सरकारी बैंकों के शेयर लुढ़के; सेंसेक्स 377 अंक गिरा"
+          },
+          "body": {
+            "en": "Share markets fell on Monday, led by a sharp drop in government-owned banks.\n\nThe Sensex closed 377 points lower at 83,278, and the Nifty fell 166 points to 25,563. The Nifty PSU Bank index, which tracks state-owned banks, dropped 4.3%, and all 12 banks in it ended lower.\n\nBank of Maharashtra fell the most, about 6.6%, after reports of a cyber fraud in which money was taken from some of its accounts. Bank of India, Indian Bank, Union Bank and Punjab National Bank fell between 5% and 6.5%. SBI slipped 2.6%.\n\nAnalysts also pointed to a delay in the plan to let foreign investors own up to 49% of government banks, and to worries about bad loans in drought-hit areas. Pharma shares were weak too: Dr Reddy's fell after a setback from the US drug regulator.\n\nCostly oil added to the pressure. Brent crude rose to about $90 a barrel because of attacks on oil facilities and tankers in the Middle East. Titan and Infosys were among the few gainers.",
+            "hi": "सोमवार को शेयर बाज़ार गिरा, और सबसे ज़्यादा गिरावट सरकारी बैंकों में रही।\n\nसेंसेक्स 377 अंक गिरकर 83,278 पर बंद हुआ, और निफ़्टी 166 अंक गिरकर 25,563 पर आ गया। सरकारी बैंकों का हाल बताने वाला निफ़्टी पीएसयू बैंक सूचकांक 4.3% टूटा, और इसके सभी 12 बैंक नुक़सान में बंद हुए।\n\nसबसे ज़्यादा, लगभग 6.6%, बैंक ऑफ़ महाराष्ट्र गिरा। ख़बरें आई थीं कि साइबर धोखाधड़ी में इसके कुछ खातों से पैसा निकाल लिया गया। बैंक ऑफ़ इंडिया, इंडियन बैंक, यूनियन बैंक और पंजाब नेशनल बैंक 5% से 6.5% तक गिरे। एसबीआई 2.6% फिसला।\n\nविश्लेषकों ने यह भी कहा कि सरकारी बैंकों में विदेशी निवेशकों को 49% तक हिस्सेदारी देने की योजना में देरी हो रही है, और सूखे वाले इलाक़ों में कर्ज़ न लौटने की चिंता भी है। दवा कंपनियों के शेयर भी कमज़ोर रहे: अमेरिकी दवा नियामक से झटका लगने पर डॉ. रेड्डीज़ गिरा।\n\nमहँगे तेल ने भी दबाव बढ़ाया। पश्चिम एशिया में तेल ठिकानों और टैंकरों पर हमलों के कारण ब्रेंट कच्चा तेल लगभग 90 डॉलर प्रति बैरल पहुँच गया। टाइटन और इंफ़ोसिस उन गिने-चुने शेयरों में थे जो बढ़े।"
+          },
+          "points": {
+            "en": [
+              "Sensex fell 377 points to 83,278; Nifty closed at 25,563",
+              "PSU Bank index dropped 4.3%, with all 12 banks lower",
+              "Bank of Maharashtra fell most after reports of a cyber fraud",
+              "Brent crude near $90 a barrel added pressure"
+            ],
+            "hi": [
+              "सेंसेक्स 377 अंक गिरकर 83,278 पर; निफ़्टी 25,563 पर बंद",
+              "पीएसयू बैंक सूचकांक 4.3% गिरा, सभी 12 बैंक नुक़सान में",
+              "साइबर धोखाधड़ी की ख़बरों के बाद बैंक ऑफ़ महाराष्ट्र सबसे ज़्यादा गिरा",
+              "ब्रेंट कच्चा तेल लगभग 90 डॉलर प्रति बैरल, बाज़ार पर दबाव"
+            ]
+          },
+          "source": {
+            "name": "Business Standard",
+            "url": "https://www.business-standard.com/amp/markets/news/nifty-psu-bank-index-tumbles-4-3-as-cyberattack-fears-add-to-sector-woes-126122101053_1.html"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Which bank's shares fell the most?",
+                "hi": "किस बैंक के शेयर सबसे ज़्यादा गिरे?"
+              },
+              "options": {
+                "en": [
+                  "SBI",
+                  "Punjab National Bank",
+                  "Bank of Maharashtra"
+                ],
+                "hi": [
+                  "एसबीआई",
+                  "पंजाब नेशनल बैंक",
+                  "बैंक ऑफ़ महाराष्ट्र"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How much did the PSU Bank index fall?",
+                "hi": "पीएसयू बैंक सूचकांक कितना गिरा?"
+              },
+              "options": {
+                "en": [
+                  "1.2%",
+                  "4.3%",
+                  "9.5%"
+                ],
+                "hi": [
+                  "1.2%",
+                  "4.3%",
+                  "9.5%"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "About how much did Brent crude cost per barrel?",
+                "hi": "ब्रेंट कच्चे तेल का दाम लगभग कितना प्रति बैरल था?"
+              },
+              "options": {
+                "en": [
+                  "$90",
+                  "$60",
+                  "$120"
+                ],
+                "hi": [
+                  "90 डॉलर",
+                  "60 डॉलर",
+                  "120 डॉलर"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-c",
+          "unlock": "2026-12-22",
+          "category": {
+            "en": "Regional",
+            "hi": "क्षेत्रीय"
+          },
+          "icon": "🛏️",
+          "title": {
+            "en": "37 sleeping pods coming to Ambala Cantt railway station",
+            "hi": "अंबाला छावनी रेलवे स्टेशन पर बनेंगे 37 स्लीपिंग पॉड"
+          },
+          "body": {
+            "en": "Passengers waiting for trains at Ambala Cantonment railway station will soon be able to rest in a sleeping pod.\n\nThe station's old reservation centre is being turned into 37 modern pods, small private sleeping spaces with single and double beds. A cafeteria will also be built in the same place. A contracted agency has already started the work.\n\nPassengers will not have to pay for a whole day. The charge will be by the hour, much like a parking fee. A starting rate of ₹100 is being considered, but the railways have not yet given final approval. No date has been given for when the pods will open.\n\nAmbala Cantt is one of the busiest junctions in north India, and many travellers wait there for connecting trains, often late at night or early in the morning.",
+            "hi": "अंबाला छावनी रेलवे स्टेशन पर ट्रेन का इंतज़ार करने वाले यात्री जल्द ही स्लीपिंग पॉड में आराम कर सकेंगे।\n\nस्टेशन के पुराने आरक्षण केंद्र को 37 आधुनिक पॉड में बदला जा रहा है। ये सोने के लिए छोटी, निजी जगहें होंगी, जिनमें सिंगल और डबल बेड होंगे। इसी जगह एक कैफ़ेटेरिया भी बनेगा। ठेके पर ली गई एक एजेंसी ने काम शुरू कर दिया है।\n\nयात्रियों को पूरे दिन का किराया नहीं देना होगा। पार्किंग शुल्क की तरह घंटे के हिसाब से पैसा लगेगा। शुरुआती दर ₹100 रखने पर विचार हो रहा है, लेकिन रेलवे की अंतिम मंज़ूरी अभी बाक़ी है। पॉड कब खुलेंगे, इसकी कोई तारीख़ नहीं बताई गई है।\n\nअंबाला छावनी उत्तर भारत के सबसे व्यस्त जंक्शनों में से एक है। बहुत से यात्री यहाँ दूसरी ट्रेन पकड़ने के लिए इंतज़ार करते हैं, अक्सर देर रात या सुबह-सुबह।"
+          },
+          "points": {
+            "en": [
+              "37 sleeping pods with single and double beds",
+              "Built in the station's old reservation centre, with a cafeteria",
+              "Hourly charge, like a parking fee; ₹100 starting rate under consideration",
+              "Final railway approval for the rate still awaited"
+            ],
+            "hi": [
+              "सिंगल और डबल बेड वाले 37 स्लीपिंग पॉड",
+              "स्टेशन के पुराने आरक्षण केंद्र में बनेंगे, साथ में कैफ़ेटेरिया",
+              "पार्किंग की तरह घंटे के हिसाब से शुल्क; ₹100 की शुरुआती दर पर विचार",
+              "दर पर रेलवे की अंतिम मंज़ूरी अभी बाक़ी"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/37-sleeping-pods-will-be-built-at-the-cantonment-railway-station-ambala-news-c-36-1-amb1001-174344-2026-12-21"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many sleeping pods are being built?",
+                "hi": "कितने स्लीपिंग पॉड बनाए जा रहे हैं?"
+              },
+              "options": {
+                "en": [
+                  "17",
+                  "37",
+                  "73"
+                ],
+                "hi": [
+                  "17",
+                  "37",
+                  "73"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How will passengers be charged?",
+                "hi": "यात्रियों से पैसा किस हिसाब से लिया जाएगा?"
+              },
+              "options": {
+                "en": [
+                  "By the hour",
+                  "By the week",
+                  "A fixed yearly pass"
+                ],
+                "hi": [
+                  "घंटे के हिसाब से",
+                  "हफ़्ते के हिसाब से",
+                  "सालाना पास से"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What is the pods' space being made from?",
+                "hi": "पॉड किस जगह को बदलकर बनाए जा रहे हैं?"
+              },
+              "options": {
+                "en": [
+                  "A parking lot",
+                  "A waiting hall",
+                  "The old reservation centre"
+                ],
+                "hi": [
+                  "पार्किंग",
+                  "प्रतीक्षालय",
+                  "पुराना आरक्षण केंद्र"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-d",
+          "unlock": "2026-12-22",
+          "category": {
+            "en": "Sport",
+            "hi": "खेल"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "India's under-19 women keep the Asia Cup, beating Sri Lanka by 65 runs",
+            "hi": "भारत की अंडर-19 महिला टीम ने श्रीलंका को 65 रन से हराकर एशिया कप बरकरार रखा"
+          },
+          "body": {
+            "en": "India's under-19 women's cricket team won the T20 Asia Cup final in Dubai, beating Sri Lanka by 65 runs. It is India's second title in a row.\n\nBatting first, India made 172 for 4 in 20 overs. Ira Jadhav top-scored with 50 off 41 balls. Deeya Yadav made 40, and Nidhi Mahto hit a quick 34 not out off just 17 balls.\n\nSri Lanka never got going. They were 14 for 2 after the first six overs, and no batter scored more than 18. They finished on 107 for 9. Uma Kashvi took 2 wickets for 14 runs and was named Player of the Match. Maitry Maniyar took 2 for 11. The team is captained by Bhavika Ahire.\n\nAfter the match, the Indian players did not take the trophy from Mohsin Naqvi, who heads the Asian Cricket Council and Pakistan's cricket board. They celebrated on the stage without it, as India's men's team did after the 2025 Asia Cup.",
+            "hi": "भारत की अंडर-19 महिला क्रिकेट टीम ने दुबई में टी20 एशिया कप के फ़ाइनल में श्रीलंका को 65 रन से हरा दिया। यह भारत का लगातार दूसरा ख़िताब है।\n\nपहले बल्लेबाज़ी करते हुए भारत ने 20 ओवर में 4 विकेट पर 172 रन बनाए। ईरा जाधव ने 41 गेंदों पर सबसे ज़्यादा 50 रन बनाए। दीया यादव ने 40 रन जोड़े, और निधि महतो ने सिर्फ़ 17 गेंदों पर तेज़ 34 रन बनाए और नाबाद रहीं।\n\nश्रीलंका की पारी कभी रफ़्तार नहीं पकड़ पाई। पहले छह ओवर के बाद स्कोर 2 विकेट पर 14 था, और कोई बल्लेबाज़ 18 से ज़्यादा रन नहीं बना सकी। टीम 9 विकेट पर 107 रन ही बना पाई। उमा कश्वी ने 14 रन देकर 2 विकेट लिए और प्लेयर ऑफ़ द मैच बनीं। मैत्री मनियार ने 11 रन देकर 2 विकेट लिए। टीम की कप्तान भाविका अहिरे हैं।\n\nमैच के बाद भारतीय खिलाड़ियों ने एशियाई क्रिकेट परिषद और पाकिस्तान क्रिकेट बोर्ड के प्रमुख मोहसिन नक़वी से ट्रॉफ़ी नहीं ली। उन्होंने ट्रॉफ़ी के बिना ही मंच पर जश्न मनाया, जैसा भारत की पुरुष टीम ने 2025 के एशिया कप के बाद किया था।"
+          },
+          "points": {
+            "en": [
+              "India beat Sri Lanka by 65 runs in the final in Dubai",
+              "Second Asia Cup title in a row for India's under-19 women",
+              "Ira Jadhav made 50; Uma Kashvi was Player of the Match",
+              "Players did not take the trophy from Mohsin Naqvi"
+            ],
+            "hi": [
+              "दुबई में फ़ाइनल में भारत ने श्रीलंका को 65 रन से हराया",
+              "भारत की अंडर-19 महिला टीम का लगातार दूसरा एशिया कप ख़िताब",
+              "ईरा जाधव ने 50 रन बनाए; उमा कश्वी प्लेयर ऑफ़ द मैच",
+              "खिलाड़ियों ने मोहसिन नक़वी से ट्रॉफ़ी नहीं ली"
+            ]
+          },
+          "source": {
+            "name": "Onmanorama",
+            "url": "https://www.onmanorama.com/sports/cricket/2026/12/21/india-u-19-women-win-asia-cup-refuse-trophy-from-naqvi.html"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where was the final played?",
+                "hi": "फ़ाइनल कहाँ खेला गया?"
+              },
+              "options": {
+                "en": [
+                  "Colombo",
+                  "Mumbai",
+                  "Dubai"
+                ],
+                "hi": [
+                  "कोलंबो",
+                  "मुंबई",
+                  "दुबई"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "By how many runs did India win?",
+                "hi": "भारत कितने रन से जीता?"
+              },
+              "options": {
+                "en": [
+                  "65 runs",
+                  "25 runs",
+                  "105 runs"
+                ],
+                "hi": [
+                  "65 रन",
+                  "25 रन",
+                  "105 रन"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Who was named Player of the Match?",
+                "hi": "प्लेयर ऑफ़ द मैच किसे चुना गया?"
+              },
+              "options": {
+                "en": [
+                  "Ira Jadhav",
+                  "Uma Kashvi",
+                  "Bhavika Ahire"
+                ],
+                "hi": [
+                  "ईरा जाधव",
+                  "उमा कश्वी",
+                  "भाविका अहिरे"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-e",
+          "unlock": "2026-12-22",
+          "category": {
+            "en": "Science",
+            "hi": "विज्ञान"
+          },
+          "icon": "✈️",
+          "title": {
+            "en": "Made-in-India trainer plane 'Ankur' joins the Air Force today",
+            "hi": "भारत में बना प्रशिक्षण विमान 'अंकुर' आज वायुसेना में शामिल होगा"
+          },
+          "body": {
+            "en": "The Indian Air Force formally takes in its first HTT-40 trainer aircraft, named 'Ankur', today at Tambaram Air Force Station in Tamil Nadu.\n\nThree of the planes, built by Hindustan Aeronautics Limited (HAL), join the fleet. Air Force chief Air Chief Marshal Ashutosh Dixit and the head of Training Command, Air Marshal S Shrinivas, will fly them during the ceremony, which also includes an air display.\n\nThe HTT-40 is a two-seat propeller plane on which new pilots will learn the basics: take-off, landing, stunts, night flying and flying in formation. It has a modern glass cockpit with screens, air conditioning, and ejection seats. It can fly at up to 450 km an hour.\n\nThe defence ministry ordered 70 of these trainers from HAL in March 2023 for about ₹6,828 crore. About 56% of the plane is made in India, and the aim is to raise this above 60%. More than 100 small Indian firms supply parts for it.",
+            "hi": "भारतीय वायुसेना आज तमिलनाडु के तांबरम वायुसेना स्टेशन पर अपने पहले एचटीटी-40 प्रशिक्षण विमानों को औपचारिक रूप से शामिल कर रही है। इन विमानों का नाम 'अंकुर' रखा गया है।\n\nहिंदुस्तान एयरोनॉटिक्स लिमिटेड (एचएएल) के बनाए तीन विमान बेड़े में शामिल होंगे। समारोह में वायुसेना प्रमुख एयर चीफ़ मार्शल आशुतोष दीक्षित और ट्रेनिंग कमांड के प्रमुख एयर मार्शल एस. श्रीनिवास इन्हें उड़ाएँगे। इस मौक़े पर हवाई प्रदर्शन भी होगा।\n\nएचटीटी-40 दो सीटों वाला प्रोपेलर विमान है, जिस पर नए पायलट उड़ान की बुनियादी बातें सीखेंगे: उड़ान भरना, उतरना, करतब, रात में उड़ना और कतार में उड़ना। इसमें स्क्रीन वाला आधुनिक ग्लास कॉकपिट, एयर कंडीशनिंग और इजेक्शन सीटें हैं। यह 450 किलोमीटर प्रति घंटे तक की रफ़्तार से उड़ सकता है।\n\nरक्षा मंत्रालय ने मार्च 2023 में एचएएल को लगभग ₹6,828 करोड़ में ऐसे 70 विमानों का ऑर्डर दिया था। विमान का लगभग 56% हिस्सा भारत में बना है, और इसे 60% से ऊपर ले जाने का लक्ष्य है। 100 से ज़्यादा छोटी भारतीय कंपनियाँ इसके पुर्ज़े बनाती हैं।"
+          },
+          "points": {
+            "en": [
+              "Three HTT-40 'Ankur' trainers join the Air Force at Tambaram today",
+              "Built by HAL; new pilots will learn basic flying on it",
+              "70 ordered in March 2023 for about ₹6,828 crore",
+              "About 56% made in India, with a target above 60%"
+            ],
+            "hi": [
+              "तीन एचटीटी-40 'अंकुर' विमान आज तांबरम में वायुसेना में शामिल",
+              "एचएएल ने बनाए; नए पायलट इन पर बुनियादी उड़ान सीखेंगे",
+              "मार्च 2023 में लगभग ₹6,828 करोड़ में 70 विमानों का ऑर्डर",
+              "लगभग 56% हिस्सा भारत में बना, 60% से ऊपर का लक्ष्य"
+            ]
+          },
+          "source": {
+            "name": "Swarajya",
+            "url": "https://swarajyamag.com/defence/indian-air-force-to-induct-hals-indigenous-htt-40-basic-trainer-aircraft-ankur-on-22-december"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "What name has been given to the HTT-40 trainer?",
+                "hi": "एचटीटी-40 प्रशिक्षण विमान को क्या नाम दिया गया है?"
+              },
+              "options": {
+                "en": [
+                  "Tejas",
+                  "Ankur",
+                  "Garuda"
+                ],
+                "hi": [
+                  "तेजस",
+                  "अंकुर",
+                  "गरुड़"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which company built the plane?",
+                "hi": "यह विमान किस कंपनी ने बनाया?"
+              },
+              "options": {
+                "en": [
+                  "Tata",
+                  "Mahindra",
+                  "HAL"
+                ],
+                "hi": [
+                  "टाटा",
+                  "महिंद्रा",
+                  "एचएएल"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How many of these trainers did the defence ministry order?",
+                "hi": "रक्षा मंत्रालय ने ऐसे कितने विमानों का ऑर्डर दिया?"
+              },
+              "options": {
+                "en": [
+                  "70",
+                  "17",
+                  "700"
+                ],
+                "hi": [
+                  "70",
+                  "17",
+                  "700"
+                ]
+              },
+              "answer": 0
+            }
+          ]
         }
   ],
 
