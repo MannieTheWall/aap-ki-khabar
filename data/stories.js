@@ -3250,6 +3250,476 @@ window.AKK_DATA = {
               "answer": 0
             }
           ]
+        },
+        {
+          "id": "2026-12-23-a",
+          "unlock": "2026-12-23",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Parliament deadlock ends: tribal rights debate set for next week",
+            "hi": "संसद में गतिरोध खत्म: अगले हफ़्ते आदिवासी अधिकारों पर बहस"
+          },
+          "body": {
+            "en": "After two days of protests, the government and the opposition have agreed to hold a debate on tribal rights. Government sources say the Lok Sabha will discuss the issue on Monday, 28 December, and the Rajya Sabha on Tuesday, 29 December.\n\nThe deal came on Tuesday after a meeting of party floor leaders called by Speaker Om Birla. In the morning, Congress and Trinamool MPs protested in the Well of the Lok Sabha, and both Houses were adjourned until 2 pm. The Lok Sabha ran normally in the second half.\n\nThe opposition had demanded the debate after tribal protests in Chhattisgarh. Congress says tribal people have suffered because of mining and coal projects approved by the government. Parliamentary Affairs Minister Kiren Rijiju said the Modi government has done much for tribal welfare, and accused opposition MPs of disrupting the House to get attention.\n\nThe Rajya Sabha also passed a bill that protects slum dwellers, hawkers and unauthorised colonies in Delhi from demolition for four more years, until 31 December 2030.",
+            "hi": "दो दिन के हंगामे के बाद सरकार और विपक्ष आदिवासी अधिकारों पर बहस कराने पर राज़ी हो गए हैं। सरकारी सूत्रों के मुताबिक़ लोकसभा में इस पर सोमवार, 28 दिसंबर को और राज्यसभा में मंगलवार, 29 दिसंबर को चर्चा होगी।\n\nयह सहमति मंगलवार को लोकसभा अध्यक्ष ओम बिरला की बुलाई दलों के नेताओं की बैठक के बाद बनी। सुबह कांग्रेस और तृणमूल के सांसदों ने लोकसभा के बीचोंबीच आकर विरोध किया, और दोनों सदन दोपहर 2 बजे तक स्थगित रहे। दूसरे हिस्से में लोकसभा की कार्यवाही सामान्य रूप से चली।\n\nविपक्ष छत्तीसगढ़ में आदिवासियों के आंदोलन के बाद इस बहस की मांग कर रहा था। कांग्रेस का कहना है कि सरकार की मंज़ूर की गई खनन और कोयला परियोजनाओं से आदिवासियों को नुकसान हुआ है। संसदीय कार्य मंत्री किरेन रिजिजू ने कहा कि मोदी सरकार ने आदिवासियों की भलाई के लिए बहुत काम किया है, और आरोप लगाया कि विपक्षी सांसद सुर्ख़ियों में आने के लिए सदन में रुकावट डाल रहे हैं।\n\nराज्यसभा ने एक विधेयक भी पारित किया, जो दिल्ली की झुग्गियों में रहने वालों, रेहड़ी-पटरी वालों और अनधिकृत कॉलोनियों को चार साल और, यानी 31 दिसंबर 2030 तक, तोड़-फोड़ से बचाएगा।"
+          },
+          "points": {
+            "en": [
+              "Lok Sabha to debate tribal rights on 28 December, Rajya Sabha on 29 December",
+              "Deal reached after a floor leaders' meeting called by Speaker Om Birla",
+              "Government says it has done much for tribal welfare; Congress blames mining and coal projects",
+              "Rajya Sabha extends protection for Delhi's slums and unauthorised colonies to 2030"
+            ],
+            "hi": [
+              "लोकसभा में 28 दिसंबर और राज्यसभा में 29 दिसंबर को आदिवासी अधिकारों पर बहस",
+              "लोकसभा अध्यक्ष ओम बिरला की बुलाई नेताओं की बैठक के बाद सहमति",
+              "सरकार ने आदिवासी कल्याण के काम गिनाए; कांग्रेस ने खनन और कोयला परियोजनाओं को ज़िम्मेदार बताया",
+              "राज्यसभा ने दिल्ली की झुग्गियों और अनधिकृत कॉलोनियों की सुरक्षा 2030 तक बढ़ाई"
+            ]
+          },
+          "source": {
+            "name": "Deccan Herald",
+            "url": "https://www.deccanherald.com/india/parliament-logjam-ends-as-government-agrees-to-discuss-tribal-issues-4264304"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "On which day will the Lok Sabha debate tribal rights?",
+                "hi": "लोकसभा में आदिवासी अधिकारों पर बहस किस दिन होगी?"
+              },
+              "options": {
+                "en": [
+                  "Thursday, 24 December",
+                  "Monday, 28 December",
+                  "Wednesday, 30 December"
+                ],
+                "hi": [
+                  "गुरुवार, 24 दिसंबर",
+                  "सोमवार, 28 दिसंबर",
+                  "बुधवार, 30 दिसंबर"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Who called the meeting of floor leaders that led to the deal?",
+                "hi": "सहमति बनाने वाली नेताओं की बैठक किसने बुलाई?"
+              },
+              "options": {
+                "en": [
+                  "Prime Minister Narendra Modi",
+                  "Mallikarjun Kharge",
+                  "Speaker Om Birla"
+                ],
+                "hi": [
+                  "प्रधानमंत्री नरेंद्र मोदी",
+                  "मल्लिकार्जुन खड़गे",
+                  "लोकसभा अध्यक्ष ओम बिरला"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Until which year does the Delhi bill protect slums and unauthorised colonies?",
+                "hi": "दिल्ली वाला विधेयक झुग्गियों और अनधिकृत कॉलोनियों को किस साल तक बचाएगा?"
+              },
+              "options": {
+                "en": [
+                  "2030",
+                  "2027",
+                  "2035"
+                ],
+                "hi": [
+                  "2030",
+                  "2027",
+                  "2035"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-b",
+          "unlock": "2026-12-23",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📉",
+          "title": {
+            "en": "Sensex falls for a second day; rupee weakens to 92.78",
+            "hi": "सेंसेक्स लगातार दूसरे दिन गिरा; रुपया 92.78 पर कमज़ोर"
+          },
+          "body": {
+            "en": "Share prices fell for a second day in a row on Tuesday. The BSE Sensex closed at 82,831, down 446 points, or about half a percent. The NSE Nifty ended at 25,465, down 97 points.\n\nCostly crude oil was the biggest worry. Brent crude, the world's main oil price, stayed above $90 a barrel. India buys most of its oil from abroad, so expensive oil can push up prices at home. Fears that interest rates may rise around the world, and selling after a strong rally in November, also pulled the market down.\n\nMore shares fell than rose: on the BSE, 2,850 shares declined and only 1,387 gained. Media shares fell the most, while pharma was the only sector to end higher. Titan and Power Grid were among the few gainers.\n\nThe rupee weakened by 40 paise to 92.78 against the US dollar. Foreign investors sold shares worth ₹9,430 crore on Monday, but they are still net buyers of Indian shares in December so far.",
+            "hi": "मंगलवार को शेयर बाज़ार लगातार दूसरे दिन गिरा। बीएसई सेंसेक्स 446 अंक, यानी लगभग आधा प्रतिशत, टूटकर 82,831 पर बंद हुआ। एनएसई निफ़्टी 97 अंक गिरकर 25,465 पर रहा।\n\nसबसे बड़ी चिंता महंगा कच्चा तेल रहा। दुनिया में तेल का मुख्य भाव, ब्रेंट क्रूड, 90 डॉलर प्रति बैरल से ऊपर बना रहा। भारत अपना ज़्यादातर तेल बाहर से ख़रीदता है, इसलिए महंगा तेल देश में दाम बढ़ा सकता है। दुनिया भर में ब्याज दरें बढ़ने के डर और नवंबर की तेज़ बढ़त के बाद मुनाफ़ावसूली ने भी बाज़ार को नीचे खींचा।\n\nगिरने वाले शेयर ज़्यादा रहे: बीएसई पर 2,850 शेयर गिरे और सिर्फ़ 1,387 चढ़े। मीडिया शेयरों में सबसे ज़्यादा गिरावट आई, जबकि फ़ार्मा अकेला सेक्टर रहा जो बढ़त के साथ बंद हुआ। टाइटन और पावर ग्रिड गिने-चुने चढ़ने वाले शेयरों में रहे।\n\nरुपया 40 पैसे कमज़ोर होकर एक अमेरिकी डॉलर के मुक़ाबले 92.78 पर आ गया। विदेशी निवेशकों ने सोमवार को ₹9,430 करोड़ के शेयर बेचे, लेकिन दिसंबर में अब तक वे कुल मिलाकर भारतीय शेयरों के ख़रीदार ही हैं।"
+          },
+          "points": {
+            "en": [
+              "Sensex down 446 points at 82,831; Nifty down 97 at 25,465",
+              "Brent crude stays above $90 a barrel",
+              "Pharma the only sector to close higher; media fell the most",
+              "Rupee weakens 40 paise to 92.78 a dollar"
+            ],
+            "hi": [
+              "सेंसेक्स 446 अंक गिरकर 82,831 पर; निफ़्टी 97 अंक गिरकर 25,465 पर",
+              "ब्रेंट क्रूड 90 डॉलर प्रति बैरल से ऊपर",
+              "सिर्फ़ फ़ार्मा सेक्टर बढ़त में; मीडिया में सबसे ज़्यादा गिरावट",
+              "रुपया 40 पैसे कमज़ोर होकर 92.78 प्रति डॉलर"
+            ]
+          },
+          "source": {
+            "name": "HDFC Sky",
+            "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where did the rupee close against the US dollar?",
+                "hi": "रुपया अमेरिकी डॉलर के मुक़ाबले कहाँ बंद हुआ?"
+              },
+              "options": {
+                "en": [
+                  "91.78",
+                  "92.78",
+                  "93.78"
+                ],
+                "hi": [
+                  "91.78",
+                  "92.78",
+                  "93.78"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which was the only sector to close higher?",
+                "hi": "कौन-सा अकेला सेक्टर बढ़त के साथ बंद हुआ?"
+              },
+              "options": {
+                "en": [
+                  "Pharma",
+                  "Banking",
+                  "Media"
+                ],
+                "hi": [
+                  "फ़ार्मा",
+                  "बैंकिंग",
+                  "मीडिया"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Brent crude oil stayed above what price per barrel?",
+                "hi": "ब्रेंट कच्चा तेल प्रति बैरल किस भाव से ऊपर रहा?"
+              },
+              "options": {
+                "en": [
+                  "$70",
+                  "$80",
+                  "$90"
+                ],
+                "hi": [
+                  "70 डॉलर",
+                  "80 डॉलर",
+                  "90 डॉलर"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-c",
+          "unlock": "2026-12-23",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🥛",
+          "title": {
+            "en": "New ₹300 crore milk plant planned for Ambala",
+            "hi": "अंबाला में बनेगा ₹300 करोड़ का नया दूध प्लांट"
+          },
+          "body": {
+            "en": "Haryana is setting up a big new milk plant in Ambala. Chief Minister Nayab Singh Saini said it will cost ₹300 crore and will be able to process 5 lakh litres of milk a day. A second plant of the same size and cost is coming up in Rewari, so the state is spending ₹600 crore in all.\n\nHe announced the plans on Monday while opening Dairy Expo-2026 at the veterinary university, LUVAS, in Hisar.\n\nThe state will also open 2,000 new Vita booths and milk parlours, with 20% of them kept for women in self-help groups. Thirty more mobile veterinary vans will join the 70 already running, so that every assembly constituency has one. Farmers can call the toll-free number 1962 for help.\n\nThe Chief Minister also spoke about adulterated milk and called for low-cost milk testing in every village. Haryana has about 1,142 grams of milk available per person each day, more than twice the national average.",
+            "hi": "हरियाणा अंबाला में दूध का एक बड़ा नया प्लांट लगा रहा है। मुख्यमंत्री नायब सिंह सैनी ने बताया कि इस पर ₹300 करोड़ ख़र्च होंगे और इसमें रोज़ 5 लाख लीटर दूध की प्रोसेसिंग हो सकेगी। इतना ही बड़ा और इतनी ही लागत का दूसरा प्लांट रेवाड़ी में बन रहा है, यानी राज्य कुल ₹600 करोड़ ख़र्च कर रहा है।\n\nउन्होंने यह घोषणा सोमवार को हिसार के पशु चिकित्सा विश्वविद्यालय, लुवास, में डेयरी एक्सपो-2026 का उद्घाटन करते हुए की।\n\nराज्य में 2,000 नए वीटा बूथ और मिल्क पार्लर भी खुलेंगे, जिनमें से 20% स्वयं सहायता समूहों की महिलाओं के लिए रखे गए हैं। पहले से चल रही 70 मोबाइल पशु चिकित्सा गाड़ियों में 30 और जुड़ेंगी, ताकि हर विधानसभा क्षेत्र में एक गाड़ी हो। किसान मदद के लिए टोल-फ़्री नंबर 1962 पर फ़ोन कर सकते हैं।\n\nमुख्यमंत्री ने दूध में मिलावट की बात भी उठाई और हर गाँव में सस्ती दूध जाँच की सुविधा की ज़रूरत बताई। हरियाणा में प्रति व्यक्ति रोज़ाना लगभग 1,142 ग्राम दूध उपलब्ध है, जो राष्ट्रीय औसत के दोगुने से भी ज़्यादा है।"
+          },
+          "points": {
+            "en": [
+              "₹300 crore plant in Ambala to process 5 lakh litres of milk a day",
+              "A similar plant is coming up in Rewari; ₹600 crore in all",
+              "2,000 new Vita booths, 20% for women in self-help groups",
+              "30 more mobile vet vans; farmers can call toll-free 1962"
+            ],
+            "hi": [
+              "अंबाला में ₹300 करोड़ का प्लांट, रोज़ 5 लाख लीटर दूध की प्रोसेसिंग",
+              "रेवाड़ी में भी ऐसा ही प्लांट; कुल ₹600 करोड़ का ख़र्च",
+              "2,000 नए वीटा बूथ, 20% स्वयं सहायता समूहों की महिलाओं के लिए",
+              "30 और मोबाइल पशु चिकित्सा गाड़ियाँ; किसान टोल-फ़्री 1962 पर फ़ोन कर सकते हैं"
+            ]
+          },
+          "source": {
+            "name": "UNI",
+            "url": "https://www.uniindia.com/north-india/admin-haryana-dairy-cm/285302"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How much milk will the Ambala plant be able to process each day?",
+                "hi": "अंबाला का प्लांट रोज़ कितना दूध प्रोसेस कर सकेगा?"
+              },
+              "options": {
+                "en": [
+                  "50,000 litres",
+                  "5 lakh litres",
+                  "50 lakh litres"
+                ],
+                "hi": [
+                  "50,000 लीटर",
+                  "5 लाख लीटर",
+                  "50 लाख लीटर"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which other city is getting a similar milk plant?",
+                "hi": "किस दूसरे शहर में भी ऐसा ही दूध प्लांट बन रहा है?"
+              },
+              "options": {
+                "en": [
+                  "Rewari",
+                  "Karnal",
+                  "Panipat"
+                ],
+                "hi": [
+                  "रेवाड़ी",
+                  "करनाल",
+                  "पानीपत"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which toll-free number can farmers call for a mobile vet van?",
+                "hi": "मोबाइल पशु चिकित्सा गाड़ी के लिए किसान किस टोल-फ़्री नंबर पर फ़ोन कर सकते हैं?"
+              },
+              "options": {
+                "en": [
+                  "112",
+                  "1100",
+                  "1962"
+                ],
+                "hi": [
+                  "112",
+                  "1100",
+                  "1962"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-d",
+          "unlock": "2026-12-23",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Axar's four wickets help India win first T20 against Sri Lanka",
+            "hi": "अक्षर के चार विकेट, भारत ने श्रीलंका से पहला टी20 जीता"
+          },
+          "body": {
+            "en": "India beat Sri Lanka by five wickets in the first T20 international in Rajkot on Tuesday night, and now lead the three-match series 1-0.\n\nSri Lanka batted first and made 168 for 8 in 20 overs. Kamindu Mendis hit a fast 58 off just 26 balls, and Lahiru Udara made 45. India's spinners then took control. Axar Patel took 4 wickets for 26 runs, his best figures in T20 internationals, and Varun Chakravarthy took 1 for 20.\n\nIndia reached the target with 21 balls to spare, scoring 169 for 5 in 16.3 overs. Opener Abhishek Sharma smashed 48 off only 19 balls. Ishan Kishan made 41, young Vaibhav Sooryavanshi hit 23 off 9 balls, and Naman Dhir finished unbeaten on 28.\n\nShreyas Iyer is captaining India in this series. The second match is in Cuttack on Thursday, 24 December, and the third in Pune on Sunday, 27 December. Both start at 7 pm.",
+            "hi": "भारत ने मंगलवार रात राजकोट में पहले टी20 अंतरराष्ट्रीय मैच में श्रीलंका को पाँच विकेट से हराया और तीन मैचों की सीरीज़ में 1-0 की बढ़त ले ली।\n\nश्रीलंका ने पहले बल्लेबाज़ी करते हुए 20 ओवर में 8 विकेट पर 168 रन बनाए। कमिंडु मेंडिस ने सिर्फ़ 26 गेंदों में तेज़ 58 रन बनाए और लाहिरु उदारा ने 45 रन जोड़े। इसके बाद भारत के स्पिनरों ने मैच पर पकड़ बना ली। अक्षर पटेल ने 26 रन देकर 4 विकेट लिए, जो टी20 अंतरराष्ट्रीय में उनका सबसे अच्छा प्रदर्शन है, और वरुण चक्रवर्ती ने 20 रन देकर 1 विकेट लिया।\n\nभारत ने 21 गेंदें बाक़ी रहते लक्ष्य हासिल किया और 16.3 ओवर में 5 विकेट पर 169 रन बनाए। सलामी बल्लेबाज़ अभिषेक शर्मा ने सिर्फ़ 19 गेंदों में 48 रन ठोके। ईशान किशन ने 41 रन बनाए, युवा वैभव सूर्यवंशी ने 9 गेंदों में 23 रन मारे, और नमन धीर 28 रन बनाकर नाबाद रहे।\n\nइस सीरीज़ में भारत की कप्तानी श्रेयस अय्यर कर रहे हैं। दूसरा मैच गुरुवार, 24 दिसंबर को कटक में और तीसरा रविवार, 27 दिसंबर को पुणे में होगा। दोनों मैच शाम 7 बजे शुरू होंगे।"
+          },
+          "points": {
+            "en": [
+              "India beat Sri Lanka by 5 wickets in Rajkot; lead series 1-0",
+              "Axar Patel takes 4 for 26, his best in T20 internationals",
+              "Abhishek Sharma hits 48 off 19 balls as India chase 169 in 16.3 overs",
+              "Next match in Cuttack on 24 December"
+            ],
+            "hi": [
+              "राजकोट में भारत ने श्रीलंका को 5 विकेट से हराया; सीरीज़ में 1-0 की बढ़त",
+              "अक्षर पटेल के 26 रन पर 4 विकेट, टी20 अंतरराष्ट्रीय में उनका सबसे अच्छा प्रदर्शन",
+              "अभिषेक शर्मा के 19 गेंदों में 48 रन, भारत ने 16.3 ओवर में 169 रन बनाए",
+              "अगला मैच 24 दिसंबर को कटक में"
+            ]
+          },
+          "source": {
+            "name": "Telangana Today",
+            "url": "https://telanganatoday.com/india-beat-sri-lanka-by-five-wickets"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many wickets did Axar Patel take?",
+                "hi": "अक्षर पटेल ने कितने विकेट लिए?"
+              },
+              "options": {
+                "en": [
+                  "2",
+                  "3",
+                  "4"
+                ],
+                "hi": [
+                  "2",
+                  "3",
+                  "4"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Who was India's top scorer in the chase?",
+                "hi": "लक्ष्य का पीछा करते हुए भारत के लिए सबसे ज़्यादा रन किसने बनाए?"
+              },
+              "options": {
+                "en": [
+                  "Ishan Kishan",
+                  "Abhishek Sharma",
+                  "Naman Dhir"
+                ],
+                "hi": [
+                  "ईशान किशन",
+                  "अभिषेक शर्मा",
+                  "नमन धीर"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Where will the second match be played?",
+                "hi": "दूसरा मैच कहाँ खेला जाएगा?"
+              },
+              "options": {
+                "en": [
+                  "Cuttack",
+                  "Pune",
+                  "Mumbai"
+                ],
+                "hi": [
+                  "कटक",
+                  "पुणे",
+                  "मुंबई"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-23-e",
+          "unlock": "2026-12-23",
+          "category": {
+            "en": "Science",
+            "hi": "विज्ञान"
+          },
+          "icon": "🚀",
+          "title": {
+            "en": "Gaganyaan: ISRO tests system to keep the crew capsule upright at sea",
+            "hi": "गगनयान: इसरो ने समुद्र में यान को सीधा रखने वाली प्रणाली परखी"
+          },
+          "body": {
+            "en": "ISRO has tested an important safety system for Gaganyaan, India's mission to send astronauts into space.\n\nWhen the crew capsule returns from space, it will come down into the sea under parachutes. If it tips over in the water, it is harder for the astronauts to get out safely. The Crew Module Uprighting System is meant to stop this. It uses bottles of gas to quickly fill large floats, a bit like balloons, which turn the capsule the right way up and keep it floating. It can hold up a capsule weighing 6 tonnes.\n\nThe test was done on 18 December at ISRO's Liquid Propulsion Systems Centre in Thiruvananthapuram, Kerala. Engineers used a model of the crew module and filled three floats of 400 litres each at the same time, just as they would be on a real flight. ISRO said they filled within the required time.\n\nISRO called the test another milestone towards safe recovery of the crew. It also helps prepare for G1, the first Gaganyaan flight, which will fly without a crew.",
+            "hi": "इसरो ने गगनयान के लिए एक अहम सुरक्षा प्रणाली का परीक्षण किया है। गगनयान भारत का अंतरिक्ष यात्रियों को अंतरिक्ष में भेजने का मिशन है।\n\nअंतरिक्ष से लौटते समय क्रू कैप्सूल पैराशूट के सहारे समुद्र में उतरेगा। अगर यह पानी में उलट जाए, तो अंतरिक्ष यात्रियों का सुरक्षित बाहर निकलना मुश्किल हो जाता है। क्रू मॉड्यूल अपराइटिंग सिस्टम इसी को रोकने के लिए है। इसमें गैस की बोतलों से बड़े-बड़े फ्लोट, यानी गुब्बारे जैसे थैले, तेज़ी से भरे जाते हैं, जो कैप्सूल को सीधा कर देते हैं और उसे तैरता रखते हैं। यह 6 टन तक के कैप्सूल को संभाल सकता है।\n\nयह परीक्षण 18 दिसंबर को केरल के तिरुवनंतपुरम में इसरो के लिक्विड प्रोपल्शन सिस्टम्स सेंटर में हुआ। इंजीनियरों ने क्रू मॉड्यूल के एक मॉडल पर 400-400 लीटर के तीन फ्लोट एक साथ भरे, ठीक वैसे ही जैसे असली उड़ान में भरे जाएँगे। इसरो ने बताया कि फ्लोट तय समय के भीतर भर गए।\n\nइसरो ने इस परीक्षण को अंतरिक्ष यात्रियों की सुरक्षित वापसी की दिशा में एक और पड़ाव बताया। इससे गगनयान की पहली उड़ान, जी1, की तैयारी में भी मदद मिलेगी, जो बिना अंतरिक्ष यात्रियों के जाएगी।"
+          },
+          "points": {
+            "en": [
+              "ISRO tested the Crew Module Uprighting System for Gaganyaan",
+              "Gas-filled floats turn the capsule upright after it lands in the sea",
+              "Three 400-litre floats filled at once in the test in Thiruvananthapuram",
+              "A step towards G1, the first Gaganyaan flight without a crew"
+            ],
+            "hi": [
+              "इसरो ने गगनयान के लिए क्रू मॉड्यूल अपराइटिंग सिस्टम परखा",
+              "समुद्र में उतरने के बाद गैस से भरे फ्लोट कैप्सूल को सीधा करते हैं",
+              "तिरुवनंतपुरम में परीक्षण के दौरान 400 लीटर के तीन फ्लोट एक साथ भरे गए",
+              "बिना अंतरिक्ष यात्रियों वाली पहली गगनयान उड़ान, जी1, की ओर एक क़दम"
+            ]
+          },
+          "source": {
+            "name": "Millennium Post",
+            "url": "https://www.millenniumpost.in/nation/isro-tests-crew-module-uprighting-system-for-gaganyaan-safety-687765"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many floats were filled at the same time in the test?",
+                "hi": "परीक्षण में एक साथ कितने फ्लोट भरे गए?"
+              },
+              "options": {
+                "en": [
+                  "Three",
+                  "Five",
+                  "Ten"
+                ],
+                "hi": [
+                  "तीन",
+                  "पाँच",
+                  "दस"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "In which city was the test carried out?",
+                "hi": "यह परीक्षण किस शहर में हुआ?"
+              },
+              "options": {
+                "en": [
+                  "Bengaluru",
+                  "Sriharikota",
+                  "Thiruvananthapuram"
+                ],
+                "hi": [
+                  "बेंगलुरु",
+                  "श्रीहरिकोटा",
+                  "तिरुवनंतपुरम"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How heavy a capsule can the system keep afloat?",
+                "hi": "यह प्रणाली कितने भारी कैप्सूल को तैरता रख सकती है?"
+              },
+              "options": {
+                "en": [
+                  "2 tonnes",
+                  "6 tonnes",
+                  "20 tonnes"
+                ],
+                "hi": [
+                  "2 टन",
+                  "6 टन",
+                  "20 टन"
+                ]
+              },
+              "answer": 1
+            }
+          ]
         }
   ],
 
