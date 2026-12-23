@@ -3720,6 +3720,476 @@ window.AKK_DATA = {
               "answer": 1
             }
           ]
+        },
+        {
+          "id": "2026-12-24-a",
+          "unlock": "2026-12-24",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Lok Sabha has its first full Question Hour; GST changes debated",
+            "hi": "लोकसभा में पहला पूरा प्रश्नकाल; जीएसटी बदलावों पर बहस"
+          },
+          "body": {
+            "en": "On Wednesday the Lok Sabha held its first Question Hour of the winter session without any disruption. Speaker Om Birla asked members to keep it short so that all 20 listed questions could be taken up.\n\nFinance Minister Nirmala Sitharaman moved three bills to change the GST law. The government says they will make tax rules simpler and cut court cases. GST officers would lose the power to arrest, no demand notice would be sent for tax below ₹10,000, and only a senior officer could order a vehicle to be stopped.\n\nCoal Minister G Kishan Reddy told the House about the 13 December blast at the Chinakuri coal mine near Asansol in West Bengal. He said 61 workers were inside; 3 were rescued and 42 bodies have been found. He promised strict action against anyone responsible. Trinamool MPs protested outside Parliament, demanding accountability and a full inquiry into mine safety.\n\nIn the debate on a Delhi bill, Congress MP Rahul Kaswan said people in unauthorised colonies should get permanent rights, not just more years of protection.",
+            "hi": "बुधवार को लोकसभा में शीतकालीन सत्र का पहला प्रश्नकाल बिना किसी रुकावट के चला। लोकसभा अध्यक्ष ओम बिरला ने सदस्यों से सवाल-जवाब छोटे रखने को कहा, ताकि सूची के सभी 20 सवाल लिए जा सकें।\n\nवित्त मंत्री निर्मला सीतारमण ने जीएसटी क़ानून बदलने वाले तीन विधेयक पेश किए। सरकार का कहना है कि इनसे टैक्स के नियम आसान होंगे और मुक़दमे कम होंगे। जीएसटी अफ़सरों से गिरफ़्तारी का अधिकार हट जाएगा, ₹10,000 से कम टैक्स पर माँग का नोटिस नहीं भेजा जाएगा, और गाड़ी रोकने का आदेश सिर्फ़ वरिष्ठ अफ़सर दे सकेगा।\n\nकोयला मंत्री जी किशन रेड्डी ने सदन को पश्चिम बंगाल में आसनसोल के पास चिनाकुड़ी कोयला खदान में 13 दिसंबर को हुए धमाके की जानकारी दी। उन्होंने बताया कि खदान में 61 मज़दूर थे; 3 को बचा लिया गया और 42 शव मिल चुके हैं। उन्होंने ज़िम्मेदार लोगों पर कड़ी कार्रवाई का वादा किया। तृणमूल के सांसदों ने संसद के बाहर प्रदर्शन किया और खदान सुरक्षा पर जवाबदेही और पूरी जाँच की माँग की।\n\nदिल्ली से जुड़े एक विधेयक पर बहस में कांग्रेस सांसद राहुल कस्वां ने कहा कि अनधिकृत कॉलोनियों के लोगों को सिर्फ़ कुछ और साल की सुरक्षा नहीं, बल्कि पक्के अधिकार मिलने चाहिए।"
+          },
+          "points": {
+            "en": [
+              "First Question Hour of the session ran without disruption",
+              "GST bills would remove officers' power to arrest and skip notices for tax below ₹10,000",
+              "Coal Minister: 61 workers were in the Chinakuri mine; 42 bodies found, strict action promised",
+              "Trinamool MPs protested over mine safety; Congress wants permanent rights for Delhi colonies"
+            ],
+            "hi": [
+              "सत्र का पहला प्रश्नकाल बिना रुकावट चला",
+              "जीएसटी विधेयकों से अफ़सरों का गिरफ़्तारी का अधिकार हटेगा, ₹10,000 से कम टैक्स पर नोटिस नहीं",
+              "कोयला मंत्री: चिनाकुड़ी खदान में 61 मज़दूर थे; 42 शव मिले, कड़ी कार्रवाई का वादा",
+              "तृणमूल ने खदान सुरक्षा पर प्रदर्शन किया; कांग्रेस ने दिल्ली की कॉलोनियों के लिए पक्के अधिकार माँगे"
+            ]
+          },
+          "source": {
+            "name": "The Federal",
+            "url": "https://thefederal.com/category/news/parliament-winter-session-live-gst-delhi-laws-and-anti-doping-bills-on-agenda-267122"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Under the GST bills, no demand notice would be sent for tax below how much?",
+                "hi": "जीएसटी विधेयकों के तहत कितने से कम टैक्स पर माँग का नोटिस नहीं भेजा जाएगा?"
+              },
+              "options": {
+                "en": [
+                  "₹10,000",
+                  "₹1,000",
+                  "₹1 lakh"
+                ],
+                "hi": [
+                  "₹10,000",
+                  "₹1,000",
+                  "₹1 लाख"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "In which state is the Chinakuri coal mine?",
+                "hi": "चिनाकुड़ी कोयला खदान किस राज्य में है?"
+              },
+              "options": {
+                "en": [
+                  "Jharkhand",
+                  "Chhattisgarh",
+                  "West Bengal"
+                ],
+                "hi": [
+                  "झारखंड",
+                  "छत्तीसगढ़",
+                  "पश्चिम बंगाल"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How many workers were inside the mine at the time of the blast?",
+                "hi": "धमाके के समय खदान में कितने मज़दूर थे?"
+              },
+              "options": {
+                "en": [
+                  "36",
+                  "61",
+                  "83"
+                ],
+                "hi": [
+                  "36",
+                  "61",
+                  "83"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-b",
+          "unlock": "2026-12-24",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📈",
+          "title": {
+            "en": "Sensex ends two-day fall as oil gets cheaper; rupee slips again",
+            "hi": "तेल सस्ता होने से सेंसेक्स की दो दिन की गिरावट थमी; रुपया फिर फिसला"
+          },
+          "body": {
+            "en": "The share market rose on Wednesday after two days of losses. The Sensex closed at 82,965, up 134 points, and the Nifty ended at 25,526, up 61 points. Markets opened weak and stayed in the red for most of the day, but late buying lifted them.\n\nThe main reason was cheaper crude oil. Oil prices fell more than 2% after US President Donald Trump said there was no immediate plan for military action against Iran. India buys most of its oil from abroad, so cheaper oil helps keep prices and the import bill in check.\n\nShares of Bajaj Finance, Hindustan Unilever, ITC and Titan gained. IT companies fell, with Tech Mahindra the biggest loser. Maruti Suzuki also slipped after it said a fire at a parts supplier could cut production by about 35,000 cars.\n\nThe rupee weakened for the sixth day in a row and closed near 92.85 to the US dollar.\n\nMarkets will be closed on Friday for Christmas.",
+            "hi": "दो दिन के नुकसान के बाद बुधवार को शेयर बाज़ार चढ़ा। सेंसेक्स 134 अंक बढ़कर 82,965 पर और निफ़्टी 61 अंक बढ़कर 25,526 पर बंद हुआ। बाज़ार कमज़ोर खुला था और दिन भर ज़्यादातर नीचे रहा, लेकिन आख़िरी घंटों की ख़रीदारी ने उसे ऊपर उठा दिया।\n\nसबसे बड़ी वजह कच्चे तेल का सस्ता होना रहा। अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप के यह कहने के बाद कि ईरान पर फ़िलहाल सैन्य कार्रवाई की कोई योजना नहीं है, तेल के दाम 2% से ज़्यादा गिर गए। भारत अपना ज़्यादातर तेल बाहर से ख़रीदता है, इसलिए सस्ता तेल महँगाई और आयात के बिल को काबू में रखने में मदद करता है।\n\nबजाज फ़ाइनेंस, हिंदुस्तान यूनिलीवर, आईटीसी और टाइटन के शेयर चढ़े। आईटी कंपनियाँ गिरीं, जिनमें टेक महिंद्रा सबसे ज़्यादा टूटा। मारुति सुज़ुकी भी फिसली, क्योंकि कंपनी ने बताया कि एक पुर्ज़े बनाने वाली कंपनी में आग लगने से उसका उत्पादन लगभग 35,000 गाड़ियाँ कम हो सकता है।\n\nरुपया लगातार छठे दिन कमज़ोर हुआ और डॉलर के मुक़ाबले लगभग 92.85 पर बंद हुआ।\n\nक्रिसमस के कारण शुक्रवार को बाज़ार बंद रहेंगे।"
+          },
+          "points": {
+            "en": [
+              "Sensex up 134 points to 82,965; Nifty at 25,526",
+              "Crude oil fell over 2%, easing worries about prices",
+              "IT shares fell; Maruti expects about 35,000 fewer cars after a supplier fire",
+              "Rupee fell for a sixth day to about 92.85 per dollar"
+            ],
+            "hi": [
+              "सेंसेक्स 134 अंक बढ़कर 82,965 पर; निफ़्टी 25,526 पर",
+              "कच्चा तेल 2% से ज़्यादा सस्ता हुआ, महँगाई की चिंता घटी",
+              "आईटी शेयर गिरे; सप्लायर के यहाँ आग से मारुति को लगभग 35,000 गाड़ियाँ कम बनने का अंदेशा",
+              "रुपया लगातार छठे दिन गिरकर डॉलर के मुक़ाबले लगभग 92.85 पर"
+            ]
+          },
+          "source": {
+            "name": "The Indian Wire",
+            "url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where did the Sensex close on Wednesday?",
+                "hi": "बुधवार को सेंसेक्स कहाँ बंद हुआ?"
+              },
+              "options": {
+                "en": [
+                  "80,134",
+                  "84,500",
+                  "82,965"
+                ],
+                "hi": [
+                  "80,134",
+                  "84,500",
+                  "82,965"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "What was the main reason for the market's rise?",
+                "hi": "बाज़ार के चढ़ने की मुख्य वजह क्या थी?"
+              },
+              "options": {
+                "en": [
+                  "Crude oil got cheaper",
+                  "The RBI cut interest rates",
+                  "The rupee grew stronger"
+                ],
+                "hi": [
+                  "कच्चा तेल सस्ता हुआ",
+                  "आरबीआई ने ब्याज दरें घटाईं",
+                  "रुपया मज़बूत हुआ"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Why will markets be closed on Friday?",
+                "hi": "शुक्रवार को बाज़ार क्यों बंद रहेंगे?"
+              },
+              "options": {
+                "en": [
+                  "A national election",
+                  "Christmas",
+                  "A bank strike"
+                ],
+                "hi": [
+                  "राष्ट्रीय चुनाव",
+                  "क्रिसमस",
+                  "बैंक हड़ताल"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-c",
+          "unlock": "2026-12-24",
+          "category": {
+            "en": "Region",
+            "hi": "क्षेत्र"
+          },
+          "icon": "🏙️",
+          "title": {
+            "en": "Ambala city council meets after five months; stray dogs and sewerage raised",
+            "hi": "अंबाला नगर निगम की बैठक पाँच महीने बाद; आवारा कुत्ते और सीवरेज का मुद्दा उठा"
+          },
+          "body": {
+            "en": "The Ambala City Municipal Corporation held a house meeting on Wednesday, its first in five months. Mayor Akshita Saini and the Municipal Commissioner were present.\n\nEight items on the agenda were passed in about 25 minutes. After that, BJP members walked out of the meeting. Opposition members called this an insult to the house and complained to the mayor. The BJP members came back after the mayor stepped in.\n\nThe meeting went on for about two hours. Members from both sides questioned officials about sewerage, cleanliness, a shortage of electricity staff, and not being told about development works in their wards.\n\nWard 8 member Gunjeet Kaur showed photographs and said five stray dogs had surrounded and bitten a person. She asked for a quick solution. The commissioner said a dog shelter would be built. When asked where it would be and what it would have, he said a proposal and a cost estimate would be prepared first.",
+            "hi": "अंबाला शहर नगर निगम की सदन बैठक बुधवार को हुई, जो पाँच महीने में पहली बैठक थी। मेयर अक्षिता सैनी और नगर निगम आयुक्त मौजूद थे।\n\nएजेंडे के आठ प्रस्ताव लगभग 25 मिनट में पास हो गए। इसके बाद भाजपा के पार्षद बैठक से उठकर चले गए। विपक्षी पार्षदों ने इसे सदन का अपमान बताया और मेयर से शिकायत की। मेयर के दख़ल के बाद भाजपा पार्षद लौट आए।\n\nबैठक लगभग दो घंटे चली। दोनों तरफ़ के पार्षदों ने सीवरेज, सफ़ाई, बिजली कर्मचारियों की कमी, और अपने वार्ड में होने वाले विकास कामों की जानकारी न मिलने पर अफ़सरों से सवाल किए।\n\nवार्ड 8 की पार्षद गुनजीत कौर ने तस्वीरें दिखाईं और बताया कि पाँच आवारा कुत्तों ने एक व्यक्ति को घेरकर काट लिया। उन्होंने जल्द हल की माँग की। आयुक्त ने कहा कि कुत्तों के लिए शेल्टर बनाया जाएगा। जब पूछा गया कि यह कहाँ बनेगा और इसमें क्या सुविधाएँ होंगी, तो उन्होंने कहा कि पहले प्रस्ताव और ख़र्च का अनुमान तैयार होगा।"
+          },
+          "points": {
+            "en": [
+              "First house meeting of the Ambala City corporation in five months",
+              "Eight agenda items passed in about 25 minutes; BJP members walked out, then returned",
+              "Members raised sewerage, cleanliness and a shortage of electricity staff",
+              "Commissioner says a shelter for stray dogs will be built"
+            ],
+            "hi": [
+              "अंबाला शहर नगर निगम की पाँच महीने में पहली सदन बैठक",
+              "आठ प्रस्ताव लगभग 25 मिनट में पास; भाजपा पार्षद उठकर गए, फिर लौटे",
+              "पार्षदों ने सीवरेज, सफ़ाई और बिजली कर्मचारियों की कमी का मुद्दा उठाया",
+              "आयुक्त ने कहा, आवारा कुत्तों के लिए शेल्टर बनेगा"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/eight-agenda-items-passed-in-25-minutes-opposition-outraged-as-bjp-councillors-walk-out-ambala-news-c-36-1-amb1002-174505-2026-12-24"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How long had it been since the council's last house meeting?",
+                "hi": "नगर निगम की पिछली सदन बैठक को कितना समय हो गया था?"
+              },
+              "options": {
+                "en": [
+                  "Five months",
+                  "One year",
+                  "Two weeks"
+                ],
+                "hi": [
+                  "पाँच महीने",
+                  "एक साल",
+                  "दो हफ़्ते"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "How many agenda items were passed in about 25 minutes?",
+                "hi": "लगभग 25 मिनट में कितने प्रस्ताव पास हुए?"
+              },
+              "options": {
+                "en": [
+                  "Three",
+                  "Eight",
+                  "Twenty"
+                ],
+                "hi": [
+                  "तीन",
+                  "आठ",
+                  "बीस"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "What did the commissioner say would be built?",
+                "hi": "आयुक्त ने क्या बनाने की बात कही?"
+              },
+              "options": {
+                "en": [
+                  "A new bus stand",
+                  "A sewage plant",
+                  "A shelter for stray dogs"
+                ],
+                "hi": [
+                  "नया बस अड्डा",
+                  "सीवरेज प्लांट",
+                  "आवारा कुत्तों के लिए शेल्टर"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-d",
+          "unlock": "2026-12-24",
+          "category": {
+            "en": "Sport",
+            "hi": "खेल"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Mandhana and Shafali hit hundreds as India women sweep South Africa 3-0",
+            "hi": "मंधाना और शेफ़ाली के शतक, भारतीय महिलाओं ने दक्षिण अफ़्रीका का 3-0 से सफ़ाया किया"
+          },
+          "body": {
+            "en": "India's women won the third and last one-day match against South Africa in Bloemfontein by 154 runs, taking the series 3-0. India had already won the series with the second match.\n\nBatting first, India made 378 for 5 in 50 overs. Both openers scored big hundreds. Smriti Mandhana made 137 from 117 balls and Shafali Verma made 131 from 119 balls.\n\nIt was Mandhana's 15th hundred in one-day internationals. That equals the record of former Australia captain Meg Lanning for the most hundreds in women's ODIs.\n\nChasing 379, South Africa were all out for 224 in 38.3 overs.\n\nShafali Verma was named player of the match and also player of the series.\n\nIt is a strong end to the year for the women's team, which has now beaten South Africa in every match of the series on their home ground.",
+            "hi": "भारत की महिला टीम ने ब्लोमफ़ोंटेन में दक्षिण अफ़्रीका के ख़िलाफ़ तीसरा और आख़िरी वनडे 154 रन से जीतकर सीरीज़ 3-0 से अपने नाम की। भारत दूसरे मैच के साथ ही सीरीज़ जीत चुका था।\n\nपहले बल्लेबाज़ी करते हुए भारत ने 50 ओवर में 5 विकेट पर 378 रन बनाए। दोनों सलामी बल्लेबाज़ों ने बड़े शतक लगाए। स्मृति मंधाना ने 117 गेंदों पर 137 और शेफ़ाली वर्मा ने 119 गेंदों पर 131 रन बनाए।\n\nयह मंधाना का वनडे में 15वाँ शतक था। इसके साथ उन्होंने महिला वनडे में सबसे ज़्यादा शतकों के ऑस्ट्रेलिया की पूर्व कप्तान मेग लैनिंग के रिकॉर्ड की बराबरी कर ली।\n\n379 रन का पीछा करते हुए दक्षिण अफ़्रीका की टीम 38.3 ओवर में 224 रन पर ऑल आउट हो गई।\n\nशेफ़ाली वर्मा को प्लेयर ऑफ़ द मैच के साथ प्लेयर ऑफ़ द सीरीज़ भी चुना गया।\n\nमहिला टीम के लिए यह साल का शानदार अंत है। टीम ने दक्षिण अफ़्रीका को उसी के घर में सीरीज़ के हर मैच में हराया।"
+          },
+          "points": {
+            "en": [
+              "India women won the third ODI by 154 runs and the series 3-0",
+              "India scored 378 for 5; South Africa were all out for 224",
+              "Mandhana's 15th ODI hundred equals Meg Lanning's record",
+              "Shafali Verma (131) was player of the match and of the series"
+            ],
+            "hi": [
+              "भारतीय महिलाओं ने तीसरा वनडे 154 रन से और सीरीज़ 3-0 से जीती",
+              "भारत ने 5 विकेट पर 378 रन बनाए; दक्षिण अफ़्रीका 224 पर ऑल आउट",
+              "मंधाना के 15वें वनडे शतक से मेग लैनिंग के रिकॉर्ड की बराबरी",
+              "शेफ़ाली वर्मा (131) प्लेयर ऑफ़ द मैच और प्लेयर ऑफ़ द सीरीज़"
+            ]
+          },
+          "source": {
+            "name": "All India Radio News",
+            "url": "https://newsonair.gov.in/india-wins-3-match-odi-series-against-south-africa-3-0/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "By how many runs did India win the third match?",
+                "hi": "भारत ने तीसरा मैच कितने रन से जीता?"
+              },
+              "options": {
+                "en": [
+                  "54 runs",
+                  "154 runs",
+                  "254 runs"
+                ],
+                "hi": [
+                  "54 रन",
+                  "154 रन",
+                  "254 रन"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Whose record did Smriti Mandhana equal?",
+                "hi": "स्मृति मंधाना ने किसके रिकॉर्ड की बराबरी की?"
+              },
+              "options": {
+                "en": [
+                  "Mithali Raj",
+                  "Ellyse Perry",
+                  "Meg Lanning"
+                ],
+                "hi": [
+                  "मिताली राज",
+                  "एलिस पेरी",
+                  "मेग लैनिंग"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Who was named player of the series?",
+                "hi": "प्लेयर ऑफ़ द सीरीज़ किसे चुना गया?"
+              },
+              "options": {
+                "en": [
+                  "Shafali Verma",
+                  "Smriti Mandhana",
+                  "Harmanpreet Kaur"
+                ],
+                "hi": [
+                  "शेफ़ाली वर्मा",
+                  "स्मृति मंधाना",
+                  "हरमनप्रीत कौर"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-e",
+          "unlock": "2026-12-24",
+          "category": {
+            "en": "Culture",
+            "hi": "संस्कृति"
+          },
+          "icon": "🎄",
+          "title": {
+            "en": "Christmas Eve today, and 40 years of India's consumer law",
+            "hi": "आज क्रिसमस की पूर्व संध्या, और भारत के उपभोक्ता क़ानून के 40 साल"
+          },
+          "body": {
+            "en": "Today, 24 December, is Christmas Eve. Churches across India will hold midnight Mass, and families will gather, decorate their homes and exchange gifts. Big celebrations are expected in Goa, Mumbai, Delhi, Bengaluru, Kolkata and Shillong. Christmas Day tomorrow is a holiday, and share markets will be closed.\n\nToday is also National Consumer Day. It marks the day in 1986 when the Consumer Protection Act received the President's assent, so this year the law turns 40.\n\nThe law gave ordinary buyers a way to complain about faulty goods, poor services, unfair trade practices and misleading advertisements. In 2019 it was replaced by a newer Consumer Protection Act. The new law also covers online shopping, makes companies responsible for harm caused by their products, allows disputes to be settled through mediation, and set up the Central Consumer Protection Authority.\n\nThe day is a reminder to keep bills, check products, and speak up when something sold is not as promised.",
+            "hi": "आज, 24 दिसंबर, क्रिसमस की पूर्व संध्या है। देश भर के गिरजाघरों में आधी रात की प्रार्थना होगी, और परिवार इकट्ठा होकर घर सजाएँगे और तोहफ़े बाँटेंगे। गोवा, मुंबई, दिल्ली, बेंगलुरु, कोलकाता और शिलॉन्ग में बड़े जश्न की उम्मीद है। कल क्रिसमस की छुट्टी है, और शेयर बाज़ार भी बंद रहेंगे।\n\nआज राष्ट्रीय उपभोक्ता दिवस भी है। 1986 में इसी दिन उपभोक्ता संरक्षण अधिनियम को राष्ट्रपति की मंज़ूरी मिली थी, यानी इस साल यह क़ानून 40 साल का हो गया।\n\nइस क़ानून ने आम ख़रीदारों को ख़राब सामान, घटिया सेवा, अनुचित व्यापार और भ्रामक विज्ञापनों की शिकायत करने का रास्ता दिया। 2019 में इसकी जगह नया उपभोक्ता संरक्षण अधिनियम आया। नया क़ानून ऑनलाइन ख़रीदारी को भी शामिल करता है, अपने उत्पाद से हुए नुकसान के लिए कंपनियों को ज़िम्मेदार ठहराता है, आपसी बातचीत (मध्यस्थता) से विवाद सुलझाने की सुविधा देता है, और इसी से केंद्रीय उपभोक्ता संरक्षण प्राधिकरण बना।\n\nयह दिन याद दिलाता है कि बिल संभालकर रखें, सामान जाँचें, और वादे के मुताबिक़ चीज़ न मिले तो आवाज़ उठाएँ।"
+          },
+          "points": {
+            "en": [
+              "Christmas Eve today: midnight Mass and family celebrations across India",
+              "National Consumer Day marks the 1986 Consumer Protection Act, now 40 years old",
+              "A new law in 2019 added online shopping and product liability",
+              "The 2019 law set up the Central Consumer Protection Authority"
+            ],
+            "hi": [
+              "आज क्रिसमस की पूर्व संध्या: देश भर में आधी रात की प्रार्थना और पारिवारिक जश्न",
+              "राष्ट्रीय उपभोक्ता दिवस 1986 के उपभोक्ता संरक्षण अधिनियम की याद में, जो अब 40 साल का",
+              "2019 के नए क़ानून में ऑनलाइन ख़रीदारी और उत्पाद की ज़िम्मेदारी जुड़ी",
+              "2019 के क़ानून से केंद्रीय उपभोक्ता संरक्षण प्राधिकरण बना"
+            ]
+          },
+          "source": {
+            "name": "Dainik Jagran English",
+            "url": "https://english.dainikjagranmpcg.com/top-stories/december-24-2026-national-consumer-day-christmas-eve-india-vs/article-53766"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "In which year did the first Consumer Protection Act get the President's assent?",
+                "hi": "पहले उपभोक्ता संरक्षण अधिनियम को राष्ट्रपति की मंज़ूरी किस साल मिली?"
+              },
+              "options": {
+                "en": [
+                  "1976",
+                  "1996",
+                  "1986"
+                ],
+                "hi": [
+                  "1976",
+                  "1996",
+                  "1986"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which new area does the 2019 consumer law also cover?",
+                "hi": "2019 का उपभोक्ता क़ानून किस नए क्षेत्र को भी शामिल करता है?"
+              },
+              "options": {
+                "en": [
+                  "Online shopping",
+                  "Income tax",
+                  "Railway tickets only"
+                ],
+                "hi": [
+                  "ऑनलाइन ख़रीदारी",
+                  "आयकर",
+                  "सिर्फ़ रेल टिकट"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which day is celebrated alongside Christmas Eve on 24 December?",
+                "hi": "24 दिसंबर को क्रिसमस की पूर्व संध्या के साथ कौन-सा दिवस मनाया जाता है?"
+              },
+              "options": {
+                "en": [
+                  "Teachers' Day",
+                  "National Consumer Day",
+                  "Republic Day"
+                ],
+                "hi": [
+                  "शिक्षक दिवस",
+                  "राष्ट्रीय उपभोक्ता दिवस",
+                  "गणतंत्र दिवस"
+                ]
+              },
+              "answer": 1
+            }
+          ]
         }
   ],
 
