@@ -4190,6 +4190,476 @@ window.AKK_DATA = {
               "answer": 1
             }
           ]
+        },
+        {
+          "id": "2026-12-25-a",
+          "unlock": "2026-12-25",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Lok Sabha passes three GST bills: no more arrests by GST officers",
+            "hi": "लोकसभा ने तीन GST विधेयक पास किए: GST अफ़सर अब गिरफ़्तारी नहीं कर सकेंगे"
+          },
+          "body": {
+            "en": "On Thursday the Lok Sabha passed three bills that change the GST laws. They follow decisions taken by the GST Council in October.\n\nUnder the changes, GST officers will no longer have the power to arrest people for GST offences. Court cases for tax evasion will be possible only when more than ₹5 crore is involved. The compulsory six-month minimum jail term for some offences is removed, so courts can choose a fine instead. A GST notice will be sent only for amounts of ₹10,000 or more.\n\nFinance Minister Nirmala Sitharaman said the changes will build taxpayers' trust and make business easier. She said a new clause on notices covering several years will end confusion caused by different High Court rulings.\n\nOpposition members welcomed the end of arrest powers but raised concerns. Congress MP Sasikanth Senthil objected to the clause that makes old notices valid with retrospective effect. NCP (SP) MP Supriya Sule asked for safeguards against harsh enforcement, quick refunds and more help for small businesses.\n\nThe bills now go to the Rajya Sabha. Most changes take effect from 1 April 2027.",
+            "hi": "गुरुवार को लोकसभा ने GST क़ानूनों में बदलाव वाले तीन विधेयक पास कर दिए। ये बदलाव अक्टूबर में GST परिषद के फ़ैसलों के आधार पर लाए गए हैं।\n\nनए नियमों के तहत GST अफ़सर अब GST से जुड़े अपराधों में किसी को गिरफ़्तार नहीं कर सकेंगे। टैक्स चोरी का मुक़दमा तभी चलेगा जब रक़म ₹5 करोड़ से ज़्यादा हो। कुछ अपराधों में छह महीने की अनिवार्य न्यूनतम जेल हटा दी गई है, यानी अदालत चाहे तो जुर्माना लगा सकेगी। GST नोटिस अब ₹10,000 या उससे ज़्यादा की रक़म पर ही भेजा जाएगा।\n\nवित्त मंत्री निर्मला सीतारमण ने कहा कि इन बदलावों से करदाताओं का भरोसा बढ़ेगा और कारोबार आसान होगा। उन्होंने कहा कि कई सालों के एक साथ भेजे गए नोटिसों पर नया प्रावधान अलग-अलग हाई कोर्ट के फ़ैसलों से पैदा हुई उलझन ख़त्म करेगा।\n\nविपक्ष के सदस्यों ने गिरफ़्तारी का अधिकार हटाने का स्वागत किया, पर कुछ चिंताएँ भी जताईं। कांग्रेस सांसद शशिकांत सेंथिल ने पुराने नोटिसों को पिछली तारीख़ से वैध बनाने वाले प्रावधान पर आपत्ति की। एनसीपी (एसपी) सांसद सुप्रिया सुले ने मनमानी कार्रवाई से बचाव, जल्दी रिफ़ंड और छोटे कारोबारों को ज़्यादा मदद की माँग की।\n\nअब ये विधेयक राज्यसभा में जाएँगे। ज़्यादातर बदलाव 1 अप्रैल 2027 से लागू होंगे।"
+          },
+          "points": {
+            "en": [
+              "GST officers lose the power to arrest for GST offences",
+              "Prosecution only for tax evasion above ₹5 crore; minimum notice amount ₹10,000",
+              "Government says it builds trust; opposition objects to making old notices valid retrospectively",
+              "Bills now go to the Rajya Sabha; most changes from 1 April 2027"
+            ],
+            "hi": [
+              "GST अफ़सरों से GST अपराधों में गिरफ़्तारी का अधिकार हटा",
+              "मुक़दमा सिर्फ़ ₹5 करोड़ से ज़्यादा की टैक्स चोरी पर; नोटिस की न्यूनतम रक़म ₹10,000",
+              "सरकार के मुताबिक़ भरोसा बढ़ेगा; विपक्ष को पुराने नोटिस पिछली तारीख़ से वैध करने पर आपत्ति",
+              "अब विधेयक राज्यसभा में; ज़्यादातर बदलाव 1 अप्रैल 2027 से"
+            ]
+          },
+          "source": {
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in/latest/economy/story/lok-sabha-passes-three-gst-amendment-bills-arrest-powers-prosecution-threshold-and-tax-notices-in-focus-575574-2026-12-24"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Above what amount of tax evasion will court cases still be possible?",
+                "hi": "कितनी रक़म से ज़्यादा की टैक्स चोरी पर अब भी मुक़दमा चल सकेगा?"
+              },
+              "options": {
+                "en": [
+                  "₹50 lakh",
+                  "₹5 crore",
+                  "₹100 crore"
+                ],
+                "hi": [
+                  "₹50 लाख",
+                  "₹5 करोड़",
+                  "₹100 करोड़"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "What power will GST officers no longer have?",
+                "hi": "GST अफ़सरों के पास अब कौन-सा अधिकार नहीं रहेगा?"
+              },
+              "options": {
+                "en": [
+                  "The power to arrest",
+                  "The power to send notices",
+                  "The power to collect tax"
+                ],
+                "hi": [
+                  "गिरफ़्तारी का अधिकार",
+                  "नोटिस भेजने का अधिकार",
+                  "टैक्स वसूलने का अधिकार"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What is the smallest amount for which a GST notice will be sent?",
+                "hi": "कम से कम कितनी रक़म पर GST नोटिस भेजा जाएगा?"
+              },
+              "options": {
+                "en": [
+                  "₹1,000",
+                  "₹5,000",
+                  "₹10,000"
+                ],
+                "hi": [
+                  "₹1,000",
+                  "₹5,000",
+                  "₹10,000"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-b",
+          "unlock": "2026-12-25",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📉",
+          "title": {
+            "en": "Sensex drops 786 points before the Christmas holiday",
+            "hi": "क्रिसमस की छुट्टी से पहले सेंसेक्स 786 अंक गिरा"
+          },
+          "body": {
+            "en": "Share prices fell sharply on Thursday, the last trading day before Christmas. The Sensex lost 786 points, almost 1%, and closed at 82,179. The Nifty fell 246 points to 25,280.\n\nThe main worry came from America. Prices there are still rising fast, and traders now expect the US central bank may raise interest rates again in January. Such fears often make foreign investors cautious about markets like India. The price of Brent crude oil also stayed close to 90 dollars a barrel, which is costly for India because it buys most of its oil from abroad.\n\nEvery sector ended lower. Property, IT and FMCG companies, which make everyday goods like soap and biscuits, fell about 2% each. Tech Mahindra, Hindustan Unilever and Bharti Airtel were among the biggest losers. Adani Enterprises and Bajaj Auto were among the few that gained.\n\nThe rupee also weakened by 8 paise to 92.93 against the US dollar.\n\nMarkets are closed today, 25 December, for Christmas, and trading resumes on Monday.",
+            "hi": "गुरुवार को, क्रिसमस से पहले के आख़िरी कारोबारी दिन, शेयर बाज़ार में तेज़ गिरावट रही। सेंसेक्स 786 अंक, यानी क़रीब 1%, गिरकर 82,179 पर बंद हुआ। निफ़्टी 246 अंक टूटकर 25,280 पर आ गया।\n\nसबसे बड़ी चिंता अमेरिका से आई। वहाँ महँगाई अब भी तेज़ी से बढ़ रही है, और कारोबारियों को लगता है कि अमेरिकी केंद्रीय बैंक जनवरी में फिर ब्याज दरें बढ़ा सकता है। ऐसे डर से विदेशी निवेशक अक्सर भारत जैसे बाज़ारों में सावधानी बरतते हैं। ब्रेंट कच्चा तेल भी क़रीब 90 डॉलर प्रति बैरल पर बना रहा, जो भारत के लिए महँगा है क्योंकि भारत अपना ज़्यादातर तेल बाहर से ख़रीदता है।\n\nहर सेक्टर नीचे बंद हुआ। प्रॉपर्टी, IT और FMCG, यानी साबुन-बिस्कुट जैसी रोज़मर्रा की चीज़ें बनाने वाली कंपनियाँ, क़रीब 2-2% गिरीं। टेक महिंद्रा, हिंदुस्तान यूनिलीवर और भारती एयरटेल सबसे ज़्यादा गिरने वालों में रहे। अदाणी एंटरप्राइज़ेज़ और बजाज ऑटो उन गिने-चुने शेयरों में थे जो चढ़े।\n\nरुपया भी 8 पैसे कमज़ोर होकर डॉलर के मुक़ाबले 92.93 पर पहुँच गया।\n\nआज, 25 दिसंबर, क्रिसमस की वजह से बाज़ार बंद हैं, और कारोबार सोमवार को फिर शुरू होगा।"
+          },
+          "points": {
+            "en": [
+              "Sensex fell 786 points to 82,179; Nifty closed at 25,280",
+              "Fear of another US interest rate rise and oil near 90 dollars weighed on shares",
+              "All sectors fell; property, IT and FMCG down about 2% each",
+              "Rupee weakened to 92.93; markets shut today for Christmas"
+            ],
+            "hi": [
+              "सेंसेक्स 786 अंक गिरकर 82,179 पर; निफ़्टी 25,280 पर बंद",
+              "अमेरिका में फिर ब्याज दर बढ़ने का डर और 90 डॉलर के क़रीब तेल से शेयरों पर दबाव",
+              "सभी सेक्टर गिरे; प्रॉपर्टी, IT और FMCG क़रीब 2-2% नीचे",
+              "रुपया कमज़ोर होकर 92.93 पर; आज क्रिसमस पर बाज़ार बंद"
+            ]
+          },
+          "source": {
+            "name": "HDFC Sky",
+            "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where did the Sensex close on Thursday?",
+                "hi": "गुरुवार को सेंसेक्स कहाँ बंद हुआ?"
+              },
+              "options": {
+                "en": [
+                  "85,500",
+                  "79,900",
+                  "82,179"
+                ],
+                "hi": [
+                  "85,500",
+                  "79,900",
+                  "82,179"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "What worry from America pushed shares down?",
+                "hi": "अमेरिका से जुड़ी किस चिंता ने शेयरों को नीचे धकेला?"
+              },
+              "options": {
+                "en": [
+                  "A possible new interest rate rise",
+                  "A bank strike",
+                  "A ban on Indian goods"
+                ],
+                "hi": [
+                  "ब्याज दरें फिर बढ़ने की आशंका",
+                  "बैंक हड़ताल",
+                  "भारतीय सामान पर रोक"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Why are share markets closed today?",
+                "hi": "आज शेयर बाज़ार क्यों बंद हैं?"
+              },
+              "options": {
+                "en": [
+                  "Diwali",
+                  "Christmas",
+                  "An election"
+                ],
+                "hi": [
+                  "दिवाली",
+                  "क्रिसमस",
+                  "चुनाव"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-c",
+          "unlock": "2026-12-25",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🙏",
+          "title": {
+            "en": "Three-day Shaheedi Jor Mela begins today at Dosadka near Ambala",
+            "hi": "अंबाला के दोसड़का में आज से तीन दिन का शहीदी जोड़ मेला"
+          },
+          "body": {
+            "en": "A three-day Shaheedi Jor Mela begins today, 25 December, at the Yadgar Gurdwara of Baba Zorawar Singh and Baba Fateh Singh in Dosadka, in the Mulana area of Ambala district.\n\nThe mela remembers the martyrdom of the younger Sahibzade, the two young sons of Guru Gobind Singh, and of their grandmother Mata Gujri. The gurdwara committee expects thousands of devotees from Haryana, Punjab and Uttar Pradesh.\n\nToday a large nagar kirtan, a religious procession, will leave the gurdwara and pass through several villages and markets before ending at Maujgarh. Gatka teams will show the traditional Sikh martial art along the way.\n\nTomorrow there will be amrit sanchar, a turban-tying competition, a poetry competition and a blood donation camp.\n\nOn 27 December a free health check-up camp will be held at the charitable hospital in Dosadka. The same day a large kirtan darbar will take place, with dhadi singers and preachers reciting gurbani and telling the history of the martyrdom.",
+            "hi": "अंबाला ज़िले के मुलाना क्षेत्र में दोसड़का के यादगार गुरुद्वारा बाबा ज़ोरावर सिंह, बाबा फ़तेह सिंह में आज, 25 दिसंबर, से तीन दिन का शहीदी जोड़ मेला शुरू हो रहा है।\n\nयह मेला छोटे साहिबज़ादों, यानी गुरु गोबिंद सिंह जी के दो छोटे बेटों, और उनकी दादी माता गुजरी जी की शहादत की याद में होता है। गुरुद्वारा कमेटी को हरियाणा, पंजाब और उत्तर प्रदेश से हज़ारों श्रद्धालुओं के आने की उम्मीद है।\n\nआज गुरुद्वारे से एक विशाल नगर कीर्तन निकलेगा, जो कई गाँवों और बाज़ारों से होते हुए मौजगढ़ में समाप्त होगा। रास्ते में गतका दल सिखों की पारंपरिक युद्ध-कला का प्रदर्शन करेंगे।\n\nकल अमृत संचार, सुंदर दस्तार (पगड़ी बाँधने) की प्रतियोगिता, कविता प्रतियोगिता और रक्तदान शिविर होगा।\n\n27 दिसंबर को दोसड़का के चैरिटेबल अस्पताल में मुफ़्त स्वास्थ्य जाँच शिविर लगेगा। उसी दिन बड़ा कीर्तन दरबार सजेगा, जिसमें ढाडी जत्थे और कथावाचक गुरबाणी कीर्तन करेंगे और शहादत का इतिहास सुनाएँगे।"
+          },
+          "points": {
+            "en": [
+              "Three-day mela at Dosadka, Mulana area of Ambala, from 25 to 27 December",
+              "It remembers the martyrdom of Guru Gobind Singh's younger sons and Mata Gujri",
+              "Nagar kirtan today from Dosadka to Maujgarh, with gatka displays",
+              "Blood donation camp tomorrow; free health check-up and kirtan darbar on 27 December"
+            ],
+            "hi": [
+              "अंबाला के मुलाना क्षेत्र के दोसड़का में 25 से 27 दिसंबर तक तीन दिन का मेला",
+              "गुरु गोबिंद सिंह जी के छोटे साहिबज़ादों और माता गुजरी जी की शहादत की याद",
+              "आज दोसड़का से मौजगढ़ तक नगर कीर्तन, गतका प्रदर्शन के साथ",
+              "कल रक्तदान शिविर; 27 दिसंबर को मुफ़्त स्वास्थ्य जाँच और कीर्तन दरबार"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/three-day-shaheedi-jorh-mela-to-be-held-at-dosadka-starting-december-25-ambala-news-c-36-1-amb1001-174456-2026-12-23"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Whose martyrdom does the Dosadka mela remember?",
+                "hi": "दोसड़का का मेला किसकी शहादत की याद में होता है?"
+              },
+              "options": {
+                "en": [
+                  "Bhagat Singh and his friends",
+                  "Guru Gobind Singh's younger sons and Mata Gujri",
+                  "Soldiers of the 1965 war"
+                ],
+                "hi": [
+                  "भगत सिंह और उनके साथी",
+                  "गुरु गोबिंद सिंह जी के छोटे साहिबज़ादे और माता गुजरी जी",
+                  "1965 के युद्ध के सैनिक"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Where does today's nagar kirtan end?",
+                "hi": "आज का नगर कीर्तन कहाँ समाप्त होगा?"
+              },
+              "options": {
+                "en": [
+                  "Maujgarh",
+                  "Ambala Cantt",
+                  "Kurukshetra"
+                ],
+                "hi": [
+                  "मौजगढ़",
+                  "अंबाला छावनी",
+                  "कुरुक्षेत्र"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which camp is planned for tomorrow, 26 December?",
+                "hi": "कल, 26 दिसंबर, को कौन-सा शिविर लगेगा?"
+              },
+              "options": {
+                "en": [
+                  "An eye surgery camp",
+                  "A vaccination camp",
+                  "A blood donation camp"
+                ],
+                "hi": [
+                  "आँखों के ऑपरेशन का शिविर",
+                  "टीकाकरण शिविर",
+                  "रक्तदान शिविर"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-d",
+          "unlock": "2026-12-25",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Ishan Kishan's 82 wins India the T20 series against Sri Lanka",
+            "hi": "ईशान किशन के 82 रनों से भारत ने श्रीलंका से T20 सीरीज़ जीती"
+          },
+          "body": {
+            "en": "India beat Sri Lanka by 30 runs in the second T20 match in Cuttack on Thursday. With a 2-0 lead in the three-match series, India have won the series with one game to spare.\n\nSri Lanka won the toss and asked India to bat. India lost early wickets, including captain Shreyas Iyer for a duck, but wicketkeeper-batter Ishan Kishan held the innings together. He hit 82 runs from 54 balls and was named Player of the Match. Tilak Varma made 30, and Kishan and Shivam Dube added 50 runs together late in the innings. India finished on 191 for 8.\n\nSri Lanka fought back through Kamindu Mendis and Dasun Shanaka, and Tharindu Ratnayake scored an unbeaten 50 at the end. But they could reach only 161 for 7. Arshdeep Singh took two wickets.\n\nKishan now has 1,343 international T20 runs in 2026, the most by a batter from a top cricket nation in one calendar year. India have not lost a home T20 series for seven years.\n\nThe last match is in Pune on Sunday, 27 December.",
+            "hi": "गुरुवार को कटक में दूसरे T20 मैच में भारत ने श्रीलंका को 30 रन से हरा दिया। तीन मैचों की सीरीज़ में 2-0 की बढ़त के साथ भारत ने एक मैच बाक़ी रहते सीरीज़ जीत ली।\n\nश्रीलंका ने टॉस जीतकर भारत को बल्लेबाज़ी दी। भारत ने शुरू में कुछ विकेट जल्दी गँवाए, कप्तान श्रेयस अय्यर भी शून्य पर आउट हुए, लेकिन विकेटकीपर-बल्लेबाज़ ईशान किशन ने पारी संभाली। उन्होंने 54 गेंदों पर 82 रन बनाए और 'प्लेयर ऑफ़ द मैच' चुने गए। तिलक वर्मा ने 30 रन जोड़े, और आख़िरी ओवरों में किशन और शिवम दुबे ने मिलकर 50 रन जोड़े। भारत ने 8 विकेट पर 191 रन बनाए।\n\nश्रीलंका की ओर से कमिंदु मेंडिस और दसुन शनाका ने मुक़ाबला किया, और आख़िर में थरिंदु रत्नायके ने नाबाद 50 रन बनाए। फिर भी टीम 7 विकेट पर 161 रन तक ही पहुँच सकी। अर्शदीप सिंह ने दो विकेट लिए।\n\nकिशन के अब 2026 में अंतरराष्ट्रीय T20 में 1,343 रन हो गए हैं, जो किसी बड़े क्रिकेट देश के बल्लेबाज़ के एक कैलेंडर साल में सबसे ज़्यादा हैं। भारत सात साल से घर में कोई T20 सीरीज़ नहीं हारा है।\n\nआख़िरी मैच रविवार, 27 दिसंबर को पुणे में होगा।"
+          },
+          "points": {
+            "en": [
+              "India beat Sri Lanka by 30 runs in Cuttack and lead the series 2-0",
+              "Ishan Kishan scored 82 off 54 balls and was Player of the Match",
+              "India made 191 for 8; Sri Lanka reached 161 for 7",
+              "Third and final match in Pune on 27 December"
+            ],
+            "hi": [
+              "कटक में भारत ने श्रीलंका को 30 रन से हराया, सीरीज़ में 2-0 की बढ़त",
+              "ईशान किशन ने 54 गेंदों पर 82 रन बनाए, बने 'प्लेयर ऑफ़ द मैच'",
+              "भारत 191/8; श्रीलंका 161/7 तक ही पहुँचा",
+              "तीसरा और आख़िरी मैच 27 दिसंबर को पुणे में"
+            ]
+          },
+          "source": {
+            "name": "ESPNcricinfo",
+            "url": "https://www.espn.com/cricket/series/24286/report/1529239/india-vs-sri-lanka-2nd-t20i-24286"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many runs did Ishan Kishan score?",
+                "hi": "ईशान किशन ने कितने रन बनाए?"
+              },
+              "options": {
+                "en": [
+                  "64",
+                  "82",
+                  "101"
+                ],
+                "hi": [
+                  "64",
+                  "82",
+                  "101"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "In which city was the second T20 match played?",
+                "hi": "दूसरा T20 मैच किस शहर में खेला गया?"
+              },
+              "options": {
+                "en": [
+                  "Cuttack",
+                  "Pune",
+                  "Kolkata"
+                ],
+                "hi": [
+                  "कटक",
+                  "पुणे",
+                  "कोलकाता"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "By how many runs did India win?",
+                "hi": "भारत कितने रन से जीता?"
+              },
+              "options": {
+                "en": [
+                  "10 runs",
+                  "55 runs",
+                  "30 runs"
+                ],
+                "hi": [
+                  "10 रन",
+                  "55 रन",
+                  "30 रन"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-e",
+          "unlock": "2026-12-25",
+          "category": {
+            "en": "Festivals",
+            "hi": "त्योहार"
+          },
+          "icon": "⭐",
+          "title": {
+            "en": "Christmas today, also marked as Good Governance Day",
+            "hi": "आज क्रिसमस, साथ ही सुशासन दिवस भी"
+          },
+          "body": {
+            "en": "Merry Christmas! Today, 25 December, Christians across India celebrate the birth of Jesus Christ. After midnight prayers, families visit churches, share cake and sweets, and meet friends and neighbours. Many people of other faiths join in too, and cities like Goa, Mumbai, Kolkata and Shillong are lit up with stars and lights.\n\nToday is also Good Governance Day, or Sushasan Diwas. It marks the birth anniversary of former Prime Minister Atal Bihari Vajpayee, who was born on this day in 1924 in Gwalior. The day was first observed in 2014.\n\nThe day ends Good Governance Week, held from 18 to 25 December. During the week, central and state offices and district officials hold camps to solve people's complaints. This year a campaign called \"Prashasan Gaon Ki Ore\", meaning administration goes to the village, has been held in around 800 districts.\n\n25 December is also the birth anniversary of educationist Madan Mohan Malaviya, the founder of Banaras Hindu University.\n\nAll government offices, banks and schools are closed today for the Christmas holiday.",
+            "hi": "क्रिसमस की शुभकामनाएँ! आज, 25 दिसंबर को, देश भर के ईसाई ईसा मसीह का जन्मदिन मना रहे हैं। आधी रात की प्रार्थना के बाद परिवार गिरजाघर जाते हैं, केक और मिठाइयाँ बाँटते हैं, और दोस्तों-पड़ोसियों से मिलते हैं। दूसरे धर्मों के बहुत से लोग भी इसमें शामिल होते हैं, और गोवा, मुंबई, कोलकाता और शिलॉन्ग जैसे शहर सितारों और रोशनी से जगमगा उठते हैं।\n\nआज सुशासन दिवस भी है। यह पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती पर मनाया जाता है, जिनका जन्म 1924 में इसी दिन ग्वालियर में हुआ था। यह दिवस पहली बार 2014 में मनाया गया था।\n\nइसी दिन 18 से 25 दिसंबर तक चला सुशासन सप्ताह पूरा होता है। इस हफ़्ते में केंद्र और राज्यों के दफ़्तर और ज़िला अधिकारी लोगों की शिकायतें सुलझाने के लिए शिविर लगाते हैं। इस साल 'प्रशासन गाँव की ओर' नाम का अभियान क़रीब 800 ज़िलों में चलाया गया।\n\n25 दिसंबर शिक्षाविद् मदन मोहन मालवीय की भी जयंती है, जिन्होंने बनारस हिंदू विश्वविद्यालय की स्थापना की थी।\n\nक्रिसमस की छुट्टी के कारण आज सरकारी दफ़्तर, बैंक और स्कूल बंद हैं।"
+          },
+          "points": {
+            "en": [
+              "Christmas today: church prayers, cake and celebrations across India",
+              "Good Governance Day marks Atal Bihari Vajpayee's birth anniversary (born 1924, Gwalior)",
+              "Good Governance Week ran 18–25 December, with complaint camps in about 800 districts",
+              "Also the birth anniversary of Madan Mohan Malaviya, founder of BHU"
+            ],
+            "hi": [
+              "आज क्रिसमस: देश भर में गिरजाघरों में प्रार्थना, केक और जश्न",
+              "सुशासन दिवस अटल बिहारी वाजपेयी की जयंती पर (जन्म 1924, ग्वालियर)",
+              "18 से 25 दिसंबर तक सुशासन सप्ताह, क़रीब 800 ज़िलों में शिकायत शिविर",
+              "आज BHU के संस्थापक मदन मोहन मालवीय की भी जयंती"
+            ]
+          },
+          "source": {
+            "name": "Vajiram & Ravi",
+            "url": "https://vajiramandravi.com/current-affairs/good-governance-day-2026/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Whose birth anniversary is marked as Good Governance Day?",
+                "hi": "सुशासन दिवस किसकी जयंती पर मनाया जाता है?"
+              },
+              "options": {
+                "en": [
+                  "Atal Bihari Vajpayee",
+                  "Lal Bahadur Shastri",
+                  "Indira Gandhi"
+                ],
+                "hi": [
+                  "अटल बिहारी वाजपेयी",
+                  "लाल बहादुर शास्त्री",
+                  "इंदिरा गांधी"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "In which year was Good Governance Day first observed?",
+                "hi": "सुशासन दिवस पहली बार किस साल मनाया गया?"
+              },
+              "options": {
+                "en": [
+                  "2004",
+                  "2019",
+                  "2014"
+                ],
+                "hi": [
+                  "2004",
+                  "2019",
+                  "2014"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which university did Madan Mohan Malaviya found?",
+                "hi": "मदन मोहन मालवीय ने किस विश्वविद्यालय की स्थापना की?"
+              },
+              "options": {
+                "en": [
+                  "Delhi University",
+                  "Banaras Hindu University",
+                  "Aligarh Muslim University"
+                ],
+                "hi": [
+                  "दिल्ली विश्वविद्यालय",
+                  "बनारस हिंदू विश्वविद्यालय",
+                  "अलीगढ़ मुस्लिम विश्वविद्यालय"
+                ]
+              },
+              "answer": 1
+            }
+          ]
         }
   ],
 
