@@ -4660,6 +4660,476 @@ window.AKK_DATA = {
               "answer": 1
             }
           ]
+        },
+        {
+          "id": "2026-12-26-a",
+          "unlock": "2026-12-26",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Lok Sabha sets a record: 154 private members' bills in one day",
+            "hi": "लोकसभा में रिकॉर्ड: एक दिन में 154 निजी विधेयक पेश"
+          },
+          "body": {
+            "en": "The Lok Sabha set a new record on Thursday, 24 December, when members introduced 154 private members' bills in a single sitting. The earlier record was 145 bills, on 3 December 2021. Speaker Om Birla was in the chair.\n\nA private member's bill is a proposed law brought by an MP who is not a minister. MPs from different parties use these bills to draw attention to issues they care about.\n\nThis time the bills covered many subjects: a legal guarantee of crop prices (MSP), crop insurance, rules for artificial intelligence, children's safety online, cancer care, mental health, care of senior citizens, saving rivers, free city buses and rules for coaching centres. A Congress MP brought a bill to treat snakebite as a serious disease, to cut deaths from it. Other MPs asked for protection for lawyers.\n\nVery few such bills become law. Only 14 have done so since Independence, the last one in 1970. Most are withdrawn, often after the government responds to the issue raised.\n\nThe winter session of Parliament ends on 30 December.",
+            "hi": "गुरुवार, 24 दिसंबर को लोकसभा में नया रिकॉर्ड बना। एक ही बैठक में सांसदों ने 154 निजी विधेयक (प्राइवेट मेंबर्स बिल) पेश किए। पिछला रिकॉर्ड 145 विधेयकों का था, जो 3 दिसंबर 2021 को बना था। गुरुवार की बैठक की अध्यक्षता लोकसभा अध्यक्ष ओम बिरला ने की।\n\nनिजी विधेयक वह प्रस्तावित क़ानून होता है जिसे कोई ऐसा सांसद लाता है जो मंत्री नहीं है। अलग-अलग दलों के सांसद इन विधेयकों के ज़रिए उन मुद्दों पर ध्यान खींचते हैं जो उन्हें ज़रूरी लगते हैं।\n\nइस बार विधेयक कई विषयों पर थे: फ़सल के दाम (MSP) की क़ानूनी गारंटी, फ़सल बीमा, आर्टिफ़िशियल इंटेलिजेंस के नियम, ऑनलाइन बच्चों की सुरक्षा, कैंसर का इलाज, मानसिक स्वास्थ्य, बुज़ुर्गों की देखभाल, नदियों को बचाना, शहरों में मुफ़्त बसें और कोचिंग सेंटरों के नियम। कांग्रेस के एक सांसद ने साँप के काटने को गंभीर बीमारी मानने का विधेयक रखा, ताकि इससे होने वाली मौतें घटें। कुछ सांसदों ने वकीलों की सुरक्षा की माँग की।\n\nऐसे बहुत कम विधेयक क़ानून बन पाते हैं। आज़ादी के बाद से सिर्फ़ 14 ही क़ानून बने हैं, आख़िरी 1970 में। ज़्यादातर वापस ले लिए जाते हैं, अक्सर तब जब सरकार उस मुद्दे पर जवाब दे देती है।\n\nसंसद का शीतकालीन सत्र 30 दिसंबर को ख़त्म होगा।"
+          },
+          "points": {
+            "en": [
+              "154 private members' bills introduced in the Lok Sabha on 24 December, a record",
+              "The old record was 145 bills, on 3 December 2021",
+              "Topics included MSP, rules for AI, children's online safety, cancer care and snakebite",
+              "Only 14 such bills have become law since Independence"
+            ],
+            "hi": [
+              "24 दिसंबर को लोकसभा में 154 निजी विधेयक पेश, यह एक रिकॉर्ड है",
+              "पुराना रिकॉर्ड 3 दिसंबर 2021 को 145 विधेयकों का था",
+              "विषयों में MSP, AI के नियम, बच्चों की ऑनलाइन सुरक्षा, कैंसर का इलाज और साँप का काटना शामिल",
+              "आज़ादी के बाद से ऐसे सिर्फ़ 14 विधेयक क़ानून बने हैं"
+            ]
+          },
+          "source": {
+            "name": "Deccan Chronicle",
+            "url": "https://www.deccanchronicle.com/nation/lok-sabha-sets-record-with-154-private-members-bills-in-a-day-2017357"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many private members' bills were introduced in the Lok Sabha in one day?",
+                "hi": "लोकसभा में एक दिन में कितने निजी विधेयक पेश हुए?"
+              },
+              "options": {
+                "en": [
+                  "145",
+                  "154",
+                  "104"
+                ],
+                "hi": [
+                  "145",
+                  "154",
+                  "104"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How many private members' bills have become law since Independence?",
+                "hi": "आज़ादी के बाद से कितने निजी विधेयक क़ानून बने हैं?"
+              },
+              "options": {
+                "en": [
+                  "14",
+                  "40",
+                  "140"
+                ],
+                "hi": [
+                  "14",
+                  "40",
+                  "140"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "When does Parliament's winter session end?",
+                "hi": "संसद का शीतकालीन सत्र कब ख़त्म होगा?"
+              },
+              "options": {
+                "en": [
+                  "26 December",
+                  "15 January",
+                  "30 December"
+                ],
+                "hi": [
+                  "26 दिसंबर",
+                  "15 जनवरी",
+                  "30 दिसंबर"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-b",
+          "unlock": "2026-12-26",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "🛒",
+          "title": {
+            "en": "RBI warns that rising prices are spreading; growth stays strong",
+            "hi": "RBI की चेतावनी: महँगाई फैल रही है, पर विकास तेज़"
+          },
+          "body": {
+            "en": "Prices in India are rising fast and are worrying the Reserve Bank of India (RBI), says its monthly bulletin, released on Thursday, 24 December.\n\nRetail inflation, the rise in everyday prices, was 6.17% in November, up from 6.09% in October. It is the second month in a row above 6%, the top of the RBI's comfort range. The bulletin says price rises are now spreading widely. Cereals, pulses, milk, eggs and cooking oil all became costlier. Bad weather has hurt crops, and sowing of winter (rabi) crops is slower than last year.\n\nTo control prices, the RBI raised its main interest rate, the repo rate, by half a percentage point to 6% earlier this month. This can make home and car loans dearer.\n\nThere is good news too. The economy grew 7.9% in July to September, and the bulletin says growth stayed strong after that. Goods exports grew for the eighth month running in November. But imports of gold and petroleum grew even faster, so the trade gap nearly doubled from a year ago.",
+            "hi": "देश में दाम तेज़ी से बढ़ रहे हैं और इससे भारतीय रिज़र्व बैंक (RBI) चिंतित है। गुरुवार, 24 दिसंबर को जारी RBI के मासिक बुलेटिन में यह बात कही गई है।\n\nखुदरा महँगाई, यानी रोज़मर्रा की चीज़ों के दाम बढ़ने की दर, नवंबर में 6.17% रही। अक्टूबर में यह 6.09% थी। लगातार दूसरे महीने यह 6% से ऊपर रही, जो RBI की तय सीमा का ऊपरी छोर है। बुलेटिन के मुताबिक़ दाम अब हर तरफ़ बढ़ रहे हैं। अनाज, दालें, दूध, अंडे और खाने का तेल, सब महँगे हुए। ख़राब मौसम से फ़सलों को नुक़सान हुआ है और रबी की बुवाई पिछले साल से धीमी है।\n\nदाम काबू में रखने के लिए RBI ने इसी महीने अपनी मुख्य ब्याज दर, रेपो रेट, आधा प्रतिशत बढ़ाकर 6% कर दी थी। इससे घर और गाड़ी के क़र्ज़ महँगे हो सकते हैं।\n\nअच्छी ख़बर भी है। जुलाई से सितंबर में अर्थव्यवस्था 7.9% बढ़ी, और बुलेटिन कहता है कि उसके बाद भी रफ़्तार अच्छी रही। नवंबर में लगातार आठवें महीने सामान का निर्यात बढ़ा। लेकिन सोने और पेट्रोलियम का आयात उससे भी तेज़ बढ़ा, इसलिए व्यापार घाटा पिछले साल के मुक़ाबले क़रीब दोगुना हो गया।"
+          },
+          "points": {
+            "en": [
+              "Retail inflation 6.17% in November, above 6% for the second month",
+              "Cereals, pulses, milk, eggs and cooking oil became costlier",
+              "RBI raised the repo rate to 6% this month",
+              "The economy grew 7.9% in July to September"
+            ],
+            "hi": [
+              "नवंबर में खुदरा महँगाई 6.17%, लगातार दूसरे महीने 6% से ऊपर",
+              "अनाज, दालें, दूध, अंडे और खाने का तेल महँगे हुए",
+              "RBI ने इस महीने रेपो रेट बढ़ाकर 6% की",
+              "जुलाई से सितंबर में अर्थव्यवस्था 7.9% बढ़ी"
+            ]
+          },
+          "source": {
+            "name": "The Indian Wire",
+            "url": "https://www.theindianwire.com/business/rbi-bulletin-december-2026-inflation-entrenched-gdp-growth-357177/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "What was retail inflation in November?",
+                "hi": "नवंबर में खुदरा महँगाई कितनी रही?"
+              },
+              "options": {
+                "en": [
+                  "4.5%",
+                  "6.17%",
+                  "7.9%"
+                ],
+                "hi": [
+                  "4.5%",
+                  "6.17%",
+                  "7.9%"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "What is the RBI's repo rate now?",
+                "hi": "अब RBI का रेपो रेट कितना है?"
+              },
+              "options": {
+                "en": [
+                  "5%",
+                  "5.5%",
+                  "6%"
+                ],
+                "hi": [
+                  "5%",
+                  "5.5%",
+                  "6%"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How fast did the economy grow in July to September?",
+                "hi": "जुलाई से सितंबर में अर्थव्यवस्था कितनी बढ़ी?"
+              },
+              "options": {
+                "en": [
+                  "7.9%",
+                  "6.17%",
+                  "3%"
+                ],
+                "hi": [
+                  "7.9%",
+                  "6.17%",
+                  "3%"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-c",
+          "unlock": "2026-12-26",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🏗️",
+          "title": {
+            "en": "Haryana gets ₹2,150 crore of projects on Good Governance Day",
+            "hi": "सुशासन दिवस पर हरियाणा को ₹2,150 करोड़ की परियोजनाएँ"
+          },
+          "body": {
+            "en": "Haryana Chief Minister Nayab Singh Saini opened and laid foundation stones for development projects worth more than ₹2,150 crore on Friday, 25 December. The state-level Good Governance Day event was held in Panchkula, and programmes were held in all 23 districts.\n\nAmong the projects, the Chief Minister opened a park and a gym in Pilkhani village in Ambala district.\n\nHe also started a statewide drive, the Atal Sushasan Samrasta Abhiyan. It runs until 20 February 2027 and covers cleanliness, saving water, planting trees, better traffic management, removing encroachments and making sure eligible people get the benefits of government schemes.\n\nA new mobile app, Jan Samvad, was launched. With it, people can check the progress of their complaints and see what action was taken.\n\nUnder a rural housing scheme, 3,916 families in 55 villages got allotment letters for plots of 100 or 50 square yards. Keys to 993 flats for poorer families were handed over in Faridabad, Rohtak, Rewari and Panipat.\n\nThe Chief Minister said good governance is not only about making schemes, but about making sure their benefits reach the right person.",
+            "hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने शुक्रवार, 25 दिसंबर को ₹2,150 करोड़ से ज़्यादा की विकास परियोजनाओं का उद्घाटन और शिलान्यास किया। सुशासन दिवस का राज्य-स्तरीय कार्यक्रम पंचकूला में हुआ, और सभी 23 ज़िलों में भी कार्यक्रम हुए।\n\nइन परियोजनाओं में मुख्यमंत्री ने अंबाला ज़िले के पिलखनी गाँव में एक पार्क और व्यायामशाला (जिम) का उद्घाटन भी किया।\n\nउन्होंने पूरे राज्य में 'अटल सुशासन समरसता अभियान' भी शुरू किया। यह 20 फ़रवरी 2027 तक चलेगा। इसमें सफ़ाई, पानी बचाना, पेड़ लगाना, यातायात सुधारना, अतिक्रमण हटाना और पात्र लोगों तक सरकारी योजनाओं का फ़ायदा पहुँचाना शामिल है।\n\n'जन संवाद' नाम का नया मोबाइल ऐप भी शुरू हुआ। इससे लोग अपनी शिकायत की स्थिति और उस पर हुई कार्रवाई देख सकेंगे।\n\nग्रामीण आवास योजना के तहत 55 गाँवों के 3,916 परिवारों को 100 या 50 गज़ के प्लॉट के आवंटन पत्र मिले। फ़रीदाबाद, रोहतक, रेवाड़ी और पानीपत में ग़रीब परिवारों के 993 फ़्लैटों की चाबियाँ सौंपी गईं।\n\nमुख्यमंत्री ने कहा कि सुशासन का मतलब सिर्फ़ योजनाएँ बनाना नहीं, बल्कि यह पक्का करना है कि उनका फ़ायदा सही व्यक्ति तक पहुँचे।"
+          },
+          "points": {
+            "en": [
+              "Projects worth over ₹2,150 crore at the Good Governance Day event in Panchkula",
+              "A park and gym opened in Pilkhani village, Ambala district",
+              "Statewide drive until 20 February 2027; Jan Samvad app to track complaints",
+              "Plot letters for 3,916 families and keys to 993 flats"
+            ],
+            "hi": [
+              "पंचकूला में सुशासन दिवस कार्यक्रम में ₹2,150 करोड़ से ज़्यादा की परियोजनाएँ",
+              "अंबाला ज़िले के पिलखनी गाँव में पार्क और जिम का उद्घाटन",
+              "20 फ़रवरी 2027 तक राज्यव्यापी अभियान; शिकायत देखने के लिए जन संवाद ऐप",
+              "3,916 परिवारों को प्लॉट के पत्र और 993 फ़्लैटों की चाबियाँ"
+            ]
+          },
+          "source": {
+            "name": "Chandigarh City News",
+            "url": "https://www.chandigarhcitynews.com/haryana-gets-dev-projects-worth-over-rs-2150-cr-on-good-governance-day-cm/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where was Haryana's state-level Good Governance Day event held?",
+                "hi": "हरियाणा का राज्य-स्तरीय सुशासन दिवस कार्यक्रम कहाँ हुआ?"
+              },
+              "options": {
+                "en": [
+                  "Rohtak",
+                  "Hisar",
+                  "Panchkula"
+                ],
+                "hi": [
+                  "रोहतक",
+                  "हिसार",
+                  "पंचकूला"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "What can people do with the new Jan Samvad app?",
+                "hi": "नए जन संवाद ऐप से लोग क्या कर सकते हैं?"
+              },
+              "options": {
+                "en": [
+                  "Book train tickets",
+                  "Track their complaints",
+                  "Pay electricity bills"
+                ],
+                "hi": [
+                  "रेल टिकट बुक करना",
+                  "अपनी शिकायत की स्थिति देखना",
+                  "बिजली का बिल भरना"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "In which Ambala district village were a park and gym opened?",
+                "hi": "अंबाला ज़िले के किस गाँव में पार्क और जिम का उद्घाटन हुआ?"
+              },
+              "options": {
+                "en": [
+                  "Pilkhani",
+                  "Barara",
+                  "Mullana"
+                ],
+                "hi": [
+                  "पिलखनी",
+                  "बराड़ा",
+                  "मुलाना"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-d",
+          "unlock": "2026-12-26",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Jaiswal hits a third hundred in a row as Mumbai win again",
+            "hi": "जायसवाल का लगातार तीसरा शतक, मुंबई की फिर जीत"
+          },
+          "body": {
+            "en": "Yashasvi Jaiswal scored his third century in a row in the Vijay Hazare Trophy, India's national one-day competition, on Thursday, 24 December.\n\nPlaying for Mumbai against Hyderabad near Bengaluru, Jaiswal made 133 not out from 106 balls, with 11 fours and five sixes. Mumbai reached 233 for 3 in just 37 overs and won by seven wickets. Musheer Khan scored 50 and added 145 runs with Jaiswal. Suryakumar Yadav was out first ball.\n\nEarlier, Hyderabad were all out for 230. Suryansh Shedge took four wickets for Mumbai.\n\nIt was Mumbai's fifth win in five matches. Jaiswal was not out in all three of his hundreds, after scores of 106 and 166 in the matches before. He now has 511 runs in five matches.\n\nIn other games, Haryana lost to Services by 80 runs despite 152 from Lakshya Dalal, and Jharkhand beat Gujarat by just three runs.",
+            "hi": "यशस्वी जायसवाल ने गुरुवार, 24 दिसंबर को विजय हज़ारे ट्रॉफ़ी में लगातार तीसरा शतक लगाया। यह देश का राष्ट्रीय एकदिवसीय टूर्नामेंट है।\n\nबेंगलुरु के पास हैदराबाद के ख़िलाफ़ मुंबई के लिए खेलते हुए जायसवाल ने 106 गेंदों पर नाबाद 133 रन बनाए, जिनमें 11 चौके और पाँच छक्के थे। मुंबई ने सिर्फ़ 37 ओवर में 3 विकेट पर 233 रन बनाकर सात विकेट से मैच जीता। मुशीर ख़ान ने 50 रन बनाए और जायसवाल के साथ 145 रन जोड़े। सूर्यकुमार यादव पहली ही गेंद पर आउट हो गए।\n\nइससे पहले हैदराबाद की टीम 230 रन पर आउट हो गई थी। मुंबई के सूर्यांश शेडगे ने चार विकेट लिए।\n\nयह पाँच मैचों में मुंबई की पाँचवीं जीत थी। जायसवाल अपने तीनों शतकों में नाबाद रहे; पिछले मैचों में उन्होंने 106 और 166 रन बनाए थे। अब पाँच मैचों में उनके 511 रन हो गए हैं।\n\nदूसरे मैचों में लक्ष्य दलाल के 152 रनों के बावजूद हरियाणा सर्विसेज़ से 80 रन से हार गया, और झारखंड ने गुजरात को सिर्फ़ तीन रन से हराया।"
+          },
+          "points": {
+            "en": [
+              "Jaiswal 133 not out from 106 balls: his third straight hundred",
+              "Mumbai beat Hyderabad by seven wickets with 13 overs to spare",
+              "Fifth win in five matches for Mumbai; Jaiswal has 511 runs",
+              "Haryana lost to Services despite Lakshya Dalal's 152"
+            ],
+            "hi": [
+              "जायसवाल 106 गेंदों पर नाबाद 133: लगातार तीसरा शतक",
+              "मुंबई ने हैदराबाद को 13 ओवर बाक़ी रहते सात विकेट से हराया",
+              "पाँच मैचों में मुंबई की पाँचवीं जीत; जायसवाल के 511 रन",
+              "लक्ष्य दलाल के 152 के बावजूद हरियाणा सर्विसेज़ से हारा"
+            ]
+          },
+          "source": {
+            "name": "Telangana Today",
+            "url": "https://telanganatoday.com/jaiswal-ton-helps-mumbai-beat-hyderabad"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many runs did Jaiswal score against Hyderabad?",
+                "hi": "जायसवाल ने हैदराबाद के ख़िलाफ़ कितने रन बनाए?"
+              },
+              "options": {
+                "en": [
+                  "50",
+                  "93",
+                  "133 not out"
+                ],
+                "hi": [
+                  "50",
+                  "93",
+                  "नाबाद 133"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which team did Mumbai beat on Thursday?",
+                "hi": "गुरुवार को मुंबई ने किस टीम को हराया?"
+              },
+              "options": {
+                "en": [
+                  "Hyderabad",
+                  "Gujarat",
+                  "Services"
+                ],
+                "hi": [
+                  "हैदराबाद",
+                  "गुजरात",
+                  "सर्विसेज़"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "How many matches in a row have Mumbai won?",
+                "hi": "मुंबई ने लगातार कितने मैच जीते हैं?"
+              },
+              "options": {
+                "en": [
+                  "Three",
+                  "Five",
+                  "Seven"
+                ],
+                "hi": [
+                  "तीन",
+                  "पाँच",
+                  "सात"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-e",
+          "unlock": "2026-12-26",
+          "category": {
+            "en": "Culture",
+            "hi": "संस्कृति"
+          },
+          "icon": "🏅",
+          "title": {
+            "en": "Veer Baal Diwas today: 22 children receive national awards",
+            "hi": "आज वीर बाल दिवस: 22 बच्चों को राष्ट्रीय पुरस्कार"
+          },
+          "body": {
+            "en": "Today, 26 December, is Veer Baal Diwas, a day to remember the courage of young heroes.\n\nThe day honours the two youngest sons of Guru Gobind Singh, Sahibzada Zorawar Singh and Sahibzada Fateh Singh. More than 300 years ago at Sirhind, in today's Punjab, the two boys, still small children, refused to give up their faith and were put to death. The government began marking the day in 2022.\n\nThis morning at 11:30, President Droupadi Murmu will present the Pradhan Mantri Rashtriya Bal Puraskar to 22 children at Vigyan Bhawan in New Delhi. The children come from 16 states and union territories. The award honours children who have done something special in bravery, art and culture, the environment, science and technology, social service or sports.\n\nA national Veer Baal Diwas programme will also be held at Bharat Mandapam in Delhi, shown live from 2:30 in the afternoon. Defence Minister Rajnath Singh will give the main speech. The Ministry of Women and Child Development is organising the day.",
+            "hi": "आज, 26 दिसंबर को वीर बाल दिवस है। यह दिन नन्हे वीरों के साहस को याद करने का है।\n\nयह दिन गुरु गोबिंद सिंह जी के दो छोटे साहिबज़ादों, साहिबज़ादा ज़ोरावर सिंह और साहिबज़ादा फ़तेह सिंह की याद में मनाया जाता है। 300 से ज़्यादा साल पहले आज के पंजाब के सरहिंद में इन दोनों छोटे बच्चों ने अपना धर्म छोड़ने से इनकार कर दिया और उन्हें मौत दे दी गई। सरकार ने 2022 से यह दिन मनाना शुरू किया।\n\nआज सुबह 11:30 बजे राष्ट्रपति द्रौपदी मुर्मु नई दिल्ली के विज्ञान भवन में 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार देंगी। ये बच्चे 16 राज्यों और केंद्र शासित प्रदेशों से हैं। यह पुरस्कार उन बच्चों को मिलता है जिन्होंने बहादुरी, कला और संस्कृति, पर्यावरण, विज्ञान और तकनीक, समाज सेवा या खेल में कुछ ख़ास किया हो।\n\nदिल्ली के भारत मंडपम में वीर बाल दिवस का राष्ट्रीय कार्यक्रम भी होगा, जिसका सीधा प्रसारण दोपहर 2:30 बजे से होगा। रक्षा मंत्री राजनाथ सिंह मुख्य भाषण देंगे। यह आयोजन महिला एवं बाल विकास मंत्रालय कर रहा है।"
+          },
+          "points": {
+            "en": [
+              "Veer Baal Diwas honours Guru Gobind Singh's youngest sons, Zorawar Singh and Fateh Singh",
+              "President Murmu gives Bal Puraskar to 22 children at Vigyan Bhawan at 11:30 am",
+              "Awardees come from 16 states and union territories",
+              "National programme at Bharat Mandapam, live from 2:30 pm"
+            ],
+            "hi": [
+              "वीर बाल दिवस गुरु गोबिंद सिंह जी के छोटे साहिबज़ादों ज़ोरावर सिंह और फ़तेह सिंह की याद में",
+              "राष्ट्रपति मुर्मु सुबह 11:30 बजे विज्ञान भवन में 22 बच्चों को बाल पुरस्कार देंगी",
+              "पुरस्कार पाने वाले बच्चे 16 राज्यों और केंद्र शासित प्रदेशों से",
+              "भारत मंडपम में राष्ट्रीय कार्यक्रम, दोपहर 2:30 बजे से सीधा प्रसारण"
+            ]
+          },
+          "source": {
+            "name": "DD News",
+            "url": "https://ddnews.gov.in/en/president-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-on-december-26/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many children receive the Bal Puraskar today?",
+                "hi": "आज कितने बच्चों को बाल पुरस्कार मिलेगा?"
+              },
+              "options": {
+                "en": [
+                  "16",
+                  "22",
+                  "50"
+                ],
+                "hi": [
+                  "16",
+                  "22",
+                  "50"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Whose sons does Veer Baal Diwas honour?",
+                "hi": "वीर बाल दिवस किनके पुत्रों की याद में मनाया जाता है?"
+              },
+              "options": {
+                "en": [
+                  "Guru Gobind Singh",
+                  "Guru Nanak Dev",
+                  "Guru Arjan Dev"
+                ],
+                "hi": [
+                  "गुरु गोबिंद सिंह जी",
+                  "गुरु नानक देव जी",
+                  "गुरु अर्जन देव जी"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Who presents the awards to the children?",
+                "hi": "बच्चों को पुरस्कार कौन देंगे?"
+              },
+              "options": {
+                "en": [
+                  "The Prime Minister",
+                  "The Chief Justice",
+                  "President Droupadi Murmu"
+                ],
+                "hi": [
+                  "प्रधानमंत्री",
+                  "मुख्य न्यायाधीश",
+                  "राष्ट्रपति द्रौपदी मुर्मु"
+                ]
+              },
+              "answer": 2
+            }
+          ]
         }
   ],
 
