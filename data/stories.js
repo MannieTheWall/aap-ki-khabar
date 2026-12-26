@@ -5130,6 +5130,476 @@ window.AKK_DATA = {
               "answer": 2
             }
           ]
+        },
+        {
+          "id": "2026-12-27-a",
+          "unlock": "2026-12-27",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🗳️",
+          "title": {
+            "en": "Chandigarh civic poll: BJP-SAD win 18 wards, Congress 12, AAP 2",
+            "hi": "चंडीगढ़ नगर निगम चुनाव: भाजपा-अकाली दल को 18 वार्ड, कांग्रेस को 12, आप को 2"
+          },
+          "body": {
+            "en": "Votes in the Chandigarh Municipal Corporation election were counted on Saturday, 26 December. Results are out for 34 of the 35 wards. The BJP won 17 wards and its ally, the Shiromani Akali Dal (SAD), won one, making 18. Congress won 12 wards, the Aam Aadmi Party (AAP) won 2 and independents won 2. Ward 19 votes again today, 27 December, after a problem with a voting machine.\n\nIn 2021, AAP was the largest party with 14 wards. Congress had 8. This time Congress got the highest share of votes, about 33.8%, just ahead of the BJP's 32.7%. AAP got about 18%.\n\nPrime Minister Narendra Modi said that when Chandigarh speaks, the effect is felt far and wide. Punjab BJP chief Sunil Jakhar said the result shows what may happen in Punjab, which votes for a new Assembly in early 2027.\n\nCongress MP Manish Tewari said his party accepts the verdict with humility. AAP says the civic result says nothing about Punjab. It points out that the BJP swept Chandigarh in 2016 but won only three Punjab Assembly seats in 2017.\n\nA mayor needs 19 votes to be elected.",
+            "hi": "चंडीगढ़ नगर निगम चुनाव के वोट शनिवार, 26 दिसंबर को गिने गए। 35 में से 34 वार्डों के नतीजे आ गए हैं। भाजपा ने 17 वार्ड जीते और उसके सहयोगी शिरोमणि अकाली दल ने एक, यानी कुल 18। कांग्रेस ने 12 वार्ड जीते, आम आदमी पार्टी (आप) ने 2 और निर्दलीयों ने 2। वार्ड 19 में आज, 27 दिसंबर को दोबारा वोट डाले जा रहे हैं, क्योंकि वहाँ एक वोटिंग मशीन में ख़राबी आ गई थी।\n\n2021 में आप सबसे बड़ी पार्टी थी, उसके पास 14 वार्ड थे और कांग्रेस के पास 8। इस बार सबसे ज़्यादा वोट कांग्रेस को मिले, लगभग 33.8 प्रतिशत, जो भाजपा के 32.7 प्रतिशत से थोड़े ज़्यादा हैं। आप को लगभग 18 प्रतिशत वोट मिले।\n\nप्रधानमंत्री नरेंद्र मोदी ने कहा कि जब चंडीगढ़ बोलता है तो उसका असर दूर-दूर तक जाता है। पंजाब भाजपा अध्यक्ष सुनील जाखड़ ने कहा कि यह नतीजा दिखाता है कि पंजाब में क्या हो सकता है। पंजाब में नई विधानसभा के लिए 2027 की शुरुआत में चुनाव होने हैं।\n\nकांग्रेस सांसद मनीष तिवारी ने कहा कि उनकी पार्टी जनता का फ़ैसला विनम्रता से स्वीकार करती है। आप का कहना है कि नगर निगम के नतीजे का पंजाब से कोई लेना-देना नहीं है। पार्टी याद दिलाती है कि 2016 में भाजपा ने चंडीगढ़ में भारी जीत पाई थी, लेकिन 2017 में पंजाब विधानसभा में उसे सिर्फ़ तीन सीटें मिलीं।\n\nमेयर बनने के लिए 19 वोट चाहिए।"
+          },
+          "points": {
+            "en": [
+              "BJP 17 and ally SAD 1 make 18 of 35 wards; Congress 12, AAP 2, independents 2",
+              "Ward 19 votes again today after a voting machine problem",
+              "Congress got the most votes, about 33.8%, just ahead of the BJP's 32.7%",
+              "AAP, the largest party in 2021 with 14 wards, says the result has no bearing on Punjab"
+            ],
+            "hi": [
+              "35 में से 18 वार्ड भाजपा (17) और सहयोगी अकाली दल (1) के; कांग्रेस 12, आप 2, निर्दलीय 2",
+              "वोटिंग मशीन में ख़राबी के बाद वार्ड 19 में आज दोबारा मतदान",
+              "सबसे ज़्यादा वोट कांग्रेस को, लगभग 33.8 प्रतिशत; भाजपा को 32.7 प्रतिशत",
+              "2021 में 14 वार्डों के साथ सबसे बड़ी पार्टी रही आप का कहना है कि इसका पंजाब पर असर नहीं"
+            ]
+          },
+          "source": {
+            "name": "The Tribune",
+            "url": "https://www.tribuneindia.com/news/punjab/chandigarh-mc-poll-results-wake-up-call-for-aap"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many wards did the BJP and its ally SAD win together?",
+                "hi": "भाजपा और उसके सहयोगी अकाली दल ने मिलकर कितने वार्ड जीते?"
+              },
+              "options": {
+                "en": [
+                  "12",
+                  "18",
+                  "14"
+                ],
+                "hi": [
+                  "12",
+                  "18",
+                  "14"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which party got the highest share of votes?",
+                "hi": "सबसे ज़्यादा वोट किस पार्टी को मिले?"
+              },
+              "options": {
+                "en": [
+                  "Congress",
+                  "AAP",
+                  "BJP"
+                ],
+                "hi": [
+                  "कांग्रेस",
+                  "आप",
+                  "भाजपा"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "How many votes does a candidate need to become mayor?",
+                "hi": "मेयर बनने के लिए कितने वोट चाहिए?"
+              },
+              "options": {
+                "en": [
+                  "35",
+                  "14",
+                  "19"
+                ],
+                "hi": [
+                  "35",
+                  "14",
+                  "19"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-b",
+          "unlock": "2026-12-27",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📉",
+          "title": {
+            "en": "Sensex and Nifty fall for a second week as foreign investors sell",
+            "hi": "विदेशी निवेशकों की बिकवाली से सेंसेक्स और निफ़्टी लगातार दूसरे हफ़्ते गिरे"
+          },
+          "body": {
+            "en": "India's share markets ended a short, four-day week lower. Markets were shut on Friday for Christmas. Over the week the Sensex fell 1,475 points, or 1.76%, to 82,179. The Nifty dropped 448 points to 25,280. It was the second weekly fall in a row.\n\nEvery sector lost ground. Shares of government banks fell the most, down about 3.6%, after reports that a plan to let foreign investors own more of these banks may be dropped. IT and consumer goods companies also fell.\n\nForeign investors sold shares worth about ₹13,804 crore during the week. Indian institutions such as mutual funds bought almost as much, about ₹13,357 crore, which kept the fall in check.\n\nThe rupee weakened to 92.85 against the US dollar. Brent crude oil rose to about $90.80 a barrel after attacks on ships in the Gulf. Costlier oil hurt airline shares.\n\nThe coming week is busy. Factory output figures for November come on Monday, 28 December. Wednesday, 31 December, is the last trading day of 2026.",
+            "hi": "भारत के शेयर बाज़ार चार दिन के छोटे हफ़्ते में नीचे बंद हुए। शुक्रवार को क्रिसमस की छुट्टी थी। हफ़्ते भर में सेंसेक्स 1,475 अंक, यानी 1.76 प्रतिशत गिरकर 82,179 पर आ गया। निफ़्टी 448 अंक गिरकर 25,280 पर बंद हुआ। यह लगातार दूसरा हफ़्ता था जब बाज़ार गिरा।\n\nहर क्षेत्र के शेयर नीचे आए। सबसे ज़्यादा, लगभग 3.6 प्रतिशत, सरकारी बैंकों के शेयर गिरे। ख़बरें आईं कि इन बैंकों में विदेशी निवेशकों की हिस्सेदारी बढ़ाने की योजना शायद छोड़ दी जाए। आईटी और रोज़मर्रा के सामान बनाने वाली कंपनियों के शेयर भी गिरे।\n\nविदेशी निवेशकों ने हफ़्ते भर में लगभग 13,804 करोड़ रुपये के शेयर बेचे। म्यूचुअल फ़ंड जैसे भारतीय संस्थानों ने लगभग उतने ही, क़रीब 13,357 करोड़ रुपये के शेयर ख़रीदे, जिससे गिरावट ज़्यादा नहीं बढ़ी।\n\nरुपया कमज़ोर होकर एक डॉलर के मुक़ाबले 92.85 पर पहुँच गया। खाड़ी में जहाज़ों पर हमलों के बाद ब्रेंट कच्चा तेल लगभग 90.80 डॉलर प्रति बैरल हो गया। महँगे तेल से विमान कंपनियों के शेयरों को नुक़सान हुआ।\n\nअगला हफ़्ता अहम है। नवंबर में कारख़ानों के उत्पादन के आँकड़े सोमवार, 28 दिसंबर को आएँगे। बुधवार, 31 दिसंबर 2026 का आख़िरी कारोबारी दिन होगा।"
+          },
+          "points": {
+            "en": [
+              "Sensex fell 1,475 points (1.76%) in the week to 82,179; Nifty to 25,280",
+              "Government bank shares fell the most, about 3.6%",
+              "Foreign investors sold about ₹13,804 crore; Indian institutions bought about ₹13,357 crore",
+              "Rupee weakened to 92.85 a dollar; Brent oil near $90.80"
+            ],
+            "hi": [
+              "हफ़्ते में सेंसेक्स 1,475 अंक (1.76%) गिरकर 82,179 पर; निफ़्टी 25,280 पर",
+              "सबसे ज़्यादा गिरावट सरकारी बैंकों के शेयरों में, लगभग 3.6 प्रतिशत",
+              "विदेशी निवेशकों ने लगभग 13,804 करोड़ रुपये के शेयर बेचे; भारतीय संस्थानों ने लगभग 13,357 करोड़ के ख़रीदे",
+              "रुपया कमज़ोर होकर 92.85 प्रति डॉलर; ब्रेंट तेल लगभग 90.80 डॉलर"
+            ]
+          },
+          "source": {
+            "name": "Marketcalls",
+            "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Which group of shares fell the most during the week?",
+                "hi": "हफ़्ते में किस तरह के शेयर सबसे ज़्यादा गिरे?"
+              },
+              "options": {
+                "en": [
+                  "Pharma companies",
+                  "Government banks",
+                  "Car makers"
+                ],
+                "hi": [
+                  "दवा कंपनियाँ",
+                  "सरकारी बैंक",
+                  "कार कंपनियाँ"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Where did the rupee end the week against the US dollar?",
+                "hi": "हफ़्ते के अंत में रुपया एक डॉलर के मुक़ाबले कहाँ था?"
+              },
+              "options": {
+                "en": [
+                  "82.18",
+                  "90.80",
+                  "92.85"
+                ],
+                "hi": [
+                  "82.18",
+                  "90.80",
+                  "92.85"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which day is the last trading day of 2026?",
+                "hi": "2026 का आख़िरी कारोबारी दिन कौन-सा है?"
+              },
+              "options": {
+                "en": [
+                  "31 December",
+                  "28 December",
+                  "1 January"
+                ],
+                "hi": [
+                  "31 दिसंबर",
+                  "28 दिसंबर",
+                  "1 जनवरी"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-c",
+          "unlock": "2026-12-27",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🚆",
+          "title": {
+            "en": "Daulatpur Chowk–Ambala DEMU train stays cancelled till 30 December",
+            "hi": "दौलतपुर चौक–अंबाला डेमू ट्रेन 30 दिसंबर तक रद्द रहेगी"
+          },
+          "body": {
+            "en": "The Daulatpur Chowk–Ambala Cantt DEMU passenger train will stay cancelled in both directions until 30 December. The Ambala railway division has issued a fresh notice. The trains are numbered 74991 and 74992.\n\nThe service has been stopped since May. Railway officials say track renewal work is going on between Kharar and Mohali. Senior Commercial Manager Yashnjit Singh said the train had to be stopped for safety and technical reasons.\n\nThe train links Daulatpur Chowk and Una in Himachal Pradesh with Nangal Dam, Rupnagar, Morinda, Chandigarh and Ambala Cantt.\n\nMany people have been affected. Pilgrims going to Sri Anandpur Sahib, Chintpurni, Naina Devi and Jamasani Devi have found travel harder. So have patients going to PGI Chandigarh, people flying from Chandigarh airport, daily office-goers, and passengers who use Ambala Cantt to catch long-distance trains.\n\nThe notice does not say when the train will run again after 30 December. Passengers are advised to check with the railways before travelling.",
+            "hi": "दौलतपुर चौक–अंबाला कैंट डेमू पैसेंजर ट्रेन 30 दिसंबर तक दोनों दिशाओं में रद्द रहेगी। रेलवे के अंबाला मंडल ने इसकी नई सूचना जारी की है। इन ट्रेनों के नंबर 74991 और 74992 हैं।\n\nयह ट्रेन मई से बंद है। रेलवे अधिकारियों के अनुसार खरड़ और मोहाली के बीच पटरी बदलने का काम चल रहा है। वरिष्ठ वाणिज्य प्रबंधक यशनजीत सिंह ने बताया कि सुरक्षा और तकनीकी कारणों से ट्रेन रोकनी पड़ी है।\n\nयह ट्रेन हिमाचल प्रदेश के दौलतपुर चौक और ऊना को नंगल डैम, रूपनगर, मोरिंडा, चंडीगढ़ और अंबाला कैंट से जोड़ती है।\n\nइससे बहुत लोगों को परेशानी हो रही है। श्री आनंदपुर साहिब, चिंतपूर्णी, नैना देवी और जमासनी देवी जाने वाले श्रद्धालुओं का सफ़र मुश्किल हो गया है। पीजीआई चंडीगढ़ जाने वाले मरीज़, चंडीगढ़ हवाई अड्डे से उड़ान पकड़ने वाले, रोज़ आने-जाने वाले कर्मचारी और अंबाला कैंट से लंबी दूरी की ट्रेन पकड़ने वाले यात्री भी परेशान हैं।\n\nसूचना में यह नहीं बताया गया है कि 30 दिसंबर के बाद ट्रेन कब से चलेगी। यात्रियों को सलाह है कि सफ़र से पहले रेलवे से जानकारी ले लें।"
+          },
+          "points": {
+            "en": [
+              "DEMU trains 74991/74992 between Daulatpur Chowk and Ambala Cantt cancelled till 30 December",
+              "The service has been stopped since May",
+              "Reason: track renewal work between Kharar and Mohali",
+              "Pilgrims, PGI patients and daily travellers are affected"
+            ],
+            "hi": [
+              "दौलतपुर चौक और अंबाला कैंट के बीच डेमू ट्रेन 74991/74992 30 दिसंबर तक रद्द",
+              "यह सेवा मई से बंद है",
+              "कारण: खरड़ और मोहाली के बीच पटरी बदलने का काम",
+              "श्रद्धालु, पीजीआई के मरीज़ और रोज़ के यात्री परेशान"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/daulatpur-chowk-ambala-demu-to-remain-cancelled-until-the-30th-ambala-news-c-36-1-amb1001-174604-2026-12-26"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Until what date will the DEMU train stay cancelled?",
+                "hi": "डेमू ट्रेन किस तारीख़ तक रद्द रहेगी?"
+              },
+              "options": {
+                "en": [
+                  "15 January",
+                  "30 December",
+                  "26 December"
+                ],
+                "hi": [
+                  "15 जनवरी",
+                  "30 दिसंबर",
+                  "26 दिसंबर"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Why has the train been stopped?",
+                "hi": "ट्रेन क्यों रोकी गई है?"
+              },
+              "options": {
+                "en": [
+                  "Track renewal work between Kharar and Mohali",
+                  "Fog on the route",
+                  "A shortage of engines"
+                ],
+                "hi": [
+                  "खरड़ और मोहाली के बीच पटरी बदलने का काम",
+                  "रास्ते में कोहरा",
+                  "इंजनों की कमी"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Since when has the service been stopped?",
+                "hi": "यह सेवा कब से बंद है?"
+              },
+              "options": {
+                "en": [
+                  "Since November",
+                  "Since last week",
+                  "Since May"
+                ],
+                "hi": [
+                  "नवंबर से",
+                  "पिछले हफ़्ते से",
+                  "मई से"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-d",
+          "unlock": "2026-12-27",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Shafali Verma's 61 gives India women a win in the first T20 against South Africa",
+            "hi": "शेफ़ाली वर्मा के 61 रन से भारतीय महिलाओं ने दक्षिण अफ़्रीका को पहले टी20 में हराया"
+          },
+          "body": {
+            "en": "India's women's cricket team beat South Africa by five wickets in the first T20 match at Benoni, South Africa, on Saturday, 26 December. India now lead the three-match series 1-0.\n\nCaptain Smriti Mandhana won the toss and chose to bowl. Renuka Singh struck in the very first over, bowling South Africa captain Laura Wolvaardt. Tazmin Brits made 51 and Annerie Dercksen 40, but South Africa finished on 157 for 9. Four of their batters were run out. Renuka took 2 wickets for 23 runs.\n\nIndia started badly. Marizanne Kapp dismissed Mandhana and Jemimah Rodrigues for 8 each, and India were 22 for 2. Then Shafali Verma took charge. She stayed to the end with 61 not out from 45 balls. Wicketkeeper Richa Ghosh finished the match with a six, with 15 balls to spare.\n\nThis win follows India's 3-0 sweep of South Africa in the one-day series.\n\nThe second T20 match is in Potchefstroom on 29 December.",
+            "hi": "भारतीय महिला क्रिकेट टीम ने शनिवार, 26 दिसंबर को दक्षिण अफ़्रीका के बेनोनी में पहले टी20 मैच में दक्षिण अफ़्रीका को पाँच विकेट से हरा दिया। तीन मैचों की सीरीज़ में भारत अब 1-0 से आगे है।\n\nकप्तान स्मृति मंधाना ने टॉस जीतकर पहले गेंदबाज़ी चुनी। रेणुका सिंह ने पहले ही ओवर में दक्षिण अफ़्रीका की कप्तान लॉरा वोल्वार्ट को बोल्ड कर दिया। तज़मिन ब्रिट्स ने 51 और एनेरी डर्कसन ने 40 रन बनाए, लेकिन दक्षिण अफ़्रीका 9 विकेट पर 157 रन ही बना सका। उसके चार बल्लेबाज़ रन आउट हुए। रेणुका ने 23 रन देकर 2 विकेट लिए।\n\nभारत की शुरुआत ख़राब रही। मारिज़ान कैप ने मंधाना और जेमिमा रॉड्रिग्स को 8-8 रन पर आउट किया और भारत का स्कोर 2 विकेट पर 22 हो गया। फिर शेफ़ाली वर्मा ने मोर्चा संभाला। वे 45 गेंदों पर 61 रन बनाकर नाबाद रहीं। विकेटकीपर ऋचा घोष ने छक्का लगाकर 15 गेंद बाक़ी रहते मैच ख़त्म किया।\n\nइससे पहले भारत ने वनडे सीरीज़ में दक्षिण अफ़्रीका को 3-0 से हराया था।\n\nदूसरा टी20 मैच 29 दिसंबर को पोचेफ़स्ट्रूम में होगा।"
+          },
+          "points": {
+            "en": [
+              "India women beat South Africa by five wickets in Benoni and lead the series 1-0",
+              "South Africa made 157 for 9, with four run-outs; Renuka Singh took 2 for 23",
+              "Shafali Verma scored 61 not out from 45 balls; Richa Ghosh hit the winning six",
+              "The second match is in Potchefstroom on 29 December"
+            ],
+            "hi": [
+              "भारतीय महिलाओं ने बेनोनी में दक्षिण अफ़्रीका को पाँच विकेट से हराया, सीरीज़ में 1-0 की बढ़त",
+              "दक्षिण अफ़्रीका ने 9 विकेट पर 157 रन बनाए, चार रन आउट; रेणुका सिंह के 23 रन पर 2 विकेट",
+              "शेफ़ाली वर्मा 45 गेंदों पर 61 रन बनाकर नाबाद; ऋचा घोष ने जिताऊ छक्का लगाया",
+              "दूसरा मैच 29 दिसंबर को पोचेफ़स्ट्रूम में"
+            ]
+          },
+          "source": {
+            "name": "Outlook India",
+            "url": "https://www.outlookindia.com/sports/cricket/india-vs-south-africa-womens-1st-t20i-2026-match-report"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Who scored 61 not out for India?",
+                "hi": "भारत के लिए 61 रन बनाकर नाबाद कौन रहीं?"
+              },
+              "options": {
+                "en": [
+                  "Smriti Mandhana",
+                  "Jemimah Rodrigues",
+                  "Shafali Verma"
+                ],
+                "hi": [
+                  "स्मृति मंधाना",
+                  "जेमिमा रॉड्रिग्स",
+                  "शेफ़ाली वर्मा"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How many runs did South Africa score?",
+                "hi": "दक्षिण अफ़्रीका ने कितने रन बनाए?"
+              },
+              "options": {
+                "en": [
+                  "157",
+                  "175",
+                  "137"
+                ],
+                "hi": [
+                  "157",
+                  "175",
+                  "137"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Where is the second T20 match?",
+                "hi": "दूसरा टी20 मैच कहाँ होगा?"
+              },
+              "options": {
+                "en": [
+                  "Benoni",
+                  "Potchefstroom",
+                  "Cape Town"
+                ],
+                "hi": [
+                  "बेनोनी",
+                  "पोचेफ़स्ट्रूम",
+                  "केप टाउन"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-e",
+          "unlock": "2026-12-27",
+          "category": {
+            "en": "Science",
+            "hi": "विज्ञान"
+          },
+          "icon": "🛰️",
+          "title": {
+            "en": "Anil Menon, astronaut with Kerala roots, goes out on a spacewalk again today",
+            "hi": "केरल से जुड़ी जड़ों वाले अंतरिक्ष यात्री अनिल मेनन आज फिर स्पेसवॉक पर"
+          },
+          "body": {
+            "en": "NASA astronaut Anil Menon is due to step outside the International Space Station again today, 27 December, to finish an important repair. His father came to the United States from Kerala.\n\nOne of the station's cooling pumps has failed. The station has two loops that carry a cold liquid called ammonia to take heat away from its machines. Losing one loop means some systems must be switched off. Losing both could force most of the American part of the station to shut down.\n\nOn Christmas Eve, Menon and Canadian astronaut Joshua Kutryk went out to replace the pump, which weighs about 780 pounds, roughly 350 kilos. But one small coolant pipe would not come loose, even with a socket wrench and a crowbar. After about four hours, mission control told them to stop and do other work.\n\nThe next spacewalk was moved from Saturday to Sunday to give engineers time to find a fix. If the pipe comes free, the job may be done without a third spacewalk.\n\nMenon is also a doctor who trained in emergency medicine.",
+            "hi": "नासा के अंतरिक्ष यात्री अनिल मेनन आज, 27 दिसंबर को एक ज़रूरी मरम्मत पूरी करने के लिए फिर अंतरराष्ट्रीय अंतरिक्ष स्टेशन से बाहर निकलेंगे। उनके पिता केरल से अमेरिका गए थे।\n\nस्टेशन का एक कूलिंग पंप ख़राब हो गया है। स्टेशन में दो लूप हैं, जिनमें अमोनिया नाम का ठंडा तरल बहता है और मशीनों की गर्मी बाहर ले जाता है। एक लूप बंद होने पर कुछ उपकरण बंद करने पड़ते हैं। दोनों बंद हो जाएँ तो स्टेशन का ज़्यादातर अमेरिकी हिस्सा बंद करना पड़ सकता है।\n\nक्रिसमस की पूर्व संध्या पर मेनन और कनाडा के अंतरिक्ष यात्री जोशुआ कुत्रिक लगभग 350 किलो वज़नी पंप बदलने बाहर निकले थे। लेकिन कूलेंट का एक छोटा पाइप रिंच और लोहे की छड़ लगाने पर भी नहीं खुला। लगभग चार घंटे बाद मिशन कंट्रोल ने उन्हें यह काम रोककर दूसरे काम करने को कहा।\n\nअगला स्पेसवॉक शनिवार से हटाकर रविवार को रखा गया, ताकि इंजीनियर कोई हल ढूँढ सकें। अगर पाइप खुल गया तो तीसरे स्पेसवॉक के बिना ही काम पूरा हो सकता है।\n\nमेनन डॉक्टर भी हैं और उन्होंने आपातकालीन चिकित्सा की पढ़ाई की है।"
+          },
+          "points": {
+            "en": [
+              "Anil Menon, whose father is from Kerala, has a second repair spacewalk today",
+              "A failed cooling pump on the space station must be replaced",
+              "On Christmas Eve a stuck coolant pipe stopped the work after about four hours",
+              "He works with Canadian astronaut Joshua Kutryk"
+            ],
+            "hi": [
+              "अनिल मेनन, जिनके पिता केरल से हैं, आज मरम्मत के लिए दूसरी बार स्पेसवॉक करेंगे",
+              "अंतरिक्ष स्टेशन का ख़राब कूलिंग पंप बदलना है",
+              "क्रिसमस की पूर्व संध्या पर एक अटके पाइप के कारण लगभग चार घंटे बाद काम रुका",
+              "उनके साथ कनाडा के अंतरिक्ष यात्री जोशुआ कुत्रिक हैं"
+            ]
+          },
+          "source": {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Which Indian state did Anil Menon's father come from?",
+                "hi": "अनिल मेनन के पिता भारत के किस राज्य से थे?"
+              },
+              "options": {
+                "en": [
+                  "Kerala",
+                  "Punjab",
+                  "Gujarat"
+                ],
+                "hi": [
+                  "केरल",
+                  "पंजाब",
+                  "गुजरात"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What part of the space station needs replacing?",
+                "hi": "अंतरिक्ष स्टेशन का कौन-सा हिस्सा बदलना है?"
+              },
+              "options": {
+                "en": [
+                  "A solar panel",
+                  "A window",
+                  "A cooling pump"
+                ],
+                "hi": [
+                  "एक सोलर पैनल",
+                  "एक खिड़की",
+                  "एक कूलिंग पंप"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "What stopped the Christmas Eve repair?",
+                "hi": "क्रिसमस की पूर्व संध्या की मरम्मत किस वजह से रुकी?"
+              },
+              "options": {
+                "en": [
+                  "A storm on Earth",
+                  "A stuck coolant pipe",
+                  "A broken spacesuit"
+                ],
+                "hi": [
+                  "धरती पर तूफ़ान",
+                  "अटका हुआ कूलेंट पाइप",
+                  "ख़राब स्पेससूट"
+                ]
+              },
+              "answer": 1
+            }
+          ]
         }
   ],
 
