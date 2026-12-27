@@ -5600,6 +5600,476 @@ window.AKK_DATA = {
               "answer": 1
             }
           ]
+        },
+        {
+          "id": "2026-12-28-a",
+          "unlock": "2026-12-28",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🗳️",
+          "title": {
+            "en": "Rahul Gandhi says Bihar voters were added to UP lists; BJP calls it baseless",
+            "hi": "राहुल गांधी का आरोप, बिहार के मतदाता यूपी की सूची में जोड़े गए; भाजपा ने बताया बेबुनियाद"
+          },
+          "body": {
+            "en": "Congress leader Rahul Gandhi has made a new charge of \"vote chori\", or vote theft, ahead of the 2027 Uttar Pradesh Assembly election.\n\nOn Sunday he pointed to a newspaper investigation by Dainik Bhaskar. It looked at 20 Assembly seats on the UP–Bihar border. It said some people from Bihar had been added to voter lists in UP as well. In one example, five voters had the same details and photos on the lists of Valmikinagar in Bihar and Khadda in UP. Rahul Gandhi blamed the BJP and the Election Commission. Congress president Mallikarjun Kharge also attacked the Chief Election Commissioner.\n\nThe BJP rejected the charge. Its spokesperson Tuhin Sinha called it baseless and said Rahul Gandhi's earlier claims were propaganda. He said the Election Commission would reply.\n\nThe Election Commission had not answered this new claim by Sunday evening. In the past it has rejected Rahul Gandhi's vote-theft charges as baseless.",
+            "hi": "कांग्रेस नेता राहुल गांधी ने 2027 के उत्तर प्रदेश विधानसभा चुनाव से पहले \"वोट चोरी\" का नया आरोप लगाया है।\n\nरविवार को उन्होंने दैनिक भास्कर अख़बार की एक पड़ताल का हवाला दिया। इसमें यूपी–बिहार सीमा की 20 विधानसभा सीटों को देखा गया। पड़ताल के अनुसार बिहार के कुछ लोगों के नाम यूपी की मतदाता सूची में भी जोड़े गए। एक उदाहरण में पाँच मतदाताओं का ब्योरा और फ़ोटो बिहार के वाल्मीकिनगर और यूपी के खड्डा, दोनों की सूची में एक जैसा था। राहुल गांधी ने इसके लिए भाजपा और चुनाव आयोग को ज़िम्मेदार बताया। कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे ने भी मुख्य चुनाव आयुक्त पर निशाना साधा।\n\nभाजपा ने आरोप ख़ारिज कर दिया। पार्टी प्रवक्ता तुहिन सिन्हा ने इसे बेबुनियाद बताया और कहा कि राहुल गांधी के पहले के दावे भी प्रचार भर थे। उन्होंने कहा कि चुनाव आयोग इसका जवाब देगा।\n\nरविवार शाम तक चुनाव आयोग ने इस नए दावे पर कोई जवाब नहीं दिया था। पहले आयोग राहुल गांधी के वोट चोरी के आरोपों को बेबुनियाद बताकर ख़ारिज कर चुका है।"
+          },
+          "points": {
+            "en": [
+              "Rahul Gandhi says people from Bihar were also added to UP voter lists",
+              "He cited a Dainik Bhaskar study of 20 seats on the UP–Bihar border",
+              "BJP spokesperson Tuhin Sinha called the charge baseless",
+              "The Election Commission has rejected such charges before"
+            ],
+            "hi": [
+              "राहुल गांधी का कहना है कि बिहार के लोगों के नाम यूपी की मतदाता सूची में भी जोड़े गए",
+              "उन्होंने यूपी–बिहार सीमा की 20 सीटों पर दैनिक भास्कर की पड़ताल का हवाला दिया",
+              "भाजपा प्रवक्ता तुहिन सिन्हा ने आरोप को बेबुनियाद बताया",
+              "चुनाव आयोग पहले भी ऐसे आरोप ख़ारिज कर चुका है"
+            ]
+          },
+          "source": {
+            "name": "Outlook India",
+            "url": "https://www.outlookindia.com/elections/baseless-allegations-bjp-hits-back-at-rahul-gandhi-over-up-vote-chori-charge"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Voters from which state were allegedly added to UP lists?",
+                "hi": "आरोप के अनुसार किस राज्य के मतदाता यूपी की सूची में जोड़े गए?"
+              },
+              "options": {
+                "en": [
+                  "Madhya Pradesh",
+                  "Bihar",
+                  "Uttarakhand"
+                ],
+                "hi": [
+                  "मध्य प्रदेश",
+                  "बिहार",
+                  "उत्तराखंड"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How many border Assembly seats did the newspaper study look at?",
+                "hi": "अख़बार की पड़ताल में सीमा की कितनी विधानसभा सीटें देखी गईं?"
+              },
+              "options": {
+                "en": [
+                  "20",
+                  "50",
+                  "100"
+                ],
+                "hi": [
+                  "20",
+                  "50",
+                  "100"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "How did the BJP describe the charge?",
+                "hi": "भाजपा ने इस आरोप को क्या बताया?"
+              },
+              "options": {
+                "en": [
+                  "A serious matter to investigate",
+                  "Partly true",
+                  "Baseless"
+                ],
+                "hi": [
+                  "जाँच लायक गंभीर मामला",
+                  "आंशिक रूप से सही",
+                  "बेबुनियाद"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-b",
+          "unlock": "2026-12-28",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "🏦",
+          "title": {
+            "en": "From 1 January, online fraud victims can get up to ₹25,000 back from their bank",
+            "hi": "1 जनवरी से ऑनलाइन ठगी के शिकार लोगों को बैंक से 25,000 रुपये तक वापस मिल सकेंगे"
+          },
+          "body": {
+            "en": "New Reserve Bank of India rules to help victims of online banking fraud start on 1 January 2027, this Friday.\n\nIf someone loses up to ₹50,000 in a digital fraud, the bank can pay back 85 percent of the loss or ₹25,000, whichever is less. This help can be claimed only once in a lifetime.\n\nTo claim it, the victim must report the fraud quickly: to the bank, and also to the cyber crime helpline 1930 or the national cyber crime portal, within five calendar days. Earlier the time limit for some cases was only three working days.\n\nBanks must also settle complaints faster: in 45 days for payments inside India, down from 90 days. If a bank says the customer was careless, the bank has to prove it.\n\nThe advice stays the same: never share an OTP or PIN, and call 1930 at once if money goes missing.",
+            "hi": "ऑनलाइन बैंकिंग ठगी के शिकार लोगों की मदद के लिए भारतीय रिज़र्व बैंक के नए नियम 1 जनवरी 2027, यानी इसी शुक्रवार से लागू होंगे।\n\nअगर किसी के डिजिटल ठगी में 50,000 रुपये तक डूब जाते हैं, तो बैंक नुक़सान का 85 प्रतिशत या 25,000 रुपये, जो भी कम हो, लौटा सकता है। यह मदद ज़िंदगी में सिर्फ़ एक बार ली जा सकती है।\n\nइसके लिए पीड़ित को जल्दी शिकायत करनी होगी: पाँच दिन के अंदर बैंक को, और साथ में साइबर क्राइम हेल्पलाइन 1930 या राष्ट्रीय साइबर क्राइम पोर्टल पर। पहले कुछ मामलों में यह समय सीमा सिर्फ़ तीन कामकाजी दिन थी।\n\nबैंकों को शिकायतें भी जल्दी निपटानी होंगी: देश के अंदर के भुगतान में 90 की जगह 45 दिन में। अगर बैंक कहे कि ग्राहक ने लापरवाही की, तो यह बैंक को साबित करना होगा।\n\nसलाह वही है: OTP या PIN कभी किसी को न बताएँ, और पैसे कटें तो फ़ौरन 1930 पर फ़ोन करें।"
+          },
+          "points": {
+            "en": [
+              "New RBI fraud rules start on 1 January 2027",
+              "For losses up to ₹50,000: 85% back, at most ₹25,000, once in a lifetime",
+              "Report to the bank and to 1930 or the cyber crime portal within five days",
+              "Banks must settle complaints in 45 days instead of 90"
+            ],
+            "hi": [
+              "आरबीआई के ठगी से जुड़े नए नियम 1 जनवरी 2027 से लागू",
+              "50,000 रुपये तक के नुक़सान पर 85% वापसी, अधिकतम 25,000 रुपये, ज़िंदगी में एक बार",
+              "पाँच दिन में बैंक और 1930 या साइबर क्राइम पोर्टल पर शिकायत करें",
+              "बैंकों को 90 की जगह 45 दिन में शिकायत निपटानी होगी"
+            ]
+          },
+          "source": {
+            "name": "Business Today",
+            "url": "https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "What is the most a fraud victim can get back under the new rules?",
+                "hi": "नए नियमों में ठगी के शिकार को ज़्यादा से ज़्यादा कितने रुपये वापस मिल सकते हैं?"
+              },
+              "options": {
+                "en": [
+                  "₹10,000",
+                  "₹50,000",
+                  "₹25,000"
+                ],
+                "hi": [
+                  "10,000 रुपये",
+                  "50,000 रुपये",
+                  "25,000 रुपये"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Within how many days must the fraud be reported?",
+                "hi": "ठगी की शिकायत कितने दिन के अंदर करनी होगी?"
+              },
+              "options": {
+                "en": [
+                  "Five days",
+                  "Thirty days",
+                  "One day"
+                ],
+                "hi": [
+                  "पाँच दिन",
+                  "तीस दिन",
+                  "एक दिन"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which helpline number is for cyber crime?",
+                "hi": "साइबर क्राइम की हेल्पलाइन का नंबर क्या है?"
+              },
+              "options": {
+                "en": [
+                  "112",
+                  "1930",
+                  "108"
+                ],
+                "hi": [
+                  "112",
+                  "1930",
+                  "108"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-c",
+          "unlock": "2026-12-28",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🏠",
+          "title": {
+            "en": "CM Saini visits Anil Vij in Ambala Cantt after his heart surgery",
+            "hi": "दिल के ऑपरेशन के बाद मुख्यमंत्री सैनी अंबाला छावनी में अनिल विज से मिले"
+          },
+          "body": {
+            "en": "Haryana Chief Minister Nayab Singh Saini went to Ambala Cantonment on Sunday to see Anil Vij, the state's Energy, Transport and Labour Minister.\n\nVij came home from hospital on Saturday after doctors fitted a pacemaker, a small device that keeps the heartbeat steady. The Chief Minister met him at his home, asked about his health and wished him a quick recovery. The two leaders also talked about several other matters.\n\nVij thanked the Chief Minister for setting up a committee on an old problem in Ambala Cantonment. Many properties in the cantonment's Excised Area are still held on old grants or leases, so families do not fully own them. The state formed a five-member committee on 18 December, on Vij's suggestion, to study whether these can be made freehold, meaning full ownership.\n\nThe committee will look at old land records, ownership rights and the legal side. It has been asked to give its suggestions within 30 days.",
+            "hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी रविवार को अंबाला छावनी में राज्य के ऊर्जा, परिवहन और श्रम मंत्री अनिल विज से मिलने पहुँचे।\n\nशनिवार को डॉक्टरों ने विज को पेसमेकर लगाया था, जो एक छोटा उपकरण है और दिल की धड़कन को ठीक रखता है। इसके बाद उन्हें अस्पताल से घर भेज दिया गया। मुख्यमंत्री ने उनके घर जाकर उनका हालचाल पूछा और जल्दी ठीक होने की कामना की। दोनों नेताओं ने कई और मुद्दों पर भी बात की।\n\nविज ने अंबाला छावनी की एक पुरानी समस्या पर समिति बनाने के लिए मुख्यमंत्री का धन्यवाद किया। छावनी के एक्साइज़्ड एरिया में कई संपत्तियाँ अब भी पुराने ग्रांट या लीज़ पर हैं, इसलिए परिवार उनके पूरे मालिक नहीं हैं। विज के सुझाव पर राज्य सरकार ने 18 दिसंबर को पाँच सदस्यों की समिति बनाई, जो देखेगी कि क्या इन्हें फ़्रीहोल्ड, यानी पूरे मालिकाना हक़ वाली संपत्ति बनाया जा सकता है।\n\nसमिति पुराने भूमि रिकॉर्ड, मालिकाना हक़ और क़ानूनी पहलुओं को देखेगी। उसे 30 दिन के अंदर अपने सुझाव देने को कहा गया है।"
+          },
+          "points": {
+            "en": [
+              "CM Nayab Singh Saini met Anil Vij at his Ambala Cantonment home on Sunday",
+              "Vij left hospital on Saturday after a pacemaker was fitted",
+              "A five-member committee will study freehold rights for old cantonment properties",
+              "The committee has 30 days to give its suggestions"
+            ],
+            "hi": [
+              "मुख्यमंत्री नायब सिंह सैनी रविवार को अंबाला छावनी में अनिल विज के घर पहुँचे",
+              "पेसमेकर लगने के बाद विज शनिवार को अस्पताल से घर लौटे",
+              "पाँच सदस्यों की समिति छावनी की पुरानी संपत्तियों को फ़्रीहोल्ड करने पर विचार करेगी",
+              "समिति को 30 दिन में सुझाव देने हैं"
+            ]
+          },
+          "source": {
+            "name": "The Tribune",
+            "url": "https://www.tribuneindia.com/news/haryana/cm-meets-vij-in-ambala-inquires-about-health/amp/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "What device did doctors fit for Anil Vij?",
+                "hi": "डॉक्टरों ने अनिल विज को कौन सा उपकरण लगाया?"
+              },
+              "options": {
+                "en": [
+                  "A hearing aid",
+                  "A pacemaker",
+                  "A knee implant"
+                ],
+                "hi": [
+                  "कान की मशीन",
+                  "पेसमेकर",
+                  "घुटने का इम्प्लांट"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How many members are on the new freehold committee?",
+                "hi": "फ़्रीहोल्ड पर बनी नई समिति में कितने सदस्य हैं?"
+              },
+              "options": {
+                "en": [
+                  "Three",
+                  "Seven",
+                  "Five"
+                ],
+                "hi": [
+                  "तीन",
+                  "सात",
+                  "पाँच"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Within how many days must the committee give its suggestions?",
+                "hi": "समिति को कितने दिन में सुझाव देने हैं?"
+              },
+              "options": {
+                "en": [
+                  "30 days",
+                  "90 days",
+                  "7 days"
+                ],
+                "hi": [
+                  "30 दिन",
+                  "90 दिन",
+                  "7 दिन"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-d",
+          "unlock": "2026-12-28",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Sooryavanshi's 66 off 25 balls helps India beat Sri Lanka 3-0",
+            "hi": "सूर्यवंशी के 25 गेंदों पर 66 रन, भारत ने श्रीलंका को 3-0 से हराया"
+          },
+          "body": {
+            "en": "India won the third and last T20 match against Sri Lanka in Pune on Sunday night by 17 runs. They had already won the series, and now they have won all three games, a 3-0 clean sweep.\n\nIndia batted first and made a huge 259 for 6 in their 20 overs. Young opener Vaibhav Sooryavanshi hit 66 from only 25 balls, with five fours and seven sixes.\n\nAfter some wickets fell in the middle overs, captain Shreyas Iyer and vice-captain Tilak Varma steadied the innings. Tilak made 54 from 31 balls and Iyer made 51 from 26 balls. Naman Dhir added a quick 30 not out at the end.\n\nSri Lanka chased hard and scored 242, but were all out with two balls left. Axar Patel and Shivam Dube took two wickets each.\n\nThe match was played at the Maharashtra Cricket Association Stadium.",
+            "hi": "भारत ने रविवार रात पुणे में श्रीलंका के ख़िलाफ़ तीसरा और आख़िरी टी20 मैच 17 रन से जीत लिया। सीरीज़ भारत पहले ही जीत चुका था, और अब उसने तीनों मैच जीतकर 3-0 से सफ़ाया कर दिया।\n\nभारत ने पहले बल्लेबाज़ी करते हुए 20 ओवर में 6 विकेट पर 259 रन का बड़ा स्कोर बनाया। युवा ओपनर वैभव सूर्यवंशी ने सिर्फ़ 25 गेंदों में 66 रन बनाए, जिनमें पाँच चौके और सात छक्के थे।\n\nबीच के ओवरों में कुछ विकेट गिरने के बाद कप्तान श्रेयस अय्यर और उपकप्तान तिलक वर्मा ने पारी सँभाली। तिलक ने 31 गेंदों पर 54 और अय्यर ने 26 गेंदों पर 51 रन बनाए। आख़िर में नमन धीर ने तेज़ी से नाबाद 30 रन जोड़े।\n\nश्रीलंका ने ज़ोरदार पीछा किया और 242 रन बनाए, लेकिन दो गेंद बाक़ी रहते पूरी टीम आउट हो गई। अक्षर पटेल और शिवम दुबे ने दो-दो विकेट लिए।\n\nयह मैच महाराष्ट्र क्रिकेट एसोसिएशन स्टेडियम में खेला गया।"
+          },
+          "points": {
+            "en": [
+              "India beat Sri Lanka by 17 runs in Pune to win the series 3-0",
+              "India made 259 for 6; Sri Lanka were all out for 242",
+              "Vaibhav Sooryavanshi hit 66 from 25 balls with seven sixes",
+              "Tilak Varma made 54 and captain Shreyas Iyer 51"
+            ],
+            "hi": [
+              "भारत ने पुणे में श्रीलंका को 17 रन से हराकर सीरीज़ 3-0 से जीती",
+              "भारत ने 6 विकेट पर 259 बनाए; श्रीलंका 242 पर ऑल आउट",
+              "वैभव सूर्यवंशी ने 25 गेंदों में सात छक्कों के साथ 66 रन बनाए",
+              "तिलक वर्मा ने 54 और कप्तान श्रेयस अय्यर ने 51 रन बनाए"
+            ]
+          },
+          "source": {
+            "name": "Free Press Journal",
+            "url": "https://www.freepressjournal.in/sports/ind-vs-sl-3rd-t20i-india-beat-sri-lanka-by-17-runs-complete-3-0-series-clean-sweep"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "In which city was the third T20 match played?",
+                "hi": "तीसरा टी20 मैच किस शहर में खेला गया?"
+              },
+              "options": {
+                "en": [
+                  "Mumbai",
+                  "Chennai",
+                  "Pune"
+                ],
+                "hi": [
+                  "मुंबई",
+                  "चेन्नई",
+                  "पुणे"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "By how many runs did India win?",
+                "hi": "भारत कितने रन से जीता?"
+              },
+              "options": {
+                "en": [
+                  "17",
+                  "5",
+                  "30"
+                ],
+                "hi": [
+                  "17",
+                  "5",
+                  "30"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Who is India's captain in this series?",
+                "hi": "इस सीरीज़ में भारत के कप्तान कौन हैं?"
+              },
+              "options": {
+                "en": [
+                  "Tilak Varma",
+                  "Shreyas Iyer",
+                  "Axar Patel"
+                ],
+                "hi": [
+                  "तिलक वर्मा",
+                  "श्रेयस अय्यर",
+                  "अक्षर पटेल"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-28-e",
+          "unlock": "2026-12-28",
+          "category": {
+            "en": "Culture",
+            "hi": "संस्कृति"
+          },
+          "icon": "📻",
+          "title": {
+            "en": "Last Mann Ki Baat of 2026: cheetahs, wetlands and Braille",
+            "hi": "2026 की आख़िरी मन की बात: चीते, आर्द्रभूमि और ब्रेल"
+          },
+          "body": {
+            "en": "Prime Minister Narendra Modi gave the last Mann Ki Baat radio talk of 2026 on Sunday, 27 December. It was the 141st episode.\n\nHe looked back on the year. He said India now has more than 60 cheetahs, and many of them were born here. Seven new Ramsar sites, which are wetlands of world importance, were added, taking India's total to 103. Sarnath joined the UNESCO World Heritage list, so India now has 45 heritage sites.\n\nAhead of World Braille Day on 4 January, he spoke about help for people who cannot see. Braille codes have been set for 13 Indian languages, and more than 2,000 railway stations now have Braille information.\n\nHe praised winter tourism in Uttarakhand, including skiing at Auli, and asked travellers to spend at least 5 percent of their trip budget on local products.\n\nHe also mentioned the India Biennale art show in Delhi, which runs until 21 March.",
+            "hi": "प्रधानमंत्री नरेंद्र मोदी ने रविवार, 27 दिसंबर को 2026 की आख़िरी मन की बात रेडियो पर की। यह इसका 141वाँ एपिसोड था।\n\nउन्होंने पूरे साल पर नज़र डाली। उन्होंने बताया कि भारत में अब 60 से ज़्यादा चीते हैं और इनमें से कई यहीं पैदा हुए हैं। सात नई रामसर साइट जुड़ीं, जो दुनिया के लिए अहम आर्द्रभूमि होती हैं, और अब भारत में कुल 103 हैं। सारनाथ यूनेस्को की विश्व धरोहर सूची में शामिल हुआ, जिससे भारत की धरोहर जगहें 45 हो गई हैं।\n\n4 जनवरी को विश्व ब्रेल दिवस से पहले उन्होंने दृष्टिबाधित लोगों के लिए हुए कामों की बात की। 13 भारतीय भाषाओं के लिए ब्रेल कोड तय किए गए हैं, और 2,000 से ज़्यादा रेलवे स्टेशनों पर अब ब्रेल में जानकारी मिलती है।\n\nउन्होंने उत्तराखंड में सर्दियों के पर्यटन की तारीफ़ की, जिसमें औली की स्कीइंग भी शामिल है, और यात्रियों से कहा कि वे घूमने के बजट का कम से कम 5 प्रतिशत स्थानीय चीज़ों पर ख़र्च करें।\n\nउन्होंने दिल्ली में चल रही इंडिया बिएनाले कला प्रदर्शनी का भी ज़िक्र किया, जो 21 मार्च तक चलेगी।"
+          },
+          "points": {
+            "en": [
+              "The 141st Mann Ki Baat was the last of 2026",
+              "India has more than 60 cheetahs and 103 Ramsar wetland sites",
+              "Sarnath joined the UNESCO list; India now has 45 heritage sites",
+              "Braille information is now at more than 2,000 railway stations"
+            ],
+            "hi": [
+              "141वीं मन की बात 2026 की आख़िरी थी",
+              "भारत में 60 से ज़्यादा चीते और 103 रामसर आर्द्रभूमि साइट हैं",
+              "सारनाथ यूनेस्को सूची में शामिल; भारत में अब 45 धरोहर जगहें",
+              "2,000 से ज़्यादा रेलवे स्टेशनों पर अब ब्रेल में जानकारी"
+            ]
+          },
+          "source": {
+            "name": "India TV",
+            "url": "https://www.indiatvnews.com/news/india/mann-ki-baat-141st-episode-pm-modi-addresses-nation-today-key-highlights-2026-12-27-1062963"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Which episode of Mann Ki Baat was this?",
+                "hi": "यह मन की बात का कौन सा एपिसोड था?"
+              },
+              "options": {
+                "en": [
+                  "100th",
+                  "141st",
+                  "125th"
+                ],
+                "hi": [
+                  "100वाँ",
+                  "141वाँ",
+                  "125वाँ"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which place joined the UNESCO World Heritage list this year?",
+                "hi": "इस साल कौन सी जगह यूनेस्को विश्व धरोहर सूची में शामिल हुई?"
+              },
+              "options": {
+                "en": [
+                  "Sarnath",
+                  "Khajuraho",
+                  "Hampi"
+                ],
+                "hi": [
+                  "सारनाथ",
+                  "खजुराहो",
+                  "हम्पी"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "How many cheetahs does India now have?",
+                "hi": "भारत में अब कितने चीते हैं?"
+              },
+              "options": {
+                "en": [
+                  "About 20",
+                  "About 40",
+                  "More than 60"
+                ],
+                "hi": [
+                  "लगभग 20",
+                  "लगभग 40",
+                  "60 से ज़्यादा"
+                ]
+              },
+              "answer": 2
+            }
+          ]
         }
   ],
 
