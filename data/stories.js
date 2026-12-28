@@ -6070,6 +6070,476 @@ window.AKK_DATA = {
               "answer": 2
             }
           ]
+        },
+        {
+          "id": "2026-12-29-a",
+          "unlock": "2026-12-29",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🗳️",
+          "title": {
+            "en": "Lok Sabha tribal debate: uproar over Rahul Gandhi's 'vanvasi' remark",
+            "hi": "लोकसभा में आदिवासी मुद्दों पर बहस: राहुल गांधी की 'वनवासी' टिप्पणी पर हंगामा"
+          },
+          "body": {
+            "en": "The Lok Sabha held a debate on Monday on the rights and dignity of tribal people. The government had agreed to it after opposition protests earlier in the session. Many BJP MPs came dressed in traditional tribal clothes.\n\nLeader of the Opposition Rahul Gandhi said the tribal belt was \"under attack\". He alleged that tribal land had been handed over to big industrialists, and named the Adani group. Pointing at the government benches, he said the BJP's tribal MPs were \"vanvasi\", not Adivasi. He said \"vanvasi\" was the RSS's word, not his.\n\nThis caused an uproar. Parliamentary Affairs Minister Kiren Rijiju said every tribal MP sitting there was a real Adivasi, and asked Rahul Gandhi to prove his claim about the land. Speaker Om Birla said the word itself was not the problem, but saying the MPs were not real Adivasis was. BJP MP Dhaval Patel of Valsad in Gujarat, who comes from a tribal community, asked who Rahul Gandhi was to judge them.\n\nThe Rajya Sabha takes up a debate on tribal issues on Tuesday.",
+            "hi": "सोमवार को लोकसभा में आदिवासियों के अधिकार और सम्मान पर बहस हुई। सत्र में पहले हुए विपक्ष के विरोध के बाद सरकार इस बहस के लिए तैयार हुई थी। भाजपा के कई सांसद पारंपरिक आदिवासी पोशाक पहनकर आए।\n\nविपक्ष के नेता राहुल गांधी ने कहा कि आदिवासी इलाक़ों पर \"हमला\" हो रहा है। उन्होंने आरोप लगाया कि आदिवासियों की ज़मीन बड़े उद्योगपतियों को दी गई, और अदाणी समूह का नाम लिया। सरकार की ओर इशारा करते हुए उन्होंने कहा कि भाजपा के आदिवासी सांसद \"वनवासी\" हैं, आदिवासी नहीं। उन्होंने कहा कि \"वनवासी\" शब्द आरएसएस का है, उनका नहीं।\n\nइस पर सदन में हंगामा हो गया। संसदीय कार्य मंत्री किरेन रिजिजू ने कहा कि यहाँ बैठे सभी आदिवासी सांसद असली आदिवासी हैं, और राहुल गांधी से ज़मीन वाले दावे का सबूत माँगा। लोकसभा अध्यक्ष ओम बिरला ने कहा कि दिक़्क़त शब्द से नहीं, बल्कि यह कहने से है कि ये सांसद असली आदिवासी नहीं हैं। गुजरात के वलसाड से भाजपा सांसद धवल पटेल, जो ख़ुद आदिवासी समाज से हैं, ने पूछा कि राहुल गांधी कौन होते हैं यह तय करने वाले।\n\nमंगलवार को राज्यसभा में आदिवासी मुद्दों पर बहस होगी।"
+          },
+          "points": {
+            "en": [
+              "The Lok Sabha debated tribal rights and dignity on Monday",
+              "Rahul Gandhi alleged tribal land was given to industrialists, naming Adani",
+              "His remark that BJP tribal MPs are \"vanvasi\", not Adivasi, caused an uproar",
+              "Minister Kiren Rijiju said all of them are real Adivasis and asked for proof"
+            ],
+            "hi": [
+              "सोमवार को लोकसभा में आदिवासियों के अधिकार और सम्मान पर बहस हुई",
+              "राहुल गांधी ने आरोप लगाया कि आदिवासी ज़मीन उद्योगपतियों को दी गई, और अदाणी का नाम लिया",
+              "भाजपा के आदिवासी सांसदों को \"वनवासी\" कहने पर हंगामा हुआ",
+              "मंत्री किरेन रिजिजू ने कहा कि सभी असली आदिवासी हैं और सबूत माँगा"
+            ]
+          },
+          "source": {
+            "name": "NewsDrum (PTI)",
+            "url": "https://www.newsdrum.in/national/rahul-gandhi-tribal-mps-not-adivasi-vanvasi-bjp-mp-dhaval-patel-fake-gandhi-12957563"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "What word did Rahul Gandhi use for the BJP's tribal MPs?",
+                "hi": "राहुल गांधी ने भाजपा के आदिवासी सांसदों के लिए कौन-सा शब्द इस्तेमाल किया?"
+              },
+              "options": {
+                "en": [
+                  "Vanvasi",
+                  "Girijan",
+                  "Pahadi"
+                ],
+                "hi": [
+                  "वनवासी",
+                  "गिरिजन",
+                  "पहाड़ी"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which minister said all the tribal MPs were real Adivasis?",
+                "hi": "किस मंत्री ने कहा कि सभी आदिवासी सांसद असली आदिवासी हैं?"
+              },
+              "options": {
+                "en": [
+                  "Amit Shah",
+                  "Kiren Rijiju",
+                  "Nitin Gadkari"
+                ],
+                "hi": [
+                  "अमित शाह",
+                  "किरेन रिजिजू",
+                  "नितिन गडकरी"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which House debates tribal issues on Tuesday?",
+                "hi": "मंगलवार को किस सदन में आदिवासी मुद्दों पर बहस होगी?"
+              },
+              "options": {
+                "en": [
+                  "Gujarat Assembly",
+                  "Delhi Assembly",
+                  "Rajya Sabha"
+                ],
+                "hi": [
+                  "गुजरात विधानसभा",
+                  "दिल्ली विधानसभा",
+                  "राज्यसभा"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-b",
+          "unlock": "2026-12-29",
+          "category": {
+            "en": "Weather",
+            "hi": "मौसम"
+          },
+          "icon": "❄️",
+          "title": {
+            "en": "Heaviest snow in years: at least 11 dead in Jammu and Kashmir",
+            "hi": "बरसों की सबसे भारी बर्फ़बारी: जम्मू-कश्मीर में कम से कम 11 की मौत"
+          },
+          "body": {
+            "en": "Jammu and Kashmir has had its heaviest snowfall in years. It began on the night of 24 December, and the weather started to improve only on Monday. At least 11 people have died and about seven are missing.\n\nFour tourists from Odisha died when a boulder fell on their taxi near Banihal. In Bandipora district, three people died in an avalanche. Houses collapsed under the snow in Gurez and Ganderbal. In Ladakh, an avalanche near Drass killed two people, while 63 others were brought to safety.\n\nSrinagar got about 30 cm of snow in one day, its heaviest December day in more than ten years. Gulmarg got 67.5 cm. The Jammu–Srinagar highway has been shut since Friday, and many flights from Srinagar were cancelled. Trains kept running and carried more than 25,000 passengers over two days.\n\nThe Army, police and disaster teams began moving stranded people on Monday. Chief Minister Omar Abdullah ordered that power be restored to hospitals first. The weather office says more snow may come on 3 and 4 January.",
+            "hi": "जम्मू-कश्मीर में बरसों बाद इतनी भारी बर्फ़ गिरी है। बर्फ़बारी 24 दिसंबर की रात शुरू हुई और मौसम सोमवार को जाकर सुधरने लगा। कम से कम 11 लोगों की जान गई है और लगभग सात लापता हैं।\n\nबनिहाल के पास ओडिशा के चार पर्यटकों की टैक्सी पर पत्थर गिरा, जिससे उनकी मौत हो गई। बांदीपोरा ज़िले में हिमस्खलन से तीन लोग मारे गए। गुरेज़ और गांदरबल में बर्फ़ के बोझ से घर गिर गए। लद्दाख में द्रास के पास हिमस्खलन में दो लोगों की मौत हुई, जबकि 63 लोगों को सुरक्षित निकाला गया।\n\nश्रीनगर में एक दिन में लगभग 30 सेंटीमीटर बर्फ़ गिरी, जो दस साल से ज़्यादा समय में दिसंबर के किसी एक दिन की सबसे ज़्यादा है। गुलमर्ग में 67.5 सेंटीमीटर बर्फ़ गिरी। जम्मू–श्रीनगर राजमार्ग शुक्रवार से बंद है और श्रीनगर से कई उड़ानें रद्द हुईं। रेलगाड़ियाँ चलती रहीं और दो दिनों में 25,000 से ज़्यादा यात्रियों को ले गईं।\n\nसोमवार को सेना, पुलिस और आपदा दलों ने फँसे लोगों को निकालना शुरू किया। मुख्यमंत्री उमर अब्दुल्ला ने सबसे पहले अस्पतालों की बिजली बहाल करने का आदेश दिया। मौसम विभाग के अनुसार 3 और 4 जनवरी को फिर बर्फ़ गिर सकती है।"
+          },
+          "points": {
+            "en": [
+              "At least 11 dead and about seven missing in Jammu and Kashmir",
+              "Srinagar had its heaviest one-day December snow in over ten years",
+              "The Jammu–Srinagar highway has been shut since Friday; flights were cancelled",
+              "More snow is forecast for 3 and 4 January"
+            ],
+            "hi": [
+              "जम्मू-कश्मीर में कम से कम 11 की मौत, लगभग सात लापता",
+              "श्रीनगर में दस साल से ज़्यादा में दिसंबर के एक दिन की सबसे भारी बर्फ़",
+              "जम्मू–श्रीनगर राजमार्ग शुक्रवार से बंद, उड़ानें रद्द",
+              "3 और 4 जनवरी को फिर बर्फ़बारी का अनुमान"
+            ]
+          },
+          "source": {
+            "name": "Down To Earth",
+            "url": "https://www.downtoearth.org.in/climate-change/kashmir-snowfall-11-dead-seven-missing-as-avalanches-hit-gurez"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Tourists from which state died when a boulder hit their taxi?",
+                "hi": "टैक्सी पर पत्थर गिरने से किस राज्य के पर्यटकों की मौत हुई?"
+              },
+              "options": {
+                "en": [
+                  "Kerala",
+                  "Odisha",
+                  "Punjab"
+                ],
+                "hi": [
+                  "केरल",
+                  "ओडिशा",
+                  "पंजाब"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "About how much snow fell in Srinagar in one day?",
+                "hi": "श्रीनगर में एक दिन में लगभग कितनी बर्फ़ गिरी?"
+              },
+              "options": {
+                "en": [
+                  "1 metre",
+                  "10 cm",
+                  "30 cm"
+                ],
+                "hi": [
+                  "1 मीटर",
+                  "10 सेंटीमीटर",
+                  "30 सेंटीमीटर"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "When is more snow forecast?",
+                "hi": "अगली बर्फ़बारी का अनुमान कब है?"
+              },
+              "options": {
+                "en": [
+                  "3 and 4 January",
+                  "31 December",
+                  "15 January"
+                ],
+                "hi": [
+                  "3 और 4 जनवरी",
+                  "31 दिसंबर",
+                  "15 जनवरी"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-c",
+          "unlock": "2026-12-29",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📈",
+          "title": {
+            "en": "Sensex gains 340 points, but the rupee slips past 93 to the dollar",
+            "hi": "सेंसेक्स 340 अंक चढ़ा, पर रुपया फिसलकर डॉलर के मुक़ाबले 93 के पार"
+          },
+          "body": {
+            "en": "Share markets ended higher on Monday after a weak start. The Sensex rose 340 points to close at 82,519. The Nifty gained 110 points to end at 25,391.\n\nBuying was led by private banks, IT companies and property firms. Max Healthcare, Dr. Reddy's and Adani Ports were among the top gainers on the Nifty. Tata Consumer, Shriram Finance and Maruti Suzuki were among the losers. Experts said the rise was narrow, as many shares did not join in.\n\nSome bank shares were under pressure after reports of cyber security problems at Bank of India and Axis Bank. Government bank shares also fell.\n\nThe rupee weakened to 93.21 against the US dollar. A strong dollar, year-end demand for money and slower buying by foreign investors pulled it down. A weaker rupee makes imported goods such as oil and electronics costlier.\n\nCrude oil was cheaper, with Brent at around 88 to 90 dollars a barrel. Gold and silver prices also fell on the day.",
+            "hi": "सोमवार को कमज़ोर शुरुआत के बाद शेयर बाज़ार बढ़त के साथ बंद हुए। सेंसेक्स 340 अंक चढ़कर 82,519 पर बंद हुआ। निफ़्टी 110 अंक बढ़कर 25,391 पर रहा।\n\nनिजी बैंकों, आईटी कंपनियों और रियल एस्टेट के शेयरों में ख़रीदारी सबसे ज़्यादा रही। निफ़्टी में मैक्स हेल्थकेयर, डॉ. रेड्डीज़ और अदाणी पोर्ट्स सबसे ज़्यादा चढ़ने वालों में थे। टाटा कंज़्यूमर, श्रीराम फ़ाइनेंस और मारुति सुज़ुकी गिरने वालों में रहे। जानकारों ने कहा कि बढ़त कुछ ही शेयरों तक सीमित रही।\n\nबैंक ऑफ़ इंडिया और एक्सिस बैंक में साइबर सुरक्षा से जुड़ी दिक़्क़तों की ख़बरों के बाद कुछ बैंक शेयरों पर दबाव रहा। सरकारी बैंकों के शेयर भी गिरे।\n\nरुपया कमज़ोर होकर एक अमेरिकी डॉलर के मुक़ाबले 93.21 पर पहुँच गया। मज़बूत डॉलर, साल के आख़िर में पैसे की माँग और विदेशी निवेशकों की धीमी ख़रीदारी ने इसे नीचे खींचा। रुपया कमज़ोर होने से तेल और इलेक्ट्रॉनिक सामान जैसी आयात की चीज़ें महँगी होती हैं।\n\nकच्चा तेल सस्ता हुआ और ब्रेंट लगभग 88 से 90 डॉलर प्रति बैरल पर रहा। उस दिन सोने और चाँदी के दाम भी गिरे।"
+          },
+          "points": {
+            "en": [
+              "The Sensex rose 340 points to 82,519; the Nifty ended at 25,391",
+              "Private banks, IT and property shares led the gains",
+              "The rupee weakened to 93.21 to the US dollar",
+              "Crude oil, gold and silver were cheaper"
+            ],
+            "hi": [
+              "सेंसेक्स 340 अंक चढ़कर 82,519 पर, निफ़्टी 25,391 पर बंद",
+              "निजी बैंक, आईटी और रियल एस्टेट शेयरों ने बढ़त दिलाई",
+              "रुपया कमज़ोर होकर डॉलर के मुक़ाबले 93.21 पर",
+              "कच्चा तेल, सोना और चाँदी सस्ते हुए"
+            ]
+          },
+          "source": {
+            "name": "Asianet Newsable (ANI)",
+            "url": "https://newsable.asianetnews.com/business/mumbai-equity-markets-recover-from-early-losses-to-close-higher-monday-articleshow-iscin3z"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many points did the Sensex gain on Monday?",
+                "hi": "सोमवार को सेंसेक्स कितने अंक चढ़ा?"
+              },
+              "options": {
+                "en": [
+                  "About 50",
+                  "About 1,000",
+                  "About 340"
+                ],
+                "hi": [
+                  "लगभग 50",
+                  "लगभग 1,000",
+                  "लगभग 340"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Where did the rupee end against the US dollar?",
+                "hi": "अमेरिकी डॉलर के मुक़ाबले रुपया कहाँ रहा?"
+              },
+              "options": {
+                "en": [
+                  "93.21",
+                  "83.21",
+                  "99.21"
+                ],
+                "hi": [
+                  "93.21",
+                  "83.21",
+                  "99.21"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Cyber security problems were reported at Bank of India and which other bank?",
+                "hi": "बैंक ऑफ़ इंडिया के अलावा किस बैंक में साइबर सुरक्षा की दिक़्क़त की ख़बर आई?"
+              },
+              "options": {
+                "en": [
+                  "HDFC Bank",
+                  "Axis Bank",
+                  "Canara Bank"
+                ],
+                "hi": [
+                  "एचडीएफ़सी बैंक",
+                  "एक्सिस बैंक",
+                  "केनरा बैंक"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-d",
+          "unlock": "2026-12-29",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🚌",
+          "title": {
+            "en": "Ambala City to get an electric bus depot and 20 new buses in 2027",
+            "hi": "अंबाला सिटी को 2027 में मिलेगा इलेक्ट्रिक बस डिपो और 20 नई बसें"
+          },
+          "body": {
+            "en": "Bus travellers in Ambala can look forward to some changes next year.\n\nA modern depot and workshop for electric buses is being built in Ambala City. It should be ready in 2027 and will be able to charge 10 buses at the same time. The Ambala Roadways depot also expects about 20 new ordinary buses, which will run on new routes.\n\nA new bus stand with nine bays is being built at Narayangarh, and it is also due next year. In Mulana, two new bus shelters on both sides of the highway are ready and will open in the new year. An underpass between the Ambala Cantt bus stand and the railway station has also been proposed.\n\nAshwani Dogra, general manager of the Ambala depot, shared the plans.\n\nThis year the Ambala depot got 25 electric buses. Ambala Cantt bus stand was repaired at a cost of about ₹92 lakh. Electric buses also started running from Ambala Cantt to Kalka–Baddi, Pinjore–Panchkula and Raipur Rani–Kurukshetra.",
+            "hi": "अगले साल अंबाला के बस यात्रियों के लिए कुछ अच्छी ख़बरें हैं।\n\nअंबाला सिटी में इलेक्ट्रिक बसों के लिए एक आधुनिक डिपो और वर्कशॉप बन रहा है। यह 2027 में तैयार होना चाहिए और इसमें एक साथ 10 बसें चार्ज हो सकेंगी। अंबाला रोडवेज़ डिपो को लगभग 20 नई साधारण बसें भी मिलने की उम्मीद है, जो नए रास्तों पर चलेंगी।\n\nनारायणगढ़ में नौ काउंटर वाला नया बस अड्डा बन रहा है, जो अगले साल तक पूरा होना है। मुलाना में हाईवे के दोनों ओर दो नए बस शेल्टर बनकर तैयार हैं और नए साल में शुरू होंगे। अंबाला कैंट बस अड्डे और रेलवे स्टेशन के बीच एक अंडरपास का प्रस्ताव भी है।\n\nअंबाला डिपो के महाप्रबंधक अश्वनी डोगरा ने ये योजनाएँ बताईं।\n\nइस साल अंबाला डिपो को 25 इलेक्ट्रिक बसें मिलीं। अंबाला कैंट बस अड्डे की मरम्मत पर लगभग 92 लाख रुपये ख़र्च हुए। अंबाला कैंट से कालका–बद्दी, पिंजौर–पंचकूला और रायपुर रानी–कुरुक्षेत्र के लिए इलेक्ट्रिक बसें भी शुरू हुईं।"
+          },
+          "points": {
+            "en": [
+              "A new electric bus depot in Ambala City will charge 10 buses at once",
+              "About 20 new buses are expected for Ambala Roadways",
+              "A nine-bay bus stand is coming up at Narayangarh",
+              "The Ambala depot got 25 electric buses in 2026"
+            ],
+            "hi": [
+              "अंबाला सिटी के नए इलेक्ट्रिक डिपो में एक साथ 10 बसें चार्ज होंगी",
+              "अंबाला रोडवेज़ को लगभग 20 नई बसें मिलने की उम्मीद",
+              "नारायणगढ़ में नौ काउंटर वाला बस अड्डा बन रहा है",
+              "2026 में अंबाला डिपो को 25 इलेक्ट्रिक बसें मिलीं"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/the-city-will-get-a-modern-electric-depot-and-20-new-buses-will-run-on-new-routes-ambala-news-c-36-1-sknl1003-174737-2026-12-29"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many buses can the new depot charge at the same time?",
+                "hi": "नए डिपो में एक साथ कितनी बसें चार्ज हो सकेंगी?"
+              },
+              "options": {
+                "en": [
+                  "10",
+                  "4",
+                  "50"
+                ],
+                "hi": [
+                  "10",
+                  "4",
+                  "50"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Where is a new nine-bay bus stand being built?",
+                "hi": "नौ काउंटर वाला नया बस अड्डा कहाँ बन रहा है?"
+              },
+              "options": {
+                "en": [
+                  "Barara",
+                  "Saha",
+                  "Narayangarh"
+                ],
+                "hi": [
+                  "बराड़ा",
+                  "साहा",
+                  "नारायणगढ़"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How many electric buses did the Ambala depot get in 2026?",
+                "hi": "2026 में अंबाला डिपो को कितनी इलेक्ट्रिक बसें मिलीं?"
+              },
+              "options": {
+                "en": [
+                  "10",
+                  "25",
+                  "100"
+                ],
+                "hi": [
+                  "10",
+                  "25",
+                  "100"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-e",
+          "unlock": "2026-12-29",
+          "category": {
+            "en": "Sport",
+            "hi": "खेल"
+          },
+          "icon": "♟️",
+          "title": {
+            "en": "20-year-old Pranav Venkatesh becomes world rapid chess champion",
+            "hi": "20 साल के प्रणव वेंकटेश बने विश्व रैपिड शतरंज चैंपियन"
+          },
+          "body": {
+            "en": "India has a new world chess champion. Pranav Venkatesh, who is 20, won the World Rapid Chess Championship in Istanbul, Turkey, on Monday.\n\nHe scored 10 points out of 13 and finished ahead of Norway's Magnus Carlsen, the defending champion, who ended with 9.5. In the last round Pranav beat fellow Indian R Praggnanandhaa. Carlsen could only draw his final game, against Nodirbek Abdusattorov of Uzbekistan.\n\nViswanathan Anand is the only other Indian to have won this open world rapid title. In rapid chess, players get much less time for their moves than in a normal game.\n\nPranav said the win came as a surprise. He said he had drawn many games but won some important ones at the end. Carlsen, who had won the rapid title six times, said the result came out of nowhere and that this event often turns into a sprint at the finish.\n\nThe World Blitz Championship, an even faster form of chess, starts on Tuesday in the same city.",
+            "hi": "भारत को शतरंज का एक नया विश्व चैंपियन मिला है। 20 साल के प्रणव वेंकटेश ने सोमवार को तुर्की के इस्तांबुल में विश्व रैपिड शतरंज चैंपियनशिप जीत ली।\n\nउन्होंने 13 में से 10 अंक बनाए और पिछले चैंपियन नॉर्वे के मैग्नस कार्लसन से आगे रहे, जिनके 9.5 अंक रहे। आख़िरी दौर में प्रणव ने भारत के ही आर प्रज्ञानानंदा को हराया। कार्लसन अपनी आख़िरी बाज़ी में उज़्बेकिस्तान के नोदिरबेक अब्दुसत्तोरोव से सिर्फ़ ड्रॉ खेल पाए।\n\nविश्वनाथन आनंद के अलावा कोई और भारतीय यह ओपन विश्व रैपिड ख़िताब नहीं जीत पाया था। रैपिड शतरंज में खिलाड़ियों को चालों के लिए सामान्य बाज़ी से काफ़ी कम समय मिलता है।\n\nप्रणव ने कहा कि यह जीत उनके लिए हैरानी भरी है। उन्होंने बताया कि उनकी कई बाज़ियाँ ड्रॉ रहीं, पर आख़िर में उन्होंने कुछ अहम बाज़ियाँ जीतीं। छह बार के रैपिड चैंपियन कार्लसन ने कहा कि यह नतीजा अचानक आया और यह प्रतियोगिता अक्सर आख़िर में तेज़ दौड़ बन जाती है।\n\nइससे भी तेज़ शतरंज वाली विश्व ब्लिट्ज़ चैंपियनशिप मंगलवार से इसी शहर में शुरू हो रही है।"
+          },
+          "points": {
+            "en": [
+              "Pranav Venkatesh, 20, won the world rapid chess title in Istanbul",
+              "He scored 10 out of 13, half a point ahead of Magnus Carlsen",
+              "He beat R Praggnanandhaa in the final round",
+              "Viswanathan Anand is the only other Indian to win the open title"
+            ],
+            "hi": [
+              "20 साल के प्रणव वेंकटेश ने इस्तांबुल में विश्व रैपिड शतरंज ख़िताब जीता",
+              "उन्होंने 13 में से 10 अंक बनाए, मैग्नस कार्लसन से आधा अंक आगे",
+              "आख़िरी दौर में उन्होंने आर प्रज्ञानानंदा को हराया",
+              "विश्वनाथन आनंद के बाद यह ओपन ख़िताब जीतने वाले वे दूसरे भारतीय हैं"
+            ]
+          },
+          "source": {
+            "name": "ANI",
+            "url": "https://www.aninews.in/news/sports/others/pranav-venkatesh-crowned-2026-world-rapid-champion-becomes-second-indian-after-viswanathan-anand20261228223543/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "In which city was the championship held?",
+                "hi": "यह चैंपियनशिप किस शहर में हुई?"
+              },
+              "options": {
+                "en": [
+                  "Chennai",
+                  "Dubai",
+                  "Istanbul"
+                ],
+                "hi": [
+                  "चेन्नई",
+                  "दुबई",
+                  "इस्तांबुल"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How many points did Pranav score?",
+                "hi": "प्रणव ने कितने अंक बनाए?"
+              },
+              "options": {
+                "en": [
+                  "8 out of 13",
+                  "10 out of 13",
+                  "13 out of 13"
+                ],
+                "hi": [
+                  "13 में से 8",
+                  "13 में से 10",
+                  "13 में से 13"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Whom did Pranav beat in the final round?",
+                "hi": "आख़िरी दौर में प्रणव ने किसे हराया?"
+              },
+              "options": {
+                "en": [
+                  "R Praggnanandhaa",
+                  "Magnus Carlsen",
+                  "Viswanathan Anand"
+                ],
+                "hi": [
+                  "आर प्रज्ञानानंदा",
+                  "मैग्नस कार्लसन",
+                  "विश्वनाथन आनंद"
+                ]
+              },
+              "answer": 0
+            }
+          ]
         }
   ],
 
