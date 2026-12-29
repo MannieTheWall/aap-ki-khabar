@@ -6540,6 +6540,476 @@ window.AKK_DATA = {
               "answer": 0
             }
           ]
+        },
+        {
+          "id": "2026-12-30-a",
+          "unlock": "2026-12-30",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Rajya Sabha debates tribal rights; Kharge and ministers trade charges",
+            "hi": "राज्यसभा में आदिवासी अधिकारों पर बहस; खड़गे और मंत्रियों में तीखी नोकझोंक"
+          },
+          "body": {
+            "en": "The Rajya Sabha held a debate on Tuesday on the rights and development of tribal people. The Lok Sabha had a similar debate the day before.\n\nLeader of the Opposition Mallikarjun Kharge said the government had weakened laws that protect tribal people, such as the Forest Rights Act and PESA, a law that gives village councils in tribal areas a say over their land. He said tribal rights over water, forest and land had been worn away over the last 12 years. He also objected to the word \"vanvasi\" (forest dweller), saying the right word is \"Adivasi\".\n\nParliamentary Affairs Minister Kiren Rijiju said Kharge had been given double his allotted time to speak. He said he was the first tribal person to hold his ministry, and gave the credit to Prime Minister Narendra Modi.\n\nTribal Affairs Minister Jual Oram replied to the debate and defended the word \"vanvasi\". During his reply he made a remark about Rahul Gandhi, and Congress MPs stood up to protest. He withdrew it at once, and the Chair said it would be removed from the record.",
+            "hi": "मंगलवार को राज्यसभा में आदिवासियों के अधिकार और विकास पर बहस हुई। इससे एक दिन पहले लोकसभा में भी ऐसी ही बहस हुई थी।\n\nविपक्ष के नेता मल्लिकार्जुन खड़गे ने कहा कि सरकार ने आदिवासियों की रक्षा करने वाले क़ानूनों को कमज़ोर किया है, जैसे वन अधिकार क़ानून और पेसा क़ानून। पेसा क़ानून आदिवासी इलाक़ों की ग्राम सभाओं को अपनी ज़मीन से जुड़े फ़ैसलों में आवाज़ देता है। उन्होंने कहा कि पिछले 12 सालों में जल, जंगल और ज़मीन पर आदिवासियों के अधिकार घटे हैं। उन्होंने \"वनवासी\" शब्द पर भी आपत्ति की और कहा कि सही शब्द \"आदिवासी\" है।\n\nसंसदीय कार्य मंत्री किरेन रिजिजू ने कहा कि खड़गे को बोलने के लिए तय समय से दोगुना समय दिया गया। उन्होंने कहा कि वे इस मंत्रालय को संभालने वाले पहले आदिवासी हैं, और इसका श्रेय प्रधानमंत्री नरेंद्र मोदी को दिया।\n\nजनजातीय कार्य मंत्री जुएल ओराम ने बहस का जवाब दिया और \"वनवासी\" शब्द का बचाव किया। जवाब के दौरान उन्होंने राहुल गांधी पर एक टिप्पणी की, जिस पर कांग्रेस सांसद विरोध में खड़े हो गए। उन्होंने तुरंत वह टिप्पणी वापस ले ली, और सभापति ने कहा कि उसे रिकॉर्ड से हटा दिया जाएगा।"
+          },
+          "points": {
+            "en": [
+              "The Rajya Sabha debated tribal rights and development on Tuesday",
+              "Kharge said laws such as the Forest Rights Act and PESA had been weakened",
+              "Kiren Rijiju said Kharge was given double his allotted time",
+              "Jual Oram withdrew a remark about Rahul Gandhi after Congress protests"
+            ],
+            "hi": [
+              "मंगलवार को राज्यसभा में आदिवासियों के अधिकार और विकास पर बहस हुई",
+              "खड़गे ने कहा कि वन अधिकार क़ानून और पेसा जैसे क़ानून कमज़ोर किए गए",
+              "किरेन रिजिजू ने कहा कि खड़गे को तय समय से दोगुना समय मिला",
+              "कांग्रेस के विरोध के बाद जुएल ओराम ने राहुल गांधी पर की गई टिप्पणी वापस ली"
+            ]
+          },
+          "source": {
+            "name": "Social News XYZ (IANS)",
+            "url": "https://www.socialnews.xyz/2026/12/29/kharge-targets-centre-in-rajya-sabha-over-vanvasi-terminology-weakening-of-tribal-laws/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Which House of Parliament held the tribal rights debate on Tuesday?",
+                "hi": "मंगलवार को संसद के किस सदन में आदिवासी अधिकारों पर बहस हुई?"
+              },
+              "options": {
+                "en": [
+                  "Lok Sabha",
+                  "Rajya Sabha",
+                  "A state assembly"
+                ],
+                "hi": [
+                  "लोकसभा",
+                  "राज्यसभा",
+                  "एक राज्य विधानसभा"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Who said that tribal protection laws had been weakened?",
+                "hi": "किसने कहा कि आदिवासियों की रक्षा करने वाले क़ानून कमज़ोर किए गए?"
+              },
+              "options": {
+                "en": [
+                  "Mallikarjun Kharge",
+                  "Kiren Rijiju",
+                  "Jual Oram"
+                ],
+                "hi": [
+                  "मल्लिकार्जुन खड़गे",
+                  "किरेन रिजिजू",
+                  "जुएल ओराम"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What did Jual Oram do after Congress MPs protested his remark?",
+                "hi": "कांग्रेस सांसदों के विरोध के बाद जुएल ओराम ने क्या किया?"
+              },
+              "options": {
+                "en": [
+                  "He repeated it",
+                  "He walked out",
+                  "He withdrew it"
+                ],
+                "hi": [
+                  "उसे दोहराया",
+                  "सदन से बाहर चले गए",
+                  "उसे वापस ले लिया"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-b",
+          "unlock": "2026-12-30",
+          "category": {
+            "en": "National",
+            "hi": "देश"
+          },
+          "icon": "🚨",
+          "title": {
+            "en": "Seven men killed in an ambush in Manipur's Kamjong district",
+            "hi": "मणिपुर के कामजोंग ज़िले में घात लगाकर हमला, सात लोगों की मौत"
+          },
+          "body": {
+            "en": "Seven men from the Tangkhul Naga community were shot dead in an ambush in Manipur's Kamjong district on Monday evening. Two others were hurt, with gunshot wounds to their hands, and are being treated.\n\nThe attack happened on the Kamjong–Chatric road, about 16 km from the district headquarters. Those killed included four community leaders, a student activist and two village guards. A Naga body, the Tangkhul Naga Long, said the group was checking reports of militant activity, and it blamed Kuki militants. Police have not said who carried out the attack, and no group has claimed it.\n\nManipur Police said security forces have started search operations to catch the attackers. Former Chief Minister N. Biren Singh condemned the killings and called for a firm crackdown, and also for restraint. The state Congress blamed the BJP-led state government for a breakdown of law and order.\n\nTension between Naga and Kuki groups has grown this year. Three days before this attack, a Kuki man was reportedly killed in an ambush in the same district.",
+            "hi": "सोमवार शाम मणिपुर के कामजोंग ज़िले में घात लगाकर किए गए हमले में तांगखुल नगा समुदाय के सात लोगों की गोली मारकर हत्या कर दी गई। दो और लोगों के हाथों में गोली लगी है और उनका इलाज चल रहा है।\n\nयह हमला कामजोंग–चात्रिक सड़क पर, ज़िला मुख्यालय से लगभग 16 किलोमीटर दूर हुआ। मारे गए लोगों में चार सामुदायिक नेता, एक छात्र कार्यकर्ता और दो ग्राम रक्षक थे। नगा संगठन तांगखुल नगा लॉन्ग ने कहा कि यह दल उग्रवादियों की गतिविधि की ख़बरों की जाँच करने गया था, और उसने कुकी उग्रवादियों पर आरोप लगाया। पुलिस ने अभी यह नहीं बताया है कि हमला किसने किया, और किसी समूह ने इसकी ज़िम्मेदारी नहीं ली है।\n\nमणिपुर पुलिस ने कहा कि सुरक्षा बलों ने हमलावरों को पकड़ने के लिए तलाशी अभियान शुरू कर दिया है। पूर्व मुख्यमंत्री एन. बीरेन सिंह ने हत्याओं की निंदा की और कड़ी कार्रवाई के साथ संयम बरतने की भी अपील की। राज्य कांग्रेस ने क़ानून-व्यवस्था बिगड़ने के लिए भाजपा के नेतृत्व वाली राज्य सरकार को ज़िम्मेदार ठहराया।\n\nइस साल नगा और कुकी समूहों के बीच तनाव बढ़ा है। इस हमले से तीन दिन पहले इसी ज़िले में घात लगाकर किए गए एक हमले में एक कुकी व्यक्ति के मारे जाने की ख़बर आई थी।"
+          },
+          "points": {
+            "en": [
+              "Seven Tangkhul Naga men were killed in an ambush on Monday evening",
+              "It happened on the Kamjong–Chatric road in Manipur",
+              "Police have started search operations; no group has claimed the attack",
+              "Biren Singh called for a crackdown; Congress blamed the state government"
+            ],
+            "hi": [
+              "सोमवार शाम घात लगाकर किए गए हमले में तांगखुल नगा समुदाय के सात लोग मारे गए",
+              "यह हमला मणिपुर में कामजोंग–चात्रिक सड़क पर हुआ",
+              "पुलिस ने तलाशी अभियान शुरू किया; किसी समूह ने ज़िम्मेदारी नहीं ली",
+              "बीरेन सिंह ने कड़ी कार्रवाई माँगी; कांग्रेस ने राज्य सरकार को ज़िम्मेदार ठहराया"
+            ]
+          },
+          "source": {
+            "name": "The Wire",
+            "url": "https://m.thewire.in/article/security/no-end-in-sight-to-manipur-violence-seven-nagas-killed-in-latest-ambush"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "In which district of Manipur did the ambush take place?",
+                "hi": "यह हमला मणिपुर के किस ज़िले में हुआ?"
+              },
+              "options": {
+                "en": [
+                  "Ukhrul",
+                  "Kamjong",
+                  "Senapati"
+                ],
+                "hi": [
+                  "उखरुल",
+                  "कामजोंग",
+                  "सेनापति"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How many people were killed in the ambush?",
+                "hi": "इस हमले में कितने लोग मारे गए?"
+              },
+              "options": {
+                "en": [
+                  "Seven",
+                  "Five",
+                  "Nine"
+                ],
+                "hi": [
+                  "सात",
+                  "पाँच",
+                  "नौ"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What did Manipur Police say security forces have started?",
+                "hi": "मणिपुर पुलिस के अनुसार सुरक्षा बलों ने क्या शुरू किया है?"
+              },
+              "options": {
+                "en": [
+                  "A curfew",
+                  "Peace talks",
+                  "Search operations"
+                ],
+                "hi": [
+                  "कर्फ़्यू",
+                  "शांति वार्ता",
+                  "तलाशी अभियान"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-c",
+          "unlock": "2026-12-30",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📉",
+          "title": {
+            "en": "Sensex falls 337 points as oil rises after attacks on ships near Hormuz",
+            "hi": "होर्मुज़ के पास जहाज़ों पर हमलों से तेल महँगा, सेंसेक्स 337 अंक गिरा"
+          },
+          "body": {
+            "en": "Indian share markets fell on Tuesday. The Sensex dropped 337 points to close at 82,182, and the Nifty lost 116 points to end at 25,275. In the afternoon the Sensex was down nearly 700 points, but buying late in the day cut the loss.\n\nOil prices rose after attacks on ships in the Strait of Hormuz, an important sea route for oil from the Gulf. India buys most of its oil from abroad, so costlier oil can raise prices at home.\n\nGovernment bank shares fell the most. Bharat Electronics and Tata Consumer were among the biggest losers, while Trent, Bajaj Auto and Sun Pharma gained.\n\nThe rupee touched a one-month low of about 93.78 to the US dollar during the day. Government banks sold dollars from time to time, and the rupee ended at 93.57.\n\nBoth the Sensex and the Nifty are down more than 3% so far in 2026. Unless they rise sharply in the last two trading days, this will be their first yearly loss in 11 years.",
+            "hi": "मंगलवार को भारतीय शेयर बाज़ार गिरे। सेंसेक्स 337 अंक टूटकर 82,182 पर बंद हुआ, और निफ़्टी 116 अंक गिरकर 25,275 पर रहा। दोपहर में सेंसेक्स लगभग 700 अंक नीचे था, लेकिन दिन के आख़िर में ख़रीदारी से नुक़सान कुछ कम हुआ।\n\nहोर्मुज़ जलडमरूमध्य में जहाज़ों पर हमलों के बाद तेल के दाम बढ़ गए। यह खाड़ी देशों से तेल लाने का एक अहम समुद्री रास्ता है। भारत अपना ज़्यादातर तेल विदेश से ख़रीदता है, इसलिए तेल महँगा होने से देश में भी चीज़ें महँगी हो सकती हैं।\n\nसबसे ज़्यादा गिरावट सरकारी बैंकों के शेयरों में रही। भारत इलेक्ट्रॉनिक्स और टाटा कंज़्यूमर सबसे ज़्यादा गिरने वाले शेयरों में थे, जबकि ट्रेंट, बजाज ऑटो और सन फ़ार्मा बढ़त में रहे।\n\nदिन में रुपया एक महीने के सबसे निचले स्तर, लगभग 93.78 प्रति डॉलर तक गया। सरकारी बैंकों ने बीच-बीच में डॉलर बेचे, और रुपया 93.57 पर बंद हुआ।\n\n2026 में अब तक सेंसेक्स और निफ़्टी दोनों 3% से ज़्यादा नीचे हैं। अगर आख़िरी दो कारोबारी दिनों में तेज़ बढ़त नहीं हुई, तो 11 साल में पहली बार इनका साल घाटे में ख़त्म होगा।"
+          },
+          "points": {
+            "en": [
+              "The Sensex fell 337 points to 82,182; the Nifty ended at 25,275",
+              "Oil rose after attacks on ships in the Strait of Hormuz",
+              "The rupee ended at 93.57 to the dollar after a one-month low",
+              "Both indices are heading for their first yearly loss in 11 years"
+            ],
+            "hi": [
+              "सेंसेक्स 337 अंक गिरकर 82,182 पर; निफ़्टी 25,275 पर बंद हुआ",
+              "होर्मुज़ जलडमरूमध्य में जहाज़ों पर हमलों के बाद तेल महँगा हुआ",
+              "एक महीने के निचले स्तर के बाद रुपया 93.57 प्रति डॉलर पर बंद हुआ",
+              "दोनों सूचकांक 11 साल में पहली बार सालाना घाटे की ओर हैं"
+            ]
+          },
+          "source": {
+            "name": "HDFC Sky",
+            "url": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "By how many points did the Sensex fall on Tuesday?",
+                "hi": "मंगलवार को सेंसेक्स कितने अंक गिरा?"
+              },
+              "options": {
+                "en": [
+                  "116",
+                  "700",
+                  "337"
+                ],
+                "hi": [
+                  "116",
+                  "700",
+                  "337"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Why did oil prices rise?",
+                "hi": "तेल के दाम क्यों बढ़े?"
+              },
+              "options": {
+                "en": [
+                  "Attacks on ships in the Strait of Hormuz",
+                  "A cold winter in Europe",
+                  "A strike at Indian ports"
+                ],
+                "hi": [
+                  "होर्मुज़ जलडमरूमध्य में जहाज़ों पर हमले",
+                  "यूरोप में कड़ी सर्दी",
+                  "भारतीय बंदरगाहों पर हड़ताल"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Where did the rupee end against the US dollar?",
+                "hi": "रुपया डॉलर के मुक़ाबले किस स्तर पर बंद हुआ?"
+              },
+              "options": {
+                "en": [
+                  "About 90",
+                  "About 93.6",
+                  "About 95"
+                ],
+                "hi": [
+                  "लगभग 90",
+                  "लगभग 93.6",
+                  "लगभग 95"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-d",
+          "unlock": "2026-12-30",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🔭",
+          "title": {
+            "en": "Experts inspect the science centre coming up in Ambala Cantt",
+            "hi": "अंबाला कैंट में बन रहे विज्ञान केंद्र का विशेषज्ञों ने किया निरीक्षण"
+          },
+          "body": {
+            "en": "A science centre being built in Ambala Cantt is taking shape. A joint team has inspected the construction work. It included officials from the National Council of Science Museums, Haryana's science and technology department and the Public Works Department.\n\nThe centre will be named after Dr Syama Prasad Mookerjee and will cost about ₹36 crore. It stands on five acres beside GT Road, next to the War Memorial. A 100-foot statue of Dr Mookerjee, costing about ₹20 crore more, will also come up at the site.\n\nThe centre is meant to be a place where students and visitors from across North India can learn about science up close. Plans for the four-storey building include a planetarium, a virtual reality theatre, a 132-seat auditorium, and galleries on sports science, defence technology and biotechnology.\n\nThe foundation stone was laid in 2019, but work stopped for a long time. It restarted about a year ago, after fresh tenders were issued. No opening date has been announced yet.",
+            "hi": "अंबाला कैंट में बन रहा विज्ञान केंद्र अब आकार ले रहा है। एक संयुक्त टीम ने निर्माण कार्य का निरीक्षण किया है। इस टीम में राष्ट्रीय विज्ञान संग्रहालय परिषद, हरियाणा के विज्ञान और प्रौद्योगिकी विभाग और लोक निर्माण विभाग के अधिकारी थे।\n\nयह केंद्र डॉ. श्यामा प्रसाद मुखर्जी के नाम पर होगा और इस पर लगभग 36 करोड़ रुपये ख़र्च होंगे। यह जीटी रोड के किनारे, युद्ध स्मारक के पास, पाँच एकड़ ज़मीन पर बन रहा है। यहाँ डॉ. मुखर्जी की 100 फ़ुट ऊँची प्रतिमा भी लगेगी, जिस पर लगभग 20 करोड़ रुपये और ख़र्च होंगे।\n\nइस केंद्र का मक़सद है कि पूरे उत्तर भारत के छात्र और लोग यहाँ आकर विज्ञान को क़रीब से समझ सकें। चार मंज़िला इमारत में तारामंडल, वर्चुअल रियलिटी थिएटर, 132 सीटों वाला सभागार, और खेल विज्ञान, रक्षा तकनीक और जैव प्रौद्योगिकी की दीर्घाएँ बनाने की योजना है।\n\nइसकी नींव 2019 में रखी गई थी, लेकिन काम लंबे समय तक रुका रहा। नए टेंडर निकलने के बाद लगभग एक साल पहले काम फिर शुरू हुआ। इसके खुलने की तारीख़ अभी घोषित नहीं हुई है।"
+          },
+          "points": {
+            "en": [
+              "A joint team inspected the science centre being built in Ambala Cantt",
+              "Named after Dr Syama Prasad Mookerjee; it will cost about ₹36 crore",
+              "A 100-foot statue of Dr Mookerjee will also come up at the site",
+              "Plans include a planetarium and a virtual reality theatre"
+            ],
+            "hi": [
+              "संयुक्त टीम ने अंबाला कैंट में बन रहे विज्ञान केंद्र का निरीक्षण किया",
+              "डॉ. श्यामा प्रसाद मुखर्जी के नाम पर; लागत लगभग 36 करोड़ रुपये",
+              "यहाँ डॉ. मुखर्जी की 100 फ़ुट ऊँची प्रतिमा भी लगेगी",
+              "तारामंडल और वर्चुअल रियलिटी थिएटर बनाने की योजना है"
+            ]
+          },
+          "source": {
+            "name": "UNI",
+            "url": "https://www.uniindia.com/north-india/admin-ambala-science-centre/293659"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Whose name will the Ambala science centre carry?",
+                "hi": "अंबाला का विज्ञान केंद्र किसके नाम पर होगा?"
+              },
+              "options": {
+                "en": [
+                  "C. V. Raman",
+                  "Dr Syama Prasad Mookerjee",
+                  "A. P. J. Abdul Kalam"
+                ],
+                "hi": [
+                  "सी. वी. रमन",
+                  "डॉ. श्यामा प्रसाद मुखर्जी",
+                  "ए. पी. जे. अब्दुल कलाम"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "About how much will the science centre cost?",
+                "hi": "विज्ञान केंद्र पर लगभग कितना ख़र्च होगा?"
+              },
+              "options": {
+                "en": [
+                  "₹36 crore",
+                  "₹100 crore",
+                  "₹5 crore"
+                ],
+                "hi": [
+                  "36 करोड़ रुपये",
+                  "100 करोड़ रुपये",
+                  "5 करोड़ रुपये"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "How tall will the statue at the site be?",
+                "hi": "वहाँ लगने वाली प्रतिमा कितनी ऊँची होगी?"
+              },
+              "options": {
+                "en": [
+                  "50 feet",
+                  "75 feet",
+                  "100 feet"
+                ],
+                "hi": [
+                  "50 फ़ुट",
+                  "75 फ़ुट",
+                  "100 फ़ुट"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-30-e",
+          "unlock": "2026-12-30",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Tryon's five wickets help South Africa level the T20 series against India women",
+            "hi": "ट्रायन के पाँच विकेट, दक्षिण अफ़्रीका ने भारतीय महिलाओं से टी20 सीरीज़ बराबर की"
+          },
+          "body": {
+            "en": "South Africa beat India by 29 runs in the second women's T20 match at Potchefstroom on Tuesday. The three-match series is now level at 1-1.\n\nIndia won the toss and chose to bowl. South Africa made 179 for 6 in their 20 overs. Marizanne Kapp led the way with 71 runs from just 39 balls.\n\nIndia needed 180 to win but never got going. Chloe Tryon took 5 wickets for 16 runs, the best figures of her T20 career, and was named Player of the Match. Kapp also took two wickets. India finished on 150 for 9. Amanjot Kaur was not out on 39, and captain Smriti Mandhana made 27.\n\nIt was India's first defeat on this tour. They had won all three one-day matches and the first T20 match.\n\nThe third and deciding match is at the same ground today, Wednesday, 30 December.",
+            "hi": "मंगलवार को पोचेफ़स्ट्रूम में दूसरे महिला टी20 मैच में दक्षिण अफ़्रीका ने भारत को 29 रनों से हरा दिया। तीन मैचों की सीरीज़ अब 1-1 से बराबर है।\n\nभारत ने टॉस जीतकर पहले गेंदबाज़ी चुनी। दक्षिण अफ़्रीका ने 20 ओवर में 6 विकेट पर 179 रन बनाए। मारिज़ान कैप ने सिर्फ़ 39 गेंदों पर 71 रन बनाए।\n\nभारत को जीत के लिए 180 रन चाहिए थे, लेकिन पारी कभी रफ़्तार नहीं पकड़ पाई। क्लोई ट्रायन ने 16 रन देकर 5 विकेट लिए, जो उनके टी20 करियर का सबसे अच्छा प्रदर्शन है, और वे प्लेयर ऑफ़ द मैच बनीं। कैप ने भी दो विकेट लिए। भारत 9 विकेट पर 150 रन ही बना सका। अमनजोत कौर 39 रन बनाकर नाबाद रहीं, और कप्तान स्मृति मंधाना ने 27 रन बनाए।\n\nइस दौरे पर यह भारत की पहली हार है। भारत ने तीनों वनडे मैच और पहला टी20 मैच जीता था।\n\nतीसरा और निर्णायक मैच आज, बुधवार 30 दिसंबर को, इसी मैदान पर है।"
+          },
+          "points": {
+            "en": [
+              "South Africa beat India women by 29 runs; the series is 1-1",
+              "Marizanne Kapp scored 71 from 39 balls",
+              "Chloe Tryon took 5 wickets for 16 runs",
+              "The deciding third match is today at Potchefstroom"
+            ],
+            "hi": [
+              "दक्षिण अफ़्रीका ने भारतीय महिलाओं को 29 रनों से हराया; सीरीज़ 1-1",
+              "मारिज़ान कैप ने 39 गेंदों पर 71 रन बनाए",
+              "क्लोई ट्रायन ने 16 रन देकर 5 विकेट लिए",
+              "निर्णायक तीसरा मैच आज पोचेफ़स्ट्रूम में है"
+            ]
+          },
+          "source": {
+            "name": "ESPN",
+            "url": "https://www.espn.com/cricket/series/24559/report/1548869/south-africa-women-vs-india-women-2nd-t20i-24559"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "By how many runs did South Africa win?",
+                "hi": "दक्षिण अफ़्रीका कितने रनों से जीता?"
+              },
+              "options": {
+                "en": [
+                  "19",
+                  "29",
+                  "39"
+                ],
+                "hi": [
+                  "19",
+                  "29",
+                  "39"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Who took 5 wickets for South Africa?",
+                "hi": "दक्षिण अफ़्रीका के लिए 5 विकेट किसने लिए?"
+              },
+              "options": {
+                "en": [
+                  "Marizanne Kapp",
+                  "Laura Wolvaardt",
+                  "Chloe Tryon"
+                ],
+                "hi": [
+                  "मारिज़ान कैप",
+                  "लौरा वोल्वार्ट",
+                  "क्लोई ट्रायन"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "How many runs did Marizanne Kapp score?",
+                "hi": "मारिज़ान कैप ने कितने रन बनाए?"
+              },
+              "options": {
+                "en": [
+                  "71",
+                  "51",
+                  "39"
+                ],
+                "hi": [
+                  "71",
+                  "51",
+                  "39"
+                ]
+              },
+              "answer": 0
+            }
+          ]
         }
   ],
 
