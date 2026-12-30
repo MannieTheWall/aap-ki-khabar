@@ -7010,6 +7010,476 @@ window.AKK_DATA = {
               "answer": 0
             }
           ]
+        },
+        {
+          "id": "2026-12-31-a",
+          "unlock": "2026-12-31",
+          "category": {
+            "en": "National",
+            "hi": "देश"
+          },
+          "icon": "🏛️",
+          "title": {
+            "en": "Parliament's winter session ends; government and Congress blame each other",
+            "hi": "संसद का शीतकालीन सत्र समाप्त; सरकार और कांग्रेस ने एक-दूसरे पर आरोप लगाए"
+          },
+          "body": {
+            "en": "Parliament's short winter session ended on Wednesday, 30 December, when both Houses were adjourned for an indefinite break. The session began on 21 December and had seven sittings.\n\nSeven government bills were passed by both Houses, including three bills changing GST rules and a bill amending the Railways Act. Speaker Om Birla said the Lok Sabha worked for more than 141% of its planned time. The Rajya Sabha's figure was about 119%.\n\nThe last days were taken up by a long debate on tribal communities. In the Lok Sabha it ran for over 12 and a half hours, until about 1 am.\n\nParliamentary Affairs Minister Kiren Rijiju said most Congress MPs had left before the Tribal Affairs Minister's reply, and accused the party of not respecting Parliament.\n\nCongress leader Pawan Khera said the opposition walked out of the Rajya Sabha because the government did not answer the demands of tribal people, or their questions about Manipur. Trinamool Congress MPs also walked out after their request for an urgent discussion was turned down.",
+            "hi": "संसद का छोटा शीतकालीन सत्र बुधवार, 30 दिसंबर को समाप्त हो गया, जब दोनों सदनों को अनिश्चित काल के लिए स्थगित कर दिया गया। सत्र 21 दिसंबर को शुरू हुआ था और इसमें सात बैठकें हुईं।\n\nदोनों सदनों ने सरकार के सात विधेयक पारित किए, जिनमें GST नियम बदलने वाले तीन विधेयक और रेलवे कानून में संशोधन का विधेयक शामिल हैं। लोकसभा अध्यक्ष ओम बिरला ने कहा कि लोकसभा ने तय समय से 141% से भी ज़्यादा काम किया। राज्यसभा का आँकड़ा लगभग 119% रहा।\n\nआख़िरी दिनों में आदिवासी समुदायों पर लंबी बहस चली। लोकसभा में यह साढ़े बारह घंटे से ज़्यादा, लगभग रात 1 बजे तक चली।\n\nसंसदीय कार्य मंत्री किरेन रिजिजू ने कहा कि जनजातीय कार्य मंत्री के जवाब से पहले ही कांग्रेस के ज़्यादातर सांसद चले गए थे, और उन्होंने पार्टी पर संसद का सम्मान न करने का आरोप लगाया।\n\nकांग्रेस नेता पवन खेड़ा ने कहा कि विपक्ष ने राज्यसभा से बहिर्गमन इसलिए किया क्योंकि सरकार ने आदिवासियों की माँगों और मणिपुर पर उनके सवालों का जवाब नहीं दिया। तृणमूल कांग्रेस के सांसदों ने भी तत्काल चर्चा की उनकी माँग ठुकराए जाने के बाद बहिर्गमन किया।"
+          },
+          "keyPoints": {
+            "en": [
+              "Session ran 21–30 December, seven sittings",
+              "Seven bills passed, including three on GST",
+              "Lok Sabha productivity over 141%",
+              "Government and Congress traded blame over tribal debate"
+            ],
+            "hi": [
+              "सत्र 21 से 30 दिसंबर तक, सात बैठकें",
+              "सात विधेयक पारित, इनमें तीन GST पर",
+              "लोकसभा की उत्पादकता 141% से ज़्यादा",
+              "आदिवासी बहस पर सरकार और कांग्रेस में आरोप-प्रत्यारोप"
+            ]
+          },
+          "source": {
+            "name": "Dainik Jagran English",
+            "url": "https://english.dainikjagranmpcg.com/politics/rijiju-attacks-congress-over-walkout-during-tribal-debate/article-55420"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many sittings did the winter session have?",
+                "hi": "शीतकालीन सत्र में कितनी बैठकें हुईं?"
+              },
+              "options": {
+                "en": [
+                  "Seven",
+                  "Ten",
+                  "Fifteen"
+                ],
+                "hi": [
+                  "सात",
+                  "दस",
+                  "पंद्रह"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What productivity did Speaker Om Birla report for the Lok Sabha?",
+                "hi": "ओम बिरला ने लोकसभा की उत्पादकता कितनी बताई?"
+              },
+              "options": {
+                "en": [
+                  "About 90%",
+                  "More than 141%",
+                  "Exactly 100%"
+                ],
+                "hi": [
+                  "लगभग 90%",
+                  "141% से ज़्यादा",
+                  "ठीक 100%"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which Congress leader explained the Rajya Sabha walkout?",
+                "hi": "राज्यसभा से बहिर्गमन की वजह किस कांग्रेस नेता ने बताई?"
+              },
+              "options": {
+                "en": [
+                  "Shashi Tharoor",
+                  "Jairam Ramesh",
+                  "Pawan Khera"
+                ],
+                "hi": [
+                  "शशि थरूर",
+                  "जयराम रमेश",
+                  "पवन खेड़ा"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-b",
+          "unlock": "2026-12-31",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📉",
+          "title": {
+            "en": "Sensex falls 636 points; rupee weakens to 93.67",
+            "hi": "सेंसेक्स 636 अंक गिरा; रुपया कमज़ोर होकर 93.67 पर"
+          },
+          "body": {
+            "en": "Share prices fell on Wednesday, 30 December, after a good start to the day.\n\nIn early trading, both the Sensex and the Nifty rose by almost 1%, as the price of crude oil dropped. But by midday the gains had gone, and selling took over.\n\nThe Sensex closed 636 points lower, at 81,546. The Nifty fell 196 points to 25,079. Both were down by about 0.8%.\n\nBanks, finance companies and metal companies fell the most. The share price of the BSE, which runs the stock exchange, dropped nearly 5%. Bajaj Finserv and Tata Steel also fell. Shares of property companies did better, and Trent and TCS were among the few that rose.\n\nTrading was thin, as many investors are away for the year-end holidays.\n\nThe rupee also became a little weaker, closing at 93.67 to the US dollar.\n\nWith one trading day left in 2026, the Sensex is down about 4% for the year.",
+            "hi": "बुधवार, 30 दिसंबर को अच्छी शुरुआत के बाद शेयरों के दाम गिर गए।\n\nशुरुआती कारोबार में कच्चे तेल के दाम घटने से सेंसेक्स और निफ़्टी दोनों लगभग 1% चढ़ गए थे। लेकिन दोपहर तक यह बढ़त ख़त्म हो गई और बिकवाली हावी हो गई।\n\nसेंसेक्स 636 अंक गिरकर 81,546 पर बंद हुआ। निफ़्टी 196 अंक गिरकर 25,079 पर रहा। दोनों में लगभग 0.8% की गिरावट आई।\n\nसबसे ज़्यादा गिरावट बैंकों, वित्त कंपनियों और धातु कंपनियों में रही। शेयर बाज़ार चलाने वाली BSE का शेयर लगभग 5% गिरा। बजाज फ़िनसर्व और टाटा स्टील भी गिरे। प्रॉपर्टी कंपनियों के शेयरों ने बेहतर प्रदर्शन किया, और ट्रेंट व TCS उन कुछ शेयरों में थे जो चढ़े।\n\nकारोबार कम रहा, क्योंकि साल के आख़िर की छुट्टियों में कई निवेशक बाहर हैं।\n\nरुपया भी थोड़ा कमज़ोर होकर एक अमेरिकी डॉलर के मुक़ाबले 93.67 पर बंद हुआ।\n\n2026 में कारोबार का एक दिन बचा है, और इस साल सेंसेक्स लगभग 4% नीचे है।"
+          },
+          "keyPoints": {
+            "en": [
+              "Sensex down 636 points to 81,546",
+              "Nifty down 196 points to 25,079",
+              "Banks, finance and metal shares fell most",
+              "Rupee at 93.67 to the dollar"
+            ],
+            "hi": [
+              "सेंसेक्स 636 अंक गिरकर 81,546 पर",
+              "निफ़्टी 196 अंक गिरकर 25,079 पर",
+              "बैंक, वित्त और धातु शेयर सबसे ज़्यादा गिरे",
+              "रुपया डॉलर के मुक़ाबले 93.67 पर"
+            ]
+          },
+          "source": {
+            "name": "HDFC Sky",
+            "url": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "By how many points did the Sensex fall?",
+                "hi": "सेंसेक्स कितने अंक गिरा?"
+              },
+              "options": {
+                "en": [
+                  "196",
+                  "636",
+                  "1,036"
+                ],
+                "hi": [
+                  "196",
+                  "636",
+                  "1,036"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "What happened in early trading?",
+                "hi": "शुरुआती कारोबार में क्या हुआ?"
+              },
+              "options": {
+                "en": [
+                  "Shares rose as oil got cheaper",
+                  "Trading was stopped",
+                  "Shares fell sharply"
+                ],
+                "hi": [
+                  "तेल सस्ता होने से शेयर चढ़े",
+                  "कारोबार रोक दिया गया",
+                  "शेयर तेज़ी से गिरे"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Where did the rupee close against the dollar?",
+                "hi": "डॉलर के मुक़ाबले रुपया कहाँ बंद हुआ?"
+              },
+              "options": {
+                "en": [
+                  "91.20",
+                  "92.78",
+                  "93.67"
+                ],
+                "hi": [
+                  "91.20",
+                  "92.78",
+                  "93.67"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-c",
+          "unlock": "2026-12-31",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🧹",
+          "title": {
+            "en": "Ambala council workers protest with brooms held upside down",
+            "hi": "अंबाला में नगर परिषद कर्मियों ने उल्टी झाड़ू लेकर प्रदर्शन किया"
+          },
+          "body": {
+            "en": "Workers of the Ambala Sadar municipal council marched through the main markets of Ambala on Wednesday, 30 December, carrying their brooms upside down as a sign of protest. It was the second day in a row of their protest.\n\nThe protest was called by the Haryana municipal employees' union, the Nagar Palika Karmchari Sangh.\n\nThe workers say the state government broke its word. Union leaders said that in an agreement on 11 September, the government promised to make temporary workers permanent within 45 days. Now 110 days have passed, and they say the process has not even started.\n\nThey also said that the two sides had agreed on dozens of other demands, but the official orders for them have still not been issued.\n\nThe union has warned that if the agreement is not put in place in time, workers will hold a hunger strike in turns on 5 and 6 January.",
+            "hi": "अंबाला सदर नगर परिषद के कर्मचारियों ने बुधवार, 30 दिसंबर को विरोध जताने के लिए झाड़ू उल्टी पकड़कर अंबाला के मुख्य बाज़ारों में मार्च किया। यह उनके प्रदर्शन का लगातार दूसरा दिन था।\n\nयह प्रदर्शन हरियाणा के नगर निकाय कर्मचारियों के संगठन, नगर पालिका कर्मचारी संघ, के आह्वान पर हुआ।\n\nकर्मचारियों का कहना है कि राज्य सरकार ने अपना वादा तोड़ा है। संघ के नेताओं ने कहा कि 11 सितंबर के समझौते में सरकार ने 45 दिनों में कच्चे कर्मचारियों को पक्का करने का वादा किया था। अब 110 दिन बीत चुके हैं, और उनके अनुसार यह प्रक्रिया शुरू भी नहीं हुई है।\n\nउन्होंने यह भी कहा कि दोनों पक्षों में दर्जनों दूसरी माँगों पर भी सहमति बनी थी, लेकिन उनके सरकारी आदेश अब तक जारी नहीं हुए हैं।\n\nसंघ ने चेतावनी दी है कि अगर समय पर समझौता लागू नहीं हुआ, तो कर्मचारी 5 और 6 जनवरी को क्रमिक भूख हड़ताल करेंगे।"
+          },
+          "keyPoints": {
+            "en": [
+              "Ambala Sadar council workers protest for a second day",
+              "Brooms carried upside down",
+              "Promise to make temporary workers permanent not kept, they say",
+              "Hunger strike warned for 5–6 January"
+            ],
+            "hi": [
+              "अंबाला सदर नगर परिषद कर्मियों का दूसरे दिन प्रदर्शन",
+              "झाड़ू उल्टी पकड़कर विरोध",
+              "कच्चे कर्मचारियों को पक्का करने का वादा पूरा नहीं हुआ, उनका कहना",
+              "5–6 जनवरी को भूख हड़ताल की चेतावनी"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/video/haryana/ambala/video-in-ambala-municipal-council-employees-staged-a-protest-against-the-breach-of-promises-by-holding-their-brooms-upside-down-2026-12-30"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How did the workers carry their brooms?",
+                "hi": "कर्मचारियों ने झाड़ू कैसे पकड़ी?"
+              },
+              "options": {
+                "en": [
+                  "On their shoulders",
+                  "Upside down",
+                  "Tied together"
+                ],
+                "hi": [
+                  "कंधों पर",
+                  "उल्टी",
+                  "एक साथ बाँधकर"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Within how many days was the government to make temporary workers permanent?",
+                "hi": "सरकार को कितने दिनों में कच्चे कर्मचारियों को पक्का करना था?"
+              },
+              "options": {
+                "en": [
+                  "45 days",
+                  "90 days",
+                  "110 days"
+                ],
+                "hi": [
+                  "45 दिन",
+                  "90 दिन",
+                  "110 दिन"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "When have the workers warned of a hunger strike?",
+                "hi": "कर्मचारियों ने भूख हड़ताल की चेतावनी किस तारीख़ के लिए दी है?"
+              },
+              "options": {
+                "en": [
+                  "1 and 2 January",
+                  "26 January",
+                  "5 and 6 January"
+                ],
+                "hi": [
+                  "1 और 2 जनवरी",
+                  "26 जनवरी",
+                  "5 और 6 जनवरी"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-d",
+          "unlock": "2026-12-31",
+          "category": {
+            "en": "Sport",
+            "hi": "खेल"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "South Africa beat India women by 7 wickets to win the T20 series 2-1",
+            "hi": "दक्षिण अफ़्रीका ने भारतीय महिला टीम को 7 विकेट से हराकर T20 सीरीज़ 2-1 से जीती"
+          },
+          "body": {
+            "en": "India's women's cricket team lost the final T20 match against South Africa in Potchefstroom, and with it the three-match series, 2-1.\n\nIndia had won the first match, and South Africa the second, so this game decided the series.\n\nIndia batted first and made only 134 runs for 7 wickets in their 20 overs. Captain Smriti Mandhana scored the most, 37 runs off 28 balls. Deepti Sharma made 29. South African bowler Tumi Sekhukhune took 4 wickets for just 20 runs.\n\nSouth Africa reached the target easily, scoring 136 for 3 with 16 balls left. Sune Luus made 66 not out, and captain Laura Wolvaardt scored 54. Deepti Sharma took two wickets for India.\n\nThe loss ends India's year on a sad note. Earlier on this tour, India had beaten South Africa 3-0 in the one-day series.",
+            "hi": "भारतीय महिला क्रिकेट टीम पोचेफ़स्ट्रूम में दक्षिण अफ़्रीका के ख़िलाफ़ आख़िरी T20 मैच हार गई, और इसके साथ तीन मैचों की सीरीज़ भी 2-1 से गँवा दी।\n\nपहला मैच भारत ने जीता था और दूसरा दक्षिण अफ़्रीका ने, इसलिए इसी मैच से सीरीज़ का फ़ैसला होना था।\n\nभारत ने पहले बल्लेबाज़ी की और 20 ओवर में 7 विकेट पर सिर्फ़ 134 रन बनाए। कप्तान स्मृति मंधाना ने सबसे ज़्यादा 28 गेंदों पर 37 रन बनाए। दीप्ति शर्मा ने 29 रन जोड़े। दक्षिण अफ़्रीका की गेंदबाज़ तुमी सेखुखुने ने सिर्फ़ 20 रन देकर 4 विकेट लिए।\n\nदक्षिण अफ़्रीका ने आसानी से लक्ष्य हासिल किया और 16 गेंद बाक़ी रहते 3 विकेट पर 136 रन बना लिए। सून लूस 66 रन बनाकर नाबाद रहीं, और कप्तान लौरा वोल्वार्ट ने 54 रन बनाए। भारत के लिए दीप्ति शर्मा ने दो विकेट लिए।\n\nइस हार से भारत का साल निराशा के साथ ख़त्म हुआ। इसी दौरे पर पहले भारत ने वनडे सीरीज़ में दक्षिण अफ़्रीका को 3-0 से हराया था।"
+          },
+          "keyPoints": {
+            "en": [
+              "South Africa won by 7 wickets, series 2-1",
+              "India made 134 for 7; Mandhana top-scored with 37",
+              "Sekhukhune took 4 for 20",
+              "Luus 66 not out, Wolvaardt 54"
+            ],
+            "hi": [
+              "दक्षिण अफ़्रीका 7 विकेट से जीता, सीरीज़ 2-1",
+              "भारत ने 7 विकेट पर 134 बनाए; मंधाना के सबसे ज़्यादा 37",
+              "सेखुखुने ने 20 रन देकर 4 विकेट लिए",
+              "लूस नाबाद 66, वोल्वार्ट 54"
+            ]
+          },
+          "source": {
+            "name": "The Tribune (ANI)",
+            "url": "https://www.tribuneindia.com/news/india-vs-south-africa/3rd-t20i-south-africa-women-clinch-t20i-series-2-1-with-7-wicket-victory-over-india"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many runs did India score?",
+                "hi": "भारत ने कितने रन बनाए?"
+              },
+              "options": {
+                "en": [
+                  "134",
+                  "156",
+                  "178"
+                ],
+                "hi": [
+                  "134",
+                  "156",
+                  "178"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Who scored 66 not out for South Africa?",
+                "hi": "दक्षिण अफ़्रीका के लिए नाबाद 66 रन किसने बनाए?"
+              },
+              "options": {
+                "en": [
+                  "Laura Wolvaardt",
+                  "Chloe Tryon",
+                  "Sune Luus"
+                ],
+                "hi": [
+                  "लौरा वोल्वार्ट",
+                  "क्लोई ट्रायन",
+                  "सून लूस"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "What was the final T20 series score?",
+                "hi": "T20 सीरीज़ का अंतिम नतीजा क्या रहा?"
+              },
+              "options": {
+                "en": [
+                  "3-0 to India",
+                  "2-1 to South Africa",
+                  "1-1 draw"
+                ],
+                "hi": [
+                  "भारत 3-0 से जीता",
+                  "दक्षिण अफ़्रीका 2-1 से जीता",
+                  "1-1 बराबर"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-e",
+          "unlock": "2026-12-31",
+          "category": {
+            "en": "Festivals",
+            "hi": "त्योहार"
+          },
+          "icon": "🎆",
+          "title": {
+            "en": "Goodbye 2026: cities get ready for New Year's Eve tonight",
+            "hi": "अलविदा 2026: आज रात नए साल के स्वागत के लिए शहर तैयार"
+          },
+          "body": {
+            "en": "Today, 31 December, is the last day of 2026, and cities across India are getting ready to welcome 2027 tonight.\n\nPolice have made big plans to keep the celebrations safe.\n\nIn Bengaluru, more than 20,000 police staff will be on duty. MG Road and Brigade Road will be closed to vehicles from 8 pm to 2 am, and the Metro will run until 3 am.\n\nIn Chennai, about 19,000 police staff will be out. Celebrations at hotels and clubs must end by 1 am, and people may not go onto the beaches or into the sea tonight.\n\nIn Kolkata, about 4,500 police will be on duty, more than half of them around the famous Park Street.\n\nIn Delhi, police have set up about 45 flying squads and double barricades at Connaught Place. They will also check for drunk driving.\n\nWherever you are, a happy and healthy New Year!",
+            "hi": "आज, 31 दिसंबर, 2026 का आख़िरी दिन है, और देश भर के शहर आज रात 2027 के स्वागत की तैयारी में हैं।\n\nजश्न को सुरक्षित रखने के लिए पुलिस ने बड़ी तैयारी की है।\n\nबेंगलुरु में 20,000 से ज़्यादा पुलिसकर्मी ड्यूटी पर रहेंगे। MG रोड और ब्रिगेड रोड रात 8 बजे से 2 बजे तक गाड़ियों के लिए बंद रहेंगी, और मेट्रो रात 3 बजे तक चलेगी।\n\nचेन्नई में लगभग 19,000 पुलिसकर्मी तैनात रहेंगे। होटलों और क्लबों में जश्न रात 1 बजे तक ख़त्म करना होगा, और आज रात लोग समुद्र तटों पर या समुद्र में नहीं जा सकेंगे।\n\nकोलकाता में लगभग 4,500 पुलिसकर्मी ड्यूटी पर रहेंगे, जिनमें आधे से ज़्यादा मशहूर पार्क स्ट्रीट के आसपास होंगे।\n\nदिल्ली में पुलिस ने लगभग 45 उड़न दस्ते बनाए हैं और कनॉट प्लेस पर दोहरी बैरिकेडिंग की है। शराब पीकर गाड़ी चलाने वालों की जाँच भी होगी।\n\nआप जहाँ भी हों, नया साल आपके लिए सुख और सेहत लेकर आए!"
+          },
+          "keyPoints": {
+            "en": [
+              "Today is the last day of 2026",
+              "Bengaluru: 20,000+ police, Metro till 3 am",
+              "Chennai: beaches closed tonight, parties end by 1 am",
+              "Delhi: 45 flying squads, drunk-driving checks"
+            ],
+            "hi": [
+              "आज 2026 का आख़िरी दिन",
+              "बेंगलुरु: 20,000+ पुलिसकर्मी, मेट्रो रात 3 बजे तक",
+              "चेन्नई: आज रात समुद्र तट बंद, जश्न 1 बजे तक",
+              "दिल्ली: 45 उड़न दस्ते, शराब पीकर गाड़ी चलाने की जाँच"
+            ]
+          },
+          "source": {
+            "name": "Free Press Journal",
+            "url": "https://www.freepressjournal.in/india/new-year-2027-delhi-mumbai-bengaluru-chennai-kolkata-announce-restrictions-check-whats-allowed"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Until what time will Bengaluru's Metro run tonight?",
+                "hi": "आज रात बेंगलुरु की मेट्रो कब तक चलेगी?"
+              },
+              "options": {
+                "en": [
+                  "Midnight",
+                  "1 am",
+                  "3 am"
+                ],
+                "hi": [
+                  "आधी रात",
+                  "रात 1 बजे",
+                  "रात 3 बजे"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which city has closed its beaches for tonight?",
+                "hi": "किस शहर ने आज रात के लिए समुद्र तट बंद किए हैं?"
+              },
+              "options": {
+                "en": [
+                  "Chennai",
+                  "Kolkata",
+                  "Delhi"
+                ],
+                "hi": [
+                  "चेन्नई",
+                  "कोलकाता",
+                  "दिल्ली"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which famous Kolkata street gets more than half the city's police tonight?",
+                "hi": "आज रात कोलकाता की किस मशहूर सड़क के आसपास आधी से ज़्यादा पुलिस रहेगी?"
+              },
+              "options": {
+                "en": [
+                  "MG Road",
+                  "Park Street",
+                  "Marine Drive"
+                ],
+                "hi": [
+                  "MG रोड",
+                  "पार्क स्ट्रीट",
+                  "मरीन ड्राइव"
+                ]
+              },
+              "answer": 1
+            }
+          ]
         }
   ],
 
