@@ -7480,6 +7480,476 @@ window.AKK_DATA = {
               "answer": 1
             }
           ]
+        },
+        {
+          "id": "2027-01-01-a",
+          "unlock": "2027-01-01",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🗺️",
+          "title": {
+            "en": "New commission starts redrawing seats for women's quota; opposition questions its fairness",
+            "hi": "महिला आरक्षण के लिए सीटें दोबारा तय करने वाला नया आयोग शुरू; विपक्ष ने निष्पक्षता पर सवाल उठाए"
+          },
+          "body": {
+            "en": "A new Delimitation Commission has started work. It will redraw the boundaries of Lok Sabha and state assembly seats so that one-third of seats can be reserved for women in elections after 2029.\n\nThe government issued the notification late on Wednesday, after Parliament's session ended. The chairman, retired Supreme Court judge Satish Chandra Sharma, took charge on Thursday. Chief Election Commissioner Gyanesh Kumar is a member. The commission has two years, and the new boundaries will be based on the 2011 Census. It will publish draft proposals and hold public hearings before giving final orders.\n\nOpposition parties questioned whether the panel will be fair. Congress leader Rahul Gandhi alleged the result had been decided in advance to help the BJP. The CPI(M), Trinamool Congress and CPI also objected, pointing out that Justice Sharma's son is a lawyer for the Election Commission. The CPI(M) asked for the notification to be withdrawn.\n\nBJP spokesperson Pradeep Bhandari rejected the charges. He said the Chief Election Commissioner has been a member of such commissions since 1952, including under Congress governments.",
+            "hi": "नया परिसीमन आयोग काम पर लग गया है। यह लोकसभा और विधानसभा सीटों की सीमाएँ दोबारा तय करेगा, ताकि 2029 के बाद के चुनावों में एक-तिहाई सीटें महिलाओं के लिए आरक्षित की जा सकें।\n\nसरकार ने संसद सत्र खत्म होने के बाद बुधवार देर रात इसकी अधिसूचना जारी की। आयोग के अध्यक्ष, सुप्रीम कोर्ट के सेवानिवृत्त न्यायाधीश सतीश चंद्र शर्मा ने गुरुवार को कार्यभार संभाला। मुख्य चुनाव आयुक्त ज्ञानेश कुमार इसके सदस्य हैं। आयोग के पास दो साल हैं, और नई सीमाएँ 2011 की जनगणना के आधार पर बनेंगी। अंतिम आदेश से पहले आयोग मसौदा प्रस्ताव जारी करेगा और जन सुनवाई करेगा।\n\nविपक्षी दलों ने सवाल उठाया कि क्या आयोग निष्पक्ष रहेगा। कांग्रेस नेता राहुल गांधी ने आरोप लगाया कि नतीजा भाजपा की मदद के लिए पहले से तय है। माकपा, तृणमूल कांग्रेस और भाकपा ने भी आपत्ति जताई और कहा कि न्यायमूर्ति शर्मा के बेटे चुनाव आयोग के वकील हैं। माकपा ने अधिसूचना वापस लेने की माँग की।\n\nभाजपा प्रवक्ता प्रदीप भंडारी ने आरोपों को खारिज किया। उन्होंने कहा कि मुख्य चुनाव आयुक्त 1952 से ऐसे आयोगों के सदस्य रहे हैं, कांग्रेस सरकारों के समय भी।"
+          },
+          "keyPoints": {
+            "en": [
+              "Commission will redraw seats so one-third can be reserved for women",
+              "Chaired by retired judge Satish Chandra Sharma; two-year term",
+              "Boundaries to be based on the 2011 Census",
+              "Opposition doubts its fairness; BJP says it follows long practice"
+            ],
+            "hi": [
+              "आयोग सीटें दोबारा तय करेगा ताकि एक-तिहाई महिलाओं के लिए आरक्षित हों",
+              "अध्यक्ष सेवानिवृत्त न्यायाधीश सतीश चंद्र शर्मा; कार्यकाल दो साल",
+              "सीमाएँ 2011 की जनगणना के आधार पर",
+              "विपक्ष को निष्पक्षता पर शक; भाजपा ने कहा, पुरानी परंपरा के अनुसार"
+            ]
+          },
+          "source": {
+            "name": "Millennium Post",
+            "url": "https://millenniumpost.in/big-stories/oppn-questions-delimitation-panel-members-impartiality-689137"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How long does the Delimitation Commission have to finish its work?",
+                "hi": "परिसीमन आयोग के पास अपना काम पूरा करने के लिए कितना समय है?"
+              },
+              "options": {
+                "en": [
+                  "Two years",
+                  "Six months",
+                  "Five years"
+                ],
+                "hi": [
+                  "दो साल",
+                  "छह महीने",
+                  "पाँच साल"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which census will the new seat boundaries be based on?",
+                "hi": "नई सीटों की सीमाएँ किस जनगणना के आधार पर बनेंगी?"
+              },
+              "options": {
+                "en": [
+                  "2001",
+                  "2011",
+                  "2021"
+                ],
+                "hi": [
+                  "2001",
+                  "2011",
+                  "2021"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Who is the chairman of the new commission?",
+                "hi": "नए आयोग के अध्यक्ष कौन हैं?"
+              },
+              "options": {
+                "en": [
+                  "Gyanesh Kumar",
+                  "Om Birla",
+                  "Satish Chandra Sharma"
+                ],
+                "hi": [
+                  "ज्ञानेश कुमार",
+                  "ओम बिरला",
+                  "सतीश चंद्र शर्मा"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-b",
+          "unlock": "2027-01-01",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "📈",
+          "title": {
+            "en": "Sensex jumps 703 points on the last day, but 2026 ends in a loss",
+            "hi": "आख़िरी दिन सेंसेक्स 703 अंक उछला, पर 2026 घाटे में खत्म"
+          },
+          "body": {
+            "en": "Indian share markets ended 2026 on a good day, but the year as a whole was a losing one.\n\nOn Thursday, 31 December, the Sensex rose 703 points, or 0.86%, to close at 82,249. The Nifty gained 231 points to 25,310. Metal, car and bank shares led the rise, and Hindalco was the Nifty's top gainer. Shares of medicine companies fell.\n\nEven with this gain, both indices lost more than 3% over 2026. This ends a run of ten years in a row in which the markets finished the year higher.\n\nThe rupee also had a better last day. It gained 26 paise to close at 93.45 to the US dollar. But it fell about 4% during the year, its ninth yearly fall in a row. In 2026 it slid from around 89 to nearly 97 before recovering.\n\nExperts blamed foreign investors taking money out, high imports and costly crude oil for the year's weakness. They said steps taken by the RBI helped the rupee recover late in the year.",
+            "hi": "भारतीय शेयर बाज़ारों ने 2026 को एक अच्छे दिन के साथ विदा किया, लेकिन पूरा साल घाटे का रहा।\n\nगुरुवार, 31 दिसंबर को सेंसेक्स 703 अंक यानी 0.86% चढ़कर 82,249 पर बंद हुआ। निफ्टी 231 अंक बढ़कर 25,310 पर पहुँचा। धातु, गाड़ियों और बैंकों के शेयरों ने तेज़ी की अगुवाई की, और हिंडाल्को निफ्टी में सबसे ज़्यादा चढ़ा। दवा कंपनियों के शेयर गिरे।\n\nइस बढ़त के बावजूद दोनों सूचकांक 2026 में 3% से ज़्यादा नीचे रहे। इससे वह सिलसिला टूट गया जिसमें बाज़ार लगातार दस साल तक साल के अंत में ऊपर रहे थे।\n\nरुपये के लिए भी आख़िरी दिन बेहतर रहा। वह 26 पैसे मज़बूत होकर डॉलर के मुकाबले 93.45 पर बंद हुआ। लेकिन साल भर में वह करीब 4% गिरा, जो लगातार नौवीं सालाना गिरावट है। 2026 में रुपया लगभग 89 से फिसलकर करीब 97 तक गया, फिर कुछ सँभला।\n\nविशेषज्ञों ने साल की कमज़ोरी के लिए विदेशी निवेशकों के पैसा निकालने, ज़्यादा आयात और महँगे कच्चे तेल को ज़िम्मेदार बताया। उनके मुताबिक़ RBI के कदमों से साल के आख़िर में रुपया सँभला।"
+          },
+          "keyPoints": {
+            "en": [
+              "Sensex up 703 points to 82,249; Nifty at 25,310",
+              "Both indices fell more than 3% in 2026, ending a ten-year winning run",
+              "Rupee closed at 93.45 to the dollar, down about 4% for the year",
+              "Foreign selling, imports and costly oil blamed"
+            ],
+            "hi": [
+              "सेंसेक्स 703 अंक चढ़कर 82,249 पर; निफ्टी 25,310 पर",
+              "दोनों सूचकांक 2026 में 3% से ज़्यादा गिरे, दस साल की बढ़त का सिलसिला टूटा",
+              "रुपया डॉलर के मुकाबले 93.45 पर, साल में करीब 4% कमज़ोर",
+              "विदेशी बिकवाली, आयात और महँगा तेल वजह बताए गए"
+            ]
+          },
+          "source": {
+            "name": "Kotak Neo",
+            "url": "https://www.kotakneo.com/news/market-news/closing-bell-31-december-2026-sensex-jumps-703-points-and-nifty-50-crosses-25300-as-market-ends-2026-on-a-strong-note/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "By how many points did the Sensex rise on 31 December?",
+                "hi": "31 दिसंबर को सेंसेक्स कितने अंक चढ़ा?"
+              },
+              "options": {
+                "en": [
+                  "About 300",
+                  "About 703",
+                  "About 1,200"
+                ],
+                "hi": [
+                  "लगभग 300",
+                  "लगभग 703",
+                  "लगभग 1,200"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "How did the share markets do over the whole of 2026?",
+                "hi": "पूरे 2026 में शेयर बाज़ारों का हाल कैसा रहा?"
+              },
+              "options": {
+                "en": [
+                  "They rose 10%",
+                  "They stayed the same",
+                  "They fell more than 3%"
+                ],
+                "hi": [
+                  "10% चढ़े",
+                  "जस के तस रहे",
+                  "3% से ज़्यादा गिरे"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "At what level did the rupee close against the dollar?",
+                "hi": "रुपया डॉलर के मुकाबले किस स्तर पर बंद हुआ?"
+              },
+              "options": {
+                "en": [
+                  "93.45",
+                  "89.00",
+                  "97.00"
+                ],
+                "hi": [
+                  "93.45",
+                  "89.00",
+                  "97.00"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-c",
+          "unlock": "2027-01-01",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🚰",
+          "title": {
+            "en": "Clean RO drinking water coming to Ambala's 778 government schools",
+            "hi": "अंबाला के 778 सरकारी स्कूलों में जल्द मिलेगा RO का साफ़ पानी"
+          },
+          "body": {
+            "en": "Children in government schools in Ambala district will soon get clean, RO-filtered drinking water.\n\nHaryana's Director of School Education has written to all district education officers, asking them to make sure schools have safe drinking water. The letter, dated 29 December, follows a high-level meeting chaired by the Chief Minister.\n\nUnder the order, the water in schools must be tested to check that it is not polluted. RO machines will be installed, and damaged water sources will be repaired.\n\nAmbala district has 778 government schools across six education blocks. Ambala City block has the most, 186, followed by Naraingarh with 138 and Barara with 125. Ambala Cantt block has 120 schools.\n\nDistrict Education Officer Sudhir Kalda said a list is being made of schools that have too little water or water of poor quality. Officials will work with the district administration so that these schools get purified water soon.",
+            "hi": "अंबाला ज़िले के सरकारी स्कूलों के बच्चों को जल्द ही RO से साफ़ किया गया पीने का पानी मिलेगा।\n\nहरियाणा के स्कूल शिक्षा निदेशक ने सभी ज़िला शिक्षा अधिकारियों को पत्र लिखकर कहा है कि स्कूलों में पीने का सुरक्षित पानी पक्का किया जाए। 29 दिसंबर का यह पत्र मुख्यमंत्री की अध्यक्षता में हुई एक उच्च स्तरीय बैठक के बाद आया है।\n\nआदेश के तहत स्कूलों के पानी की जाँच होगी कि वह दूषित तो नहीं है। RO मशीनें लगाई जाएँगी और खराब जल स्रोतों की मरम्मत होगी।\n\nअंबाला ज़िले में छह शिक्षा खंडों में 778 सरकारी स्कूल हैं। सबसे ज़्यादा 186 स्कूल अंबाला शहर खंड में हैं, फिर नारायणगढ़ में 138 और बराड़ा में 125। अंबाला छावनी खंड में 120 स्कूल हैं।\n\nज़िला शिक्षा अधिकारी सुधीर कालड़ा ने बताया कि उन स्कूलों की सूची बनाई जा रही है जहाँ पानी कम है या उसकी गुणवत्ता खराब है। अधिकारी ज़िला प्रशासन के साथ मिलकर काम करेंगे ताकि इन स्कूलों को जल्द साफ़ पानी मिले।"
+          },
+          "keyPoints": {
+            "en": [
+              "State order to provide RO drinking water in government schools",
+              "School water to be tested; damaged sources repaired",
+              "Ambala district has 778 government schools in six blocks",
+              "List of schools with water problems being prepared"
+            ],
+            "hi": [
+              "सरकारी स्कूलों में RO का पानी देने का राज्य का आदेश",
+              "स्कूलों के पानी की जाँच होगी; खराब स्रोत ठीक होंगे",
+              "अंबाला ज़िले में छह खंडों में 778 सरकारी स्कूल",
+              "पानी की दिक्कत वाले स्कूलों की सूची बन रही है"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/children-in-government-schools-will-soon-have-access-to-ro-purified-water-ambala-news-c-36-1-amb1001-174856-2027-01-01"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How many government schools are there in Ambala district?",
+                "hi": "अंबाला ज़िले में कितने सरकारी स्कूल हैं?"
+              },
+              "options": {
+                "en": [
+                  "186",
+                  "778",
+                  "1,200"
+                ],
+                "hi": [
+                  "186",
+                  "778",
+                  "1,200"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which education block has the most schools?",
+                "hi": "किस शिक्षा खंड में सबसे ज़्यादा स्कूल हैं?"
+              },
+              "options": {
+                "en": [
+                  "Barara",
+                  "Naraingarh",
+                  "Ambala City"
+                ],
+                "hi": [
+                  "बराड़ा",
+                  "नारायणगढ़",
+                  "अंबाला शहर"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Who chaired the meeting that led to the order?",
+                "hi": "जिस बैठक के बाद यह आदेश आया, उसकी अध्यक्षता किसने की?"
+              },
+              "options": {
+                "en": [
+                  "The Chief Minister",
+                  "The Prime Minister",
+                  "The Governor"
+                ],
+                "hi": [
+                  "मुख्यमंत्री",
+                  "प्रधानमंत्री",
+                  "राज्यपाल"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-d",
+          "unlock": "2027-01-01",
+          "category": {
+            "en": "Cricket",
+            "hi": "क्रिकेट"
+          },
+          "icon": "🏏",
+          "title": {
+            "en": "Zimbabwe arrive for first series in India since 2002; first ODI on Sunday",
+            "hi": "2002 के बाद भारत में पहली सीरीज़ के लिए ज़िम्बाब्वे पहुँचा; पहला वनडे रविवार को"
+          },
+          "body": {
+            "en": "Zimbabwe's cricket team has arrived in Kolkata for a three-match one-day series against India. It is Zimbabwe's first visit to India for a series of its own since 2002.\n\nThe first match is on Sunday, 3 January, at Eden Gardens in Kolkata. The second is in Hyderabad on 6 January, and the third at Mumbai's Wankhede Stadium on 9 January. All three start at 2 pm.\n\nShreyas Iyer will captain India, with Ishan Kishan as vice-captain and wicketkeeper. Senior batters Virat Kohli and Rohit Sharma are in the squad, along with spinner Kuldeep Yadav and fast bowler Mohammed Siraj.\n\nZimbabwe are led by all-rounder Sikandar Raza. He said playing in Indian conditions is important for his team's growth, and that he is excited about the tour.\n\nZimbabwe had mixed results recently in the UAE against Afghanistan: they won a Test series but lost all three T20 matches. India start as favourites after recent wins over New Zealand and Sri Lanka.",
+            "hi": "ज़िम्बाब्वे की क्रिकेट टीम भारत के खिलाफ़ तीन मैचों की वनडे सीरीज़ के लिए कोलकाता पहुँच गई है। 2002 के बाद यह पहली बार है जब ज़िम्बाब्वे अपनी अलग सीरीज़ खेलने भारत आया है।\n\nपहला मैच रविवार, 3 जनवरी को कोलकाता के ईडन गार्डन्स में होगा। दूसरा 6 जनवरी को हैदराबाद में और तीसरा 9 जनवरी को मुंबई के वानखेड़े स्टेडियम में होगा। तीनों मैच दोपहर 2 बजे शुरू होंगे।\n\nश्रेयस अय्यर भारत की कप्तानी करेंगे, और ईशान किशन उपकप्तान व विकेटकीपर होंगे। टीम में वरिष्ठ बल्लेबाज़ विराट कोहली और रोहित शर्मा के साथ स्पिनर कुलदीप यादव और तेज़ गेंदबाज़ मोहम्मद सिराज भी हैं।\n\nज़िम्बाब्वे की कप्तानी ऑलराउंडर सिकंदर रज़ा कर रहे हैं। उन्होंने कहा कि भारतीय परिस्थितियों में खेलना उनकी टीम की तरक्की के लिए अहम है, और वे इस दौरे को लेकर उत्साहित हैं।\n\nहाल में UAE में अफ़ग़ानिस्तान के खिलाफ़ ज़िम्बाब्वे के नतीजे मिले-जुले रहे: उसने टेस्ट सीरीज़ जीती, लेकिन तीनों T20 मैच हार गया। न्यूज़ीलैंड और श्रीलंका पर हाल की जीतों के बाद भारत को जीत का दावेदार माना जा रहा है।"
+          },
+          "keyPoints": {
+            "en": [
+              "Three ODIs: Kolkata 3 Jan, Hyderabad 6 Jan, Mumbai 9 Jan",
+              "Zimbabwe's first series in India since 2002",
+              "Shreyas Iyer captains India; Kohli and Rohit in the squad",
+              "Sikandar Raza leads Zimbabwe"
+            ],
+            "hi": [
+              "तीन वनडे: कोलकाता 3 जनवरी, हैदराबाद 6 जनवरी, मुंबई 9 जनवरी",
+              "2002 के बाद भारत में ज़िम्बाब्वे की पहली सीरीज़",
+              "श्रेयस अय्यर भारत के कप्तान; कोहली और रोहित टीम में",
+              "सिकंदर रज़ा ज़िम्बाब्वे के कप्तान"
+            ]
+          },
+          "source": {
+            "name": "DD India",
+            "url": "https://ddindia.co.in/2026/12/zimbabwe-cricket-team-arrives-for-odi-series-against-india/"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where will the first match be played?",
+                "hi": "पहला मैच कहाँ खेला जाएगा?"
+              },
+              "options": {
+                "en": [
+                  "Wankhede Stadium, Mumbai",
+                  "Hyderabad",
+                  "Eden Gardens, Kolkata"
+                ],
+                "hi": [
+                  "वानखेड़े स्टेडियम, मुंबई",
+                  "हैदराबाद",
+                  "ईडन गार्डन्स, कोलकाता"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Who will captain India in this series?",
+                "hi": "इस सीरीज़ में भारत की कप्तानी कौन करेगा?"
+              },
+              "options": {
+                "en": [
+                  "Shreyas Iyer",
+                  "Virat Kohli",
+                  "Shubman Gill"
+                ],
+                "hi": [
+                  "श्रेयस अय्यर",
+                  "विराट कोहली",
+                  "शुभमन गिल"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Who leads the Zimbabwe team?",
+                "hi": "ज़िम्बाब्वे की टीम का कप्तान कौन है?"
+              },
+              "options": {
+                "en": [
+                  "Brendan Taylor",
+                  "Sikandar Raza",
+                  "Ryan Burl"
+                ],
+                "hi": [
+                  "ब्रेंडन टेलर",
+                  "सिकंदर रज़ा",
+                  "रयान बर्ल"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-e",
+          "unlock": "2027-01-01",
+          "category": {
+            "en": "Festivals",
+            "hi": "त्योहार"
+          },
+          "icon": "🎆",
+          "title": {
+            "en": "Happy New Year! India welcomes 2027 with lights, music and prayers",
+            "hi": "नया साल मुबारक! भारत ने रोशनी, संगीत और प्रार्थना के साथ 2027 का स्वागत किया"
+          },
+          "body": {
+            "en": "India welcomed 2027 with crowds, music, lights and fireworks on Thursday night.\n\nIn Delhi, large crowds gathered at India Gate and Kartavya Path. Roads near India Gate and Connaught Place were jammed, and metro stations had long queues. In nearby Gurugram, markets, malls and hotels were busy from early evening.\n\nIn the hills, tourists and local people danced on the Ridge in Shimla, while visitors celebrated on Mall Road in Manali. In Goa, beaches saw heavy traffic, and guests partied on a cruise boat on the Mandovi River.\n\nIn the south, Mysuru Palace was lit up before the midnight fireworks. Others marked the day with prayer: large numbers of devotees visited the Tirumala Venkateswara temple in Andhra Pradesh.\n\nAcross the country, restaurants, cafes, bakeries and shops were crowded, and shopping centres were decorated with lights. In Bengaluru, metro trains ran later than usual on New Year's Eve.\n\nWishing you a happy and healthy 2027!",
+            "hi": "भारत ने गुरुवार रात भीड़, संगीत, रोशनी और आतिशबाज़ी के साथ 2027 का स्वागत किया।\n\nदिल्ली में इंडिया गेट और कर्तव्य पथ पर भारी भीड़ जुटी। इंडिया गेट और कनॉट प्लेस के पास सड़कों पर जाम लगा, और मेट्रो स्टेशनों पर लंबी कतारें दिखीं। पास के गुरुग्राम में बाज़ार, मॉल और होटल शाम से ही भरे रहे।\n\nपहाड़ों में शिमला के रिज पर पर्यटकों और स्थानीय लोगों ने नाच-गाकर जश्न मनाया, जबकि मनाली के मॉल रोड पर भी सैलानियों ने खुशियाँ मनाईं। गोवा में समुद्र तटों पर भारी ट्रैफ़िक रहा, और मांडवी नदी पर एक क्रूज़ नाव पर मेहमानों ने पार्टी की।\n\nदक्षिण में आधी रात की आतिशबाज़ी से पहले मैसूर पैलेस रोशनी से जगमगा उठा। कुछ लोगों ने प्रार्थना के साथ दिन मनाया: आंध्र प्रदेश के तिरुमला वेंकटेश्वर मंदिर में बड़ी संख्या में श्रद्धालु पहुँचे।\n\nदेश भर में रेस्तराँ, कैफ़े, बेकरी और दुकानें भरी रहीं, और शॉपिंग सेंटर रोशनी से सजाए गए। बेंगलुरु में नए साल की पूर्व संध्या पर मेट्रो देर तक चली।\n\nआपको 2027 की ढेरों शुभकामनाएँ, नया साल सुखद और सेहतमंद हो!"
+          },
+          "keyPoints": {
+            "en": [
+              "Big crowds at India Gate and Kartavya Path in Delhi",
+              "Tourists celebrated in Shimla, Manali and Goa",
+              "Mysuru Palace lit up; devotees at Tirumala temple",
+              "Bengaluru metro ran late on New Year's Eve"
+            ],
+            "hi": [
+              "दिल्ली में इंडिया गेट और कर्तव्य पथ पर भारी भीड़",
+              "शिमला, मनाली और गोवा में सैलानियों का जश्न",
+              "मैसूर पैलेस जगमगाया; तिरुमला मंदिर में श्रद्धालु",
+              "नए साल की पूर्व संध्या पर बेंगलुरु मेट्रो देर तक चली"
+            ]
+          },
+          "source": {
+            "name": "ETV Bharat",
+            "url": "https://www.etvbharat.com/en/bharat/india-rings-in-2027-with-fireworks-and-celebrations-across-the-country-enn26123107393"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "Where did large crowds gather in Delhi?",
+                "hi": "दिल्ली में भारी भीड़ कहाँ जुटी?"
+              },
+              "options": {
+                "en": [
+                  "Red Fort",
+                  "India Gate and Kartavya Path",
+                  "Qutub Minar"
+                ],
+                "hi": [
+                  "लाल किला",
+                  "इंडिया गेट और कर्तव्य पथ",
+                  "क़ुतुब मीनार"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which palace was lit up before the midnight fireworks?",
+                "hi": "आधी रात की आतिशबाज़ी से पहले कौन-सा महल जगमगाया?"
+              },
+              "options": {
+                "en": [
+                  "Mysuru Palace",
+                  "City Palace, Udaipur",
+                  "Hawa Mahal"
+                ],
+                "hi": [
+                  "मैसूर पैलेस",
+                  "सिटी पैलेस, उदयपुर",
+                  "हवा महल"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "In which hill town did people dance on the Ridge?",
+                "hi": "किस पहाड़ी शहर में लोगों ने रिज पर नाच-गाकर जश्न मनाया?"
+              },
+              "options": {
+                "en": [
+                  "Manali",
+                  "Darjeeling",
+                  "Shimla"
+                ],
+                "hi": [
+                  "मनाली",
+                  "दार्जिलिंग",
+                  "शिमला"
+                ]
+              },
+              "answer": 2
+            }
+          ]
         }
   ],
 
