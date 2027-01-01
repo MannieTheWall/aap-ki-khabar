@@ -7950,6 +7950,476 @@ window.AKK_DATA = {
               "answer": 2
             }
           ]
+        },
+        {
+          "id": "2027-01-02-a",
+          "unlock": "2027-01-02",
+          "category": {
+            "en": "National",
+            "hi": "देश"
+          },
+          "icon": "🏔️",
+          "title": {
+            "en": "Gurez avalanche: teenager found alive after five days as the search goes on",
+            "hi": "गुरेज़ हिमस्खलन: पाँच दिन बाद किशोर ज़िंदा निकला, तलाश जारी"
+          },
+          "body": {
+            "en": "Rescue teams are still searching for people buried by a huge avalanche in Gurez, a remote valley in north Kashmir close to the Line of Control.\n\nThe avalanche hit Gund Gul Sheikh village in Bandipora district on 27 December, after Kashmir's heaviest December snowfall in 36 years. Deep snow and bad weather kept rescuers away for days.\n\nBy Friday evening, reports put the number of dead at 51, though officials have not confirmed a final figure. The Army said about 163 people were in the area and 107 had been rescued.\n\nOn Friday, a 17-year-old boy was pulled out alive after five days under the snow. A 12-year-old boy was rescued the day before. About 120 people were taken out of the area on Friday.\n\nThe Army, the Air Force, the NDRF, the police and local volunteers are all part of the rescue work.\n\nPrime Minister Narendra Modi phoned Chief Minister Omar Abdullah and promised all possible help from the Centre.",
+            "hi": "उत्तर कश्मीर में नियंत्रण रेखा के पास की दूर-दराज़ गुरेज़ घाटी में एक बड़े हिमस्खलन में दबे लोगों की तलाश अब भी जारी है।\n\nयह हिमस्खलन 27 दिसंबर को बांदीपोरा ज़िले के गुंड गुल शेख गाँव पर गिरा। इससे पहले कश्मीर में 36 साल की सबसे भारी दिसंबर की बर्फ़बारी हुई थी। गहरी बर्फ़ और खराब मौसम के कारण बचाव दल कई दिन तक वहाँ नहीं पहुँच पाए।\n\nशुक्रवार शाम तक की खबरों में मरने वालों की संख्या 51 बताई गई, हालाँकि अधिकारियों ने अंतिम आँकड़े की पुष्टि नहीं की है। सेना के अनुसार इलाके में करीब 163 लोग थे, जिनमें से 107 को बचा लिया गया।\n\nशुक्रवार को 17 साल का एक लड़का पाँच दिन बर्फ़ में दबे रहने के बाद ज़िंदा निकाला गया। उससे एक दिन पहले 12 साल के एक लड़के को बचाया गया था। शुक्रवार को करीब 120 लोगों को इलाके से बाहर निकाला गया।\n\nसेना, वायुसेना, NDRF, पुलिस और स्थानीय स्वयंसेवक सभी बचाव काम में लगे हैं।\n\nप्रधानमंत्री नरेंद्र मोदी ने मुख्यमंत्री उमर अब्दुल्ला को फ़ोन किया और केंद्र की ओर से हर संभव मदद का भरोसा दिया।"
+          },
+          "keyPoints": {
+            "en": [
+              "Avalanche hit Gund Gul Sheikh village in Gurez on 27 December",
+              "Reports put the dead at 51; final figure not yet confirmed",
+              "A 17-year-old was rescued alive after five days under snow",
+              "PM Modi called CM Omar Abdullah and promised help"
+            ],
+            "hi": [
+              "27 दिसंबर को गुरेज़ के गुंड गुल शेख गाँव पर हिमस्खलन",
+              "खबरों में 51 मौतें; अंतिम आँकड़े की पुष्टि अभी नहीं",
+              "17 साल का लड़का पाँच दिन बाद बर्फ़ से ज़िंदा निकला",
+              "प्रधानमंत्री मोदी ने उमर अब्दुल्ला से बात कर मदद का भरोसा दिया"
+            ]
+          },
+          "source": {
+            "name": "The Hawk",
+            "url": "https://www.thehawk.in/news/states-and-uts/jammu-and-kashmir/evening-update-gurez-avalanche-tragedy-death-toll-reported-at-51-17-year-old-rescued-alive-after-five-days"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How long was the 17-year-old under the snow before he was rescued?",
+                "hi": "17 साल का लड़का बचाए जाने से पहले कितने दिन बर्फ़ में दबा रहा?"
+              },
+              "options": {
+                "en": [
+                  "Two days",
+                  "Five days",
+                  "Ten days"
+                ],
+                "hi": [
+                  "दो दिन",
+                  "पाँच दिन",
+                  "दस दिन"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "In which district is Gund Gul Sheikh village?",
+                "hi": "गुंड गुल शेख गाँव किस ज़िले में है?"
+              },
+              "options": {
+                "en": [
+                  "Leh",
+                  "Anantnag",
+                  "Bandipora"
+                ],
+                "hi": [
+                  "लेह",
+                  "अनंतनाग",
+                  "बांदीपोरा"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Who phoned Chief Minister Omar Abdullah and promised help?",
+                "hi": "मुख्यमंत्री उमर अब्दुल्ला को फ़ोन करके मदद का भरोसा किसने दिया?"
+              },
+              "options": {
+                "en": [
+                  "Prime Minister Narendra Modi",
+                  "The President",
+                  "The Chief Justice"
+                ],
+                "hi": [
+                  "प्रधानमंत्री नरेंद्र मोदी",
+                  "राष्ट्रपति",
+                  "मुख्य न्यायाधीश"
+                ]
+              },
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-b",
+          "unlock": "2027-01-02",
+          "category": {
+            "en": "Politics",
+            "hi": "राजनीति"
+          },
+          "icon": "🌾",
+          "title": {
+            "en": "Karnataka rejects ₹3,957 crore drought aid as too little; BJP thanks the Centre",
+            "hi": "कर्नाटक ने ₹3,957 करोड़ की सूखा राहत को कम बताकर ठुकराया; भाजपा ने केंद्र का धन्यवाद किया"
+          },
+          "body": {
+            "en": "A row has broken out between Karnataka and the Centre over money for the state's drought.\n\nThe Centre has approved ₹3,957 crore in drought relief for Karnataka from the National Disaster Response Fund. The aid was cleared after a central team visited the state and sent its report.\n\nOn Friday, Chief Minister D.K. Shivakumar of the Congress said the state cannot accept it, calling it unjust. Karnataka had asked for ₹22,400 crore and puts its losses at ₹62,000 crore or more. He said only about ₹2,662 crore of the money is new help, and that under the rules the state should get at least ₹7,000 crore. He said the state may go to the Supreme Court, and the Cabinet will decide the next step.\n\nKarnataka BJP leaders, including state president B.Y. Vijayendra and former Chief Minister Basavaraj Bommai, thanked Prime Minister Narendra Modi for the aid. Bommai asked the state government to spend the money on drinking water, electricity and drought work, and not on other bills.",
+            "hi": "कर्नाटक और केंद्र के बीच राज्य के सूखे के लिए मिलने वाली रकम को लेकर विवाद छिड़ गया है।\n\nकेंद्र ने राष्ट्रीय आपदा मोचन कोष से कर्नाटक के लिए ₹3,957 करोड़ की सूखा राहत मंज़ूर की है। यह मदद एक केंद्रीय दल के राज्य का दौरा करने और अपनी रिपोर्ट देने के बाद मंज़ूर हुई।\n\nशुक्रवार को कांग्रेस के मुख्यमंत्री डी.के. शिवकुमार ने कहा कि राज्य इसे स्वीकार नहीं कर सकता और इसे अन्यायपूर्ण बताया। कर्नाटक ने ₹22,400 करोड़ माँगे थे और अपना नुकसान कम से कम ₹62,000 करोड़ आँकता है। उन्होंने कहा कि इसमें से सिर्फ़ करीब ₹2,662 करोड़ ही नई मदद है, और नियमों के हिसाब से राज्य को कम से कम ₹7,000 करोड़ मिलने चाहिए। उन्होंने कहा कि राज्य सुप्रीम कोर्ट जा सकता है और अगला कदम मंत्रिमंडल तय करेगा।\n\nकर्नाटक भाजपा के नेताओं, जिनमें प्रदेश अध्यक्ष बी.वाई. विजयेंद्र और पूर्व मुख्यमंत्री बसवराज बोम्मई शामिल हैं, ने इस मदद के लिए प्रधानमंत्री नरेंद्र मोदी का धन्यवाद किया। बोम्मई ने राज्य सरकार से कहा कि यह पैसा पीने के पानी, बिजली और सूखे से जुड़े कामों पर खर्च हो, दूसरे बिलों पर नहीं।"
+          },
+          "keyPoints": {
+            "en": [
+              "Centre approved ₹3,957 crore drought relief for Karnataka",
+              "State had asked for ₹22,400 crore; CM Shivakumar calls the aid unjust",
+              "Karnataka may go to the Supreme Court",
+              "State BJP leaders thanked PM Modi for the aid"
+            ],
+            "hi": [
+              "केंद्र ने कर्नाटक के लिए ₹3,957 करोड़ की सूखा राहत मंज़ूर की",
+              "राज्य ने ₹22,400 करोड़ माँगे थे; मुख्यमंत्री शिवकुमार ने इसे अन्यायपूर्ण बताया",
+              "कर्नाटक सुप्रीम कोर्ट जा सकता है",
+              "प्रदेश भाजपा नेताओं ने मदद के लिए प्रधानमंत्री मोदी का धन्यवाद किया"
+            ]
+          },
+          "source": {
+            "name": "Nation Press",
+            "url": "https://www.nationpress.com/national/shivakumar-rejects-centres-drought-relief"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How much drought relief had Karnataka asked for?",
+                "hi": "कर्नाटक ने कितनी सूखा राहत माँगी थी?"
+              },
+              "options": {
+                "en": [
+                  "₹3,957 crore",
+                  "₹22,400 crore",
+                  "₹62,000 crore"
+                ],
+                "hi": [
+                  "₹3,957 करोड़",
+                  "₹22,400 करोड़",
+                  "₹62,000 करोड़"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "Which court did the Chief Minister say the state may go to?",
+                "hi": "मुख्यमंत्री के अनुसार राज्य किस अदालत में जा सकता है?"
+              },
+              "options": {
+                "en": [
+                  "The Supreme Court",
+                  "A district court",
+                  "The High Court"
+                ],
+                "hi": [
+                  "सुप्रीम कोर्ट",
+                  "ज़िला अदालत",
+                  "हाई कोर्ट"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which Karnataka BJP leader thanked the Prime Minister for the aid?",
+                "hi": "कर्नाटक भाजपा के किस नेता ने मदद के लिए प्रधानमंत्री का धन्यवाद किया?"
+              },
+              "options": {
+                "en": [
+                  "D.K. Shivakumar",
+                  "Mallikarjun Kharge",
+                  "B.Y. Vijayendra"
+                ],
+                "hi": [
+                  "डी.के. शिवकुमार",
+                  "मल्लिकार्जुन खड़गे",
+                  "बी.वाई. विजयेंद्र"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-c",
+          "unlock": "2027-01-02",
+          "category": {
+            "en": "Economy",
+            "hi": "अर्थव्यवस्था"
+          },
+          "icon": "🧾",
+          "title": {
+            "en": "December GST collection jumps 24% to over ₹2.16 lakh crore",
+            "hi": "दिसंबर में GST वसूली 24% बढ़कर ₹2.16 लाख करोड़ के पार"
+          },
+          "body": {
+            "en": "The government collected more than ₹2.16 lakh crore in GST in December, 24% more than in December last year, according to figures released on Friday.\n\nAfter refunds were paid back to businesses, the net amount was ₹1.75 lakh crore, up nearly 20%. Refunds themselves rose sharply, by 44%, to about ₹41,800 crore.\n\nGST on imports grew fastest, up 38% to about ₹71,900 crore. GST from buying and selling within India rose about 18%.\n\nAn expert said part of the jump comes from higher prices, because GST is charged on the value of goods. December 2025 was also a weak month, which makes this year's growth look bigger. December's collections mostly reflect business done in November.\n\nSeparately, the share market began 2027 quietly. On Friday, the first trading day of the year, the Sensex slipped 95 points to 82,154 and the Nifty ended at 25,275, as crude oil prices rose.",
+            "hi": "शुक्रवार को जारी आँकड़ों के अनुसार सरकार ने दिसंबर में ₹2.16 लाख करोड़ से ज़्यादा GST वसूला, जो पिछले साल दिसंबर से 24% अधिक है।\n\nकारोबारियों को रिफ़ंड लौटाने के बाद शुद्ध रकम ₹1.75 लाख करोड़ रही, जो करीब 20% ज़्यादा है। रिफ़ंड भी 44% बढ़कर करीब ₹41,800 करोड़ हो गए।\n\nआयात पर GST सबसे तेज़ी से बढ़ा, 38% बढ़कर करीब ₹71,900 करोड़। देश के अंदर की खरीद-बिक्री से GST करीब 18% बढ़ा।\n\nएक जानकार ने कहा कि इस उछाल का कुछ हिस्सा बढ़ी हुई कीमतों से है, क्योंकि GST सामान की कीमत पर लगता है। दिसंबर 2025 भी एक कमज़ोर महीना था, जिससे इस साल की बढ़त ज़्यादा दिखती है। दिसंबर की वसूली ज़्यादातर नवंबर के कारोबार को दिखाती है।\n\nउधर, शेयर बाज़ार ने 2027 की शुरुआत शांत ढंग से की। शुक्रवार को, साल के पहले कारोबारी दिन, कच्चे तेल के दाम बढ़ने से सेंसेक्स 95 अंक गिरकर 82,154 पर और निफ़्टी 25,275 पर बंद हुआ।"
+          },
+          "keyPoints": {
+            "en": [
+              "Gross GST in December: over ₹2.16 lakh crore, up 24%",
+              "Net GST after refunds: ₹1.75 lakh crore",
+              "GST on imports rose 38%",
+              "Sensex slipped 95 points on the first trading day of 2027"
+            ],
+            "hi": [
+              "दिसंबर में कुल GST: ₹2.16 लाख करोड़ से ज़्यादा, 24% बढ़त",
+              "रिफ़ंड के बाद शुद्ध GST: ₹1.75 लाख करोड़",
+              "आयात पर GST 38% बढ़ा",
+              "2027 के पहले कारोबारी दिन सेंसेक्स 95 अंक गिरा"
+            ]
+          },
+          "source": {
+            "name": "The Tribune",
+            "url": "https://www.tribuneindia.com/news/business/gst-revenue-rises-24-to-over-2-16-lakh-crore"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "How much GST was collected in December?",
+                "hi": "दिसंबर में कितना GST वसूला गया?"
+              },
+              "options": {
+                "en": [
+                  "About ₹1.16 lakh crore",
+                  "Over ₹2.16 lakh crore",
+                  "About ₹3.16 lakh crore"
+                ],
+                "hi": [
+                  "करीब ₹1.16 लाख करोड़",
+                  "₹2.16 लाख करोड़ से ज़्यादा",
+                  "करीब ₹3.16 लाख करोड़"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "By how much did December's GST collection grow compared with last year?",
+                "hi": "पिछले साल की तुलना में दिसंबर की GST वसूली कितनी बढ़ी?"
+              },
+              "options": {
+                "en": [
+                  "24%",
+                  "12%",
+                  "50%"
+                ],
+                "hi": [
+                  "24%",
+                  "12%",
+                  "50%"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "What did the Sensex do on the first trading day of 2027?",
+                "hi": "2027 के पहले कारोबारी दिन सेंसेक्स का क्या हाल रहा?"
+              },
+              "options": {
+                "en": [
+                  "It rose 700 points",
+                  "It stayed exactly the same",
+                  "It slipped 95 points"
+                ],
+                "hi": [
+                  "700 अंक चढ़ा",
+                  "बिल्कुल वहीं रहा",
+                  "95 अंक गिरा"
+                ]
+              },
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-d",
+          "unlock": "2027-01-02",
+          "category": {
+            "en": "Haryana",
+            "hi": "हरियाणा"
+          },
+          "icon": "🚆",
+          "title": {
+            "en": "New rail timetable: several Ambala trains change times and numbers",
+            "hi": "रेलवे की नई समय-सारणी: अंबाला की कई ट्रेनों का समय और नंबर बदला"
+          },
+          "body": {
+            "en": "Rail passengers in Ambala should check their train times before they travel. Northern Railway brought in a new timetable on 1 January, and several trains running through Ambala now leave or arrive at different times.\n\nThe Jalandhar City–Ambala Cantt train (74646) now leaves at 5:20 am instead of 5:40 am. The Delhi–Ambala Cantt train (14521) now arrives at 6:55, fifteen minutes later than before. The Ambala Cantt–Saharanpur train (64504) now arrives at 9:05 instead of 8:45.\n\nSome trains also have new numbers. The Patliputra–Chandigarh trains, 22355 and 22356, become 13255 and 13256.\n\nAcross the Northern Railway network, 58 trains now leave earlier and 52 leave later. Numbers are changing for 78 trains, and 10 trains have a new starting or ending station. Some timings have moved by just five minutes, others by more than an hour.\n\nChief Public Relations Officer Himanshu Shekhar Upadhyay asked passengers to check the latest times on NTES or by calling 139.",
+            "hi": "अंबाला के रेल यात्री सफ़र से पहले अपनी ट्रेन का समय ज़रूर देख लें। उत्तर रेलवे ने 1 जनवरी से नई समय-सारणी लागू की है, और अंबाला से गुज़रने वाली कई ट्रेनें अब अलग समय पर चलती या पहुँचती हैं।\n\nजालंधर सिटी–अंबाला छावनी ट्रेन (74646) अब सुबह 5:40 की जगह 5:20 बजे चलती है। दिल्ली–अंबाला छावनी ट्रेन (14521) अब 6:55 पर पहुँचती है, यानी पहले से पंद्रह मिनट देर से। अंबाला छावनी–सहारनपुर ट्रेन (64504) अब 8:45 की जगह 9:05 पर पहुँचती है।\n\nकुछ ट्रेनों के नंबर भी बदले हैं। पाटलिपुत्र–चंडीगढ़ ट्रेनें 22355 और 22356 अब 13255 और 13256 होंगी।\n\nपूरे उत्तर रेलवे में 58 ट्रेनें अब पहले और 52 बाद में चलती हैं। 78 ट्रेनों के नंबर बदल रहे हैं, और 10 ट्रेनों का शुरू या खत्म होने वाला स्टेशन बदला है। कुछ ट्रेनों का समय सिर्फ़ पाँच मिनट बदला है, तो कुछ का एक घंटे से भी ज़्यादा।\n\nमुख्य जनसंपर्क अधिकारी हिमांशु शेखर उपाध्याय ने यात्रियों से कहा कि वे ताज़ा समय NTES पर या 139 पर फ़ोन करके देख लें।"
+          },
+          "keyPoints": {
+            "en": [
+              "Northern Railway's new timetable started on 1 January",
+              "Jalandhar City–Ambala Cantt train now leaves at 5:20 am",
+              "Patliputra–Chandigarh trains get new numbers 13255/13256",
+              "Check times on NTES or call 139 before travelling"
+            ],
+            "hi": [
+              "उत्तर रेलवे की नई समय-सारणी 1 जनवरी से लागू",
+              "जालंधर सिटी–अंबाला छावनी ट्रेन अब सुबह 5:20 बजे चलती है",
+              "पाटलिपुत्र–चंडीगढ़ ट्रेनों के नए नंबर 13255/13256",
+              "सफ़र से पहले NTES पर समय देखें या 139 पर फ़ोन करें"
+            ]
+          },
+          "source": {
+            "name": "Amar Ujala",
+            "url": "https://www.amarujala.com/haryana/ambala/changes-in-the-timings-and-numbers-of-several-trains-including-ambala-chandigarh-ambala-news-c-36-1-amb1001-174910-2027-01-02"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "From which date is the new timetable in force?",
+                "hi": "नई समय-सारणी किस तारीख से लागू है?"
+              },
+              "options": {
+                "en": [
+                  "1 January",
+                  "15 January",
+                  "26 January"
+                ],
+                "hi": [
+                  "1 जनवरी",
+                  "15 जनवरी",
+                  "26 जनवरी"
+                ]
+              },
+              "answer": 0
+            },
+            {
+              "q": {
+                "en": "Which number can passengers call for the latest train times?",
+                "hi": "ट्रेन का ताज़ा समय जानने के लिए यात्री कौन सा नंबर मिला सकते हैं?"
+              },
+              "options": {
+                "en": [
+                  "100",
+                  "112",
+                  "139"
+                ],
+                "hi": [
+                  "100",
+                  "112",
+                  "139"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "When does the Jalandhar City–Ambala Cantt train now leave?",
+                "hi": "जालंधर सिटी–अंबाला छावनी ट्रेन अब कितने बजे चलती है?"
+              },
+              "options": {
+                "en": [
+                  "5:40 am",
+                  "5:20 am",
+                  "6:55 am"
+                ],
+                "hi": [
+                  "सुबह 5:40",
+                  "सुबह 5:20",
+                  "सुबह 6:55"
+                ]
+              },
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "id": "2027-01-02-e",
+          "unlock": "2027-01-02",
+          "category": {
+            "en": "Sport",
+            "hi": "खेल"
+          },
+          "icon": "🏑",
+          "title": {
+            "en": "Hockey India League starts in Mohali on Sunday, for men and women",
+            "hi": "हॉकी इंडिया लीग रविवार से मोहाली में, पुरुष और महिला दोनों टीमें"
+          },
+          "body": {
+            "en": "Top-level hockey returns on Sunday. The Hockey India League begins in Mohali, Punjab, on 3 January, with both men's and women's teams taking part.\n\nAll the matches will be played at the Olympian Balbir Singh Senior International Hockey Stadium, which seats about 11,000 people.\n\nOn the opening day, the women's defending champions, APL Pipers, led by Navneet Kaur, play Ranchi at 4 pm. At 6:30 pm, the APL Pipers men's team, captained by Hardik Singh, takes on Hyderabad Toofans.\n\nFour women's teams will play each other twice, and the top two will meet in the final on 17 January.\n\nFive men's teams will also play each other twice, with the top four going through to the playoffs. The men's final is on 24 January. Kalinga Lancers are the men's defending champions.\n\nThe players' auction for this season was held in New Delhi on 7 December.",
+            "hi": "रविवार से ऊँचे स्तर की हॉकी लौट रही है। हॉकी इंडिया लीग 3 जनवरी से पंजाब के मोहाली में शुरू हो रही है, जिसमें पुरुष और महिला दोनों टीमें खेलेंगी।\n\nसभी मैच ओलंपियन बलबीर सिंह सीनियर अंतरराष्ट्रीय हॉकी स्टेडियम में होंगे, जिसमें करीब 11,000 लोग बैठ सकते हैं।\n\nपहले दिन शाम 4 बजे महिलाओं की पिछली विजेता APL पाइपर्स, जिसकी कप्तान नवनीत कौर हैं, रांची से खेलेगी। शाम 6:30 बजे हार्दिक सिंह की कप्तानी वाली APL पाइपर्स की पुरुष टीम हैदराबाद तूफ़ान्स से भिड़ेगी।\n\nमहिलाओं की चार टीमें आपस में दो-दो बार खेलेंगी, और शीर्ष दो टीमें 17 जनवरी को फ़ाइनल में आमने-सामने होंगी।\n\nपुरुषों की पाँच टीमें भी आपस में दो-दो बार खेलेंगी, और शीर्ष चार टीमें प्लेऑफ़ में जाएँगी। पुरुषों का फ़ाइनल 24 जनवरी को है। कलिंगा लांसर्स पुरुषों की पिछली विजेता है।\n\nइस सीज़न के लिए खिलाड़ियों की नीलामी 7 दिसंबर को नई दिल्ली में हुई थी।"
+          },
+          "keyPoints": {
+            "en": [
+              "Hockey India League runs in Mohali from 3 to 24 January",
+              "Four women's teams and five men's teams take part",
+              "Women's final on 17 January; men's final on 24 January",
+              "APL Pipers (women) and Kalinga Lancers (men) are defending champions"
+            ],
+            "hi": [
+              "हॉकी इंडिया लीग मोहाली में 3 से 24 जनवरी तक",
+              "महिलाओं की चार और पुरुषों की पाँच टीमें",
+              "महिलाओं का फ़ाइनल 17 जनवरी को, पुरुषों का 24 जनवरी को",
+              "APL पाइपर्स (महिला) और कलिंगा लांसर्स (पुरुष) पिछली विजेता"
+            ]
+          },
+          "source": {
+            "name": "The Tribune",
+            "url": "https://www.tribuneindia.com/news/sports/mohali-to-host-mens-womens-hockey-india-league-matches-from-january-3"
+          },
+          "questions": [
+            {
+              "q": {
+                "en": "In which city is the Hockey India League being played?",
+                "hi": "हॉकी इंडिया लीग किस शहर में खेली जा रही है?"
+              },
+              "options": {
+                "en": [
+                  "Bhubaneswar",
+                  "Mohali",
+                  "Ranchi"
+                ],
+                "hi": [
+                  "भुवनेश्वर",
+                  "मोहाली",
+                  "रांची"
+                ]
+              },
+              "answer": 1
+            },
+            {
+              "q": {
+                "en": "When is the men's final?",
+                "hi": "पुरुषों का फ़ाइनल कब है?"
+              },
+              "options": {
+                "en": [
+                  "3 January",
+                  "17 January",
+                  "24 January"
+                ],
+                "hi": [
+                  "3 जनवरी",
+                  "17 जनवरी",
+                  "24 जनवरी"
+                ]
+              },
+              "answer": 2
+            },
+            {
+              "q": {
+                "en": "Which team are the men's defending champions?",
+                "hi": "पुरुषों की पिछली विजेता टीम कौन सी है?"
+              },
+              "options": {
+                "en": [
+                  "Kalinga Lancers",
+                  "Tamil Nadu Strikers",
+                  "Hyderabad Toofans"
+                ],
+                "hi": [
+                  "कलिंगा लांसर्स",
+                  "तमिलनाडु स्ट्राइकर्स",
+                  "हैदराबाद तूफ़ान्स"
+                ]
+              },
+              "answer": 0
+            }
+          ]
         }
   ],
 
